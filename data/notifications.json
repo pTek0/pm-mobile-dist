@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-11-29T23:19:07+00:00",
+ "generated_at": "2026-11-29T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138546 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-138546 📢 Source: mitre 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False In NTFS-3G before 2026.11.23, a heap-based buffer over-read exists in ntfs_ea_check_wsldev() ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138546",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138546:2026-11-29T23:49"
+  },
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] The Math Behind Counter-Strike Surfing",
+   "body": "Hacker News · 점수 239",
+   "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+   "source": "Hacker News",
+   "id": "community:https://healeycodes.com/the-math-behind-counter-strike-surfing:2026-11-29T23:49"
+  },
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] If you want failover to work well, use it often",
+   "body": "Hacker News · 점수 226",
+   "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "source": "Hacker News",
+   "id": "community:https://bencane.com/posts/2026-11-25-failover-often/:2026-11-29T23:49"
+  },
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All Y",
+   "body": "Hacker News · 점수 223",
+   "link": "https://arxiv.org/abs/2609.37693",
+   "source": "Hacker News",
+   "id": "community:https://arxiv.org/abs/2609.37693:2026-11-29T23:49"
+  },
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] \"This message has been on the screen for almost two hours no",
+   "body": "Hacker News · 점수 190",
+   "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "source": "Hacker News",
+   "id": "community:https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/:2026-11-29T23:49"
+  },
+  {
+   "ts": "2026-11-29T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] It’s not just you: Durable goods are getting less reliable, ",
+   "body": "Lemmy · technology · 점수 112",
+   "link": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html:2026-11-29T23:49"
+  },
   {
    "ts": "2026-11-29T23:19:07+00:00",
    "level": "important",
@@ -441,66 +501,6 @@
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
    "source": "Hacker News",
    "id": "community:https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks:2026-11-28T23:19"
-  },
-  {
-   "ts": "2026-11-28T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Does Task Framing Change How Claude Code Works? A Preliminar",
-   "body": "Hacker News · 점수 866",
-   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "source": "Hacker News",
-   "id": "community:https://xinyadu.github.io/blog/claude-code-sabotage.html:2026-11-28T23:19"
-  },
-  {
-   "ts": "2026-11-28T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Silently degrading the model's capabilities is sabotage",
-   "body": "Hacker News · 점수 495",
-   "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "source": "Hacker News",
-   "id": "community:https://twitter.com/TimSweeneyEpic/status/2126682647862862063:2026-11-28T23:19"
-  },
-  {
-   "ts": "2026-11-28T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Essays Are Hard",
-   "body": "Lemmy · programming.dev · 점수 362",
-   "link": "https://lemmy.zip/pictrs/image/e791807b-6646-4a0b-8dbe-e7bdab4697c0.avif",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.zip/pictrs/image/e791807b-6646-4a0b-8dbe-e7bdab4697c0.avif:2026-11-28T23:19"
-  },
-  {
-   "ts": "2026-11-28T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138294 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-138294 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138294",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138294:2026-11-28T17:19"
-  },
-  {
-   "ts": "2026-11-28T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138293 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-138293 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138293",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138293:2026-11-28T17:19"
-  },
-  {
-   "ts": "2026-11-28T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138256 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-138256 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Apprise before 1.12.0 contains an improper certificate validation vulnerability in Notif",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138256",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138256:2026-11-28T14:19"
   }
  ]
 }
