@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-11-29T20:49:07+00:00",
+ "generated_at": "2026-11-29T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-29T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130477 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-130477 📢 Source: zephyr 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130477",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130477:2026-11-29T21:19"
+  },
+  {
+   "ts": "2026-11-29T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-105415 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-105415 📢 Source: zephyr 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configur",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105415",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105415:2026-11-29T21:19"
+  },
+  {
+   "ts": "2026-11-29T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104378 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-104378 📢 Source: zephyr 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104378",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104378:2026-11-29T21:19"
+  },
+  {
+   "ts": "2026-11-29T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104376 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-104376 📢 Source: zephyr 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False The kernel object core framework (kernel/obj_core.c) linked every participating kernel obj",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104376",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104376:2026-11-29T21:19"
+  },
   {
    "ts": "2026-11-29T18:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://roboticoverlords.org/tinyhat",
    "source": "Lobsters",
    "id": "community:https://roboticoverlords.org/tinyhat:2026-11-28T12:19"
-  },
-  {
-   "ts": "2026-11-28T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Tidal Bans AI Music, Moves to Delete 29 Million Slop Songs: ",
-   "body": "Lemmy · technology · 점수 175",
-   "link": "https://futurism.com/future-society/tidal-bans-ai-music",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/future-society/tidal-bans-ai-music:2026-11-28T11:49"
-  },
-  {
-   "ts": "2026-11-28T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Google told to halt Belgium datacentre construction over lac",
-   "body": "Lemmy · technology · 점수 111",
-   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits:2026-11-28T11:49"
-  },
-  {
-   "ts": "2026-11-28T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Meta’s Content Moderation Said to Be Severely Broken After M",
-   "body": "Lemmy · technology · 점수 92",
-   "link": "https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai:2026-11-28T11:49"
-  },
-  {
-   "ts": "2026-11-28T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Muse AI agent burrowed into Meta employee’s encrypted Signal",
-   "body": "Lemmy · technology · 점수 91",
-   "link": "https://www.reuters.com/video/watch/idRW955018112026RP1/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.reuters.com/video/watch/idRW955018112026RP1/:2026-11-28T11:49"
   }
  ]
 }
