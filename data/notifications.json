@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-29T17:49:07+00:00",
+ "generated_at": "2026-11-29T18:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-29T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138408 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-138408 📢 Source: mitre 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, so",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138408",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138408:2026-11-29T18:19"
+  },
   {
    "ts": "2026-11-29T16:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://media.piefed.social/posts/Zb/p9/Zbp9pbWnJx6CSh8.jpg",
    "source": "Lemmy · programming.dev",
    "id": "community:https://media.piefed.social/posts/Zb/p9/Zbp9pbWnJx6CSh8.jpg:2026-11-28T11:49"
-  },
-  {
-   "ts": "2026-11-28T11:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Google's DeepCrossAttention achieves comparable model qualit",
-   "body": "Hacker News · 점수 412",
-   "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "source": "Hacker News",
-   "id": "community:https://research.google/blog/supercharging-transformer-residual-connections/:2026-11-28T11:19"
   }
  ]
 }
