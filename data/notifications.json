@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-11-30T22:49:08+00:00",
+ "generated_at": "2026-11-30T23:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-90958 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-90958 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authenticati",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-90958",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-90958:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115422 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-115422 📢 Source: redhat 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115422",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115422:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109159 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-109159 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True A flaw was found in FreeIPA. A directory principal holding only the right to add new entrie",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109159",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109159:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-108122 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-108122 📢 Source: redhat 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attri",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108122",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108122:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-107934 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-107934 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A privilege escalation from host to domain admin vulnerability was found in the FreeIPA",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107934",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107934:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Nvdriver is a clean-room, open-source Rust Linux kernel driv",
+   "body": "Hacker News · 점수 743",
+   "link": "https://github.com/QuixiAI/nvdriver",
+   "source": "Hacker News",
+   "id": "community:https://github.com/QuixiAI/nvdriver:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] I built an LLM where Gemini 4 wrote the initial weights as c",
+   "body": "Hacker News · 점수 457",
+   "link": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "id": "community:https://weights-as-code.pages.dev/:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Cryptanalytic result from Anthropic: paper title leaked",
+   "body": "Hacker News · 점수 452",
+   "link": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "source": "Hacker News",
+   "id": "community:https://twitter.com/justalexoki/status/2127397764250456277:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] After 15 months with GrapheneOS, I won't go back to stock An",
+   "body": "Lemmy · technology · 점수 440",
+   "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+   "source": "Lemmy · technology",
+   "id": "community:https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/:2026-11-30T23:19"
+  },
+  {
+   "ts": "2026-11-30T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Philip Emanuel Weidmann, developer of Heretic, found dead",
+   "body": "Hacker News · 점수 301",
+   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "source": "Hacker News",
+   "id": "community:https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/:2026-11-30T23:19"
+  },
   {
    "ts": "2026-11-30T22:19:07+00:00",
    "level": "general",
@@ -401,106 +501,6 @@
    "link": "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/?=0",
    "source": "Lemmy · programming.dev",
    "id": "community:https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/?=0:2026-11-30T11:49"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-81068 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-81068 📢 Source: dell 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an I",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81068",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81068:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126634 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-126634 📢 Source: apache 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Incomplete List of Disallowed Inputs vulnerability in Apache Unomi. This issue affects Apac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126634",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126634:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-126628 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-126628 📢 Source: apache 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Missing Authentication for Critical Function vulnerability in Apache Unomi. This issue ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126628",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126628:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81066 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-81066 📢 Source: dell 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81066",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81066:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115406 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-115406 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An out-of-bounds read in the BACnet NPDU parser of the bacrouter service allows an unauthe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115406",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115406:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115405 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-115405 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An out-of-bounds read in the BACnet NPDU parser of the bacrouter service allows an unauthe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115405",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115405:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115404 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-115404 📢 Source: CERTVDE 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True An OS command injection in the ubr_restore endpoint allows a remote attacker with administ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115404",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115404:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Banned from Google?",
-   "body": "Hacker News · 점수 610",
-   "link": "https://bannedfromgoogle.com/",
-   "source": "Hacker News",
-   "id": "community:https://bannedfromgoogle.com/:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] new workflow unlocked",
-   "body": "Lemmy · programming.dev · 점수 475",
-   "link": "https://feddit.org/pictrs/image/07aa7f7a-1296-42ed-a95c-5f287455603d.png",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://feddit.org/pictrs/image/07aa7f7a-1296-42ed-a95c-5f287455603d.png:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Anthropic has made a major breakthrough in theoretical crypt",
-   "body": "Hacker News · 점수 460",
-   "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "source": "Hacker News",
-   "id": "community:https://twitter.com/AndrewCurran_/status/2127127873802911864:2026-11-30T11:19"
   }
  ]
 }
