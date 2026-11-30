@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30T10:19:07+00:00",
+ "generated_at": "2026-11-30T10:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81062 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-81062 📢 Source: dell 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81062",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81062:2026-11-30T10:49"
+  },
   {
    "ts": "2026-11-30T10:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-104378",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104378:2026-11-29T21:19"
-  },
-  {
-   "ts": "2026-11-29T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-104376 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-104376 📢 Source: zephyr 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False The kernel object core framework (kernel/obj_core.c) linked every participating kernel obj",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104376",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104376:2026-11-29T21:19"
   }
  ]
 }
