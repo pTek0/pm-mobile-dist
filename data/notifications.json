@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30T17:49:07+00:00",
+ "generated_at": "2026-11-30T18:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-100281 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-100281 📢 Source: WDC PSIRT 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Improper validation of a file path in the WD Drive Manager service (WDDriveService.exe)",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100281",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100281:2026-11-30T18:19"
+  },
   {
    "ts": "2026-11-30T16:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-80308",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80308:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-80307 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-80307 📢 Source: DIVD 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A file-handling function in the EYE-SV600 (EyeM4 logger) web interface passes an attacker-cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80307",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80307:2026-11-30T08:19"
   }
  ]
 }
