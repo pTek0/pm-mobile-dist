@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-11-30T16:19:08+00:00",
+ "generated_at": "2026-11-30T16:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139903 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-139903 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Kudu before 1.48.0 contains a missing authorization vulnerability in the cloud agent malwa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139903",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139903:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139882 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-139882 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True OS4ED openSIS Classic through 9.3 contains an sql injection vulnerability in api/Student",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139882",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139882:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139878 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-139878 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Cykooz fast_image_resize before 6.2.0 contains an integer overflow vulnerability in chec",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139878",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139878:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-139877 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-139877 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True mysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139877",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139877:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139876 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-139876 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter sig",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139876",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139876:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-139872 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-139872 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Armatiek XSLWeb through 4.2.0 contains a path traversal vulnerability in the unzip X",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139872",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139872:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107691 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-107691 📢 Source: BlackDuck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107691",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107691:2026-11-30T16:49"
+  },
+  {
+   "ts": "2026-11-30T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107690 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-107690 📢 Source: BlackDuck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107690",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107690:2026-11-30T16:49"
+  },
   {
    "ts": "2026-11-30T16:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-80307",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80307:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-80306 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-80306 📢 Source: DIVD 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A configuration function in the EYE-SV600 (EyeM4 logger) web interface passes attacker-supplie",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80306",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80306:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-80305 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-80305 📢 Source: DIVD 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A diagnostic test function in the EYE-SV600 (EyeM4 logger) web interface passes attacker-suppl",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80305",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80305:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-80304 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-80304 📢 Source: DIVD 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True The EYE-SV600 (EyeM4 logger) web management interface uses an HMAC-based request authentic",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80304",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80304:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-80279 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-80279 📢 Source: DIVD 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Due to missing authorization on Elecq’s cloud platform, the PIN code of a charging station",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80279",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80279:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-80278 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-80278 📢 Source: DIVD 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True The Bluetooth connection is secured by a secret retrieved from Elecq’s cloud platform. Due",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80278",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80278:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138651 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-138651 📢 Source: twcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Property Management System developed by ChanGate has a SQL Injection vulnerability, allowin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138651",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138651:2026-11-30T06:49"
-  },
-  {
-   "ts": "2026-11-30T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138650 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-138650 📢 Source: twcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Property Management System developed by ChanGate has a SQL Injection vulnerability. Authent",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138650",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138650:2026-11-30T06:49"
-  },
-  {
-   "ts": "2026-11-30T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136125 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136125 📢 Source: redhat 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in OpenShift's cluster-ingress-operator. The `openshift-ingress-operator-s",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136125",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136125:2026-11-30T03:49"
   }
  ]
 }
