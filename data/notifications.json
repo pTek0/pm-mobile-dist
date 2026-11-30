@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-11-30T20:19:08+00:00",
+ "generated_at": "2026-11-30T20:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125083 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-125083 📢 Source: Kong 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the acce",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125083",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125083:2026-11-30T20:49"
+  },
+  {
+   "ts": "2026-11-30T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125019 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-125019 📢 Source: Kong 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gatewa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125019",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125019:2026-11-30T20:49"
+  },
+  {
+   "ts": "2026-11-30T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-93329 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-93329 📢 Source: GoogleCloud 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-prox",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93329",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93329:2026-11-30T20:49"
+  },
   {
    "ts": "2026-11-30T20:19:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-81057",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81057:2026-11-30T09:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127170 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-127170 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products contain a memory leak in the packet processing of the network stack.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127170",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127170:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127169 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-127169 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products do not properly handle certain return values generated during TCP co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127169",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127169:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127167 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-127167 📢 Source: CERTVDE 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127167",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127167:2026-11-30T08:49"
   }
  ]
 }
