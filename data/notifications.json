@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-11-30T20:49:08+00:00",
+ "generated_at": "2026-11-30T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-92440 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-92440 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92440",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92440:2026-11-30T21:19"
+  },
+  {
+   "ts": "2026-11-30T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-128967 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-128967 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128967",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128967:2026-11-30T21:19"
+  },
+  {
+   "ts": "2026-11-30T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125092 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-125092 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125092",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125092:2026-11-30T21:19"
+  },
+  {
+   "ts": "2026-11-30T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125089 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-125089 📢 Source: Kong 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125089",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125089:2026-11-30T21:19"
+  },
+  {
+   "ts": "2026-11-30T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125088 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-125088 📢 Source: Kong 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125088",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125088:2026-11-30T21:19"
+  },
   {
    "ts": "2026-11-30T20:49:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "source": "Hacker News",
    "id": "community:https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Post-quantum encryption adoption",
-   "body": "Hacker News · 점수 293",
-   "link": "https://radar.cloudflare.com/post-quantum",
-   "source": "Hacker News",
-   "id": "community:https://radar.cloudflare.com/post-quantum:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T10:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81062 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-81062 📢 Source: dell 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81062",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81062:2026-11-30T10:49"
-  },
-  {
-   "ts": "2026-11-30T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127054 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-127054 📢 Source: INCIBE 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True XML external entity injection (XXE) in the parser for requests to a REST interface. During ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127054",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127054:2026-11-30T10:19"
-  },
-  {
-   "ts": "2026-11-30T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81060 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-81060 📢 Source: dell 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81060",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81060:2026-11-30T09:49"
-  },
-  {
-   "ts": "2026-11-30T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81057 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-81057 📢 Source: dell 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81057",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81057:2026-11-30T09:49"
   }
  ]
 }
