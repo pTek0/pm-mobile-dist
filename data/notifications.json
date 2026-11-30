@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30T18:49:08+00:00",
+ "generated_at": "2026-11-30T19:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T19:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-66024 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-66024 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Chatwoot before 4.17.0 contains a server-side request forgery vulnerability that allows u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-66024",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-66024:2026-11-30T19:19"
+  },
   {
    "ts": "2026-11-30T18:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-127147",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127147:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127072 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-127072 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products perform insufficient validation of length values when processing Web",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127072",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127072:2026-11-30T08:49"
   }
  ]
 }
