@@ -1,7 +1,117 @@
 {
- "generated_at": "2026-11-30T08:19:07+00:00",
+ "generated_at": "2026-11-30T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127170 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-127170 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products contain a memory leak in the packet processing of the network stack.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127170",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127170:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127169 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-127169 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products do not properly handle certain return values generated during TCP co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127169",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127169:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127167 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-127167 📢 Source: CERTVDE 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs impr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127167",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127167:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127150 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-127150 📢 Source: CERTVDE 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True The CmpOpenSSL component of the CODESYS Control runtime system does not sufficiently check f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127150",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127150:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127149 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-127149 📢 Source: CERTVDE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The CmpRedundancy component of the CODESYS Control runtime system does not sufficiently ve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127149",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127149:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-127148 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-127148 📢 Source: CERTVDE 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127148",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127148:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127147 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-127147 📢 Source: CERTVDE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The CmpSettings component of the CODESYS Control runtime system performs improper length c",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127147",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127147:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127072 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-127072 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products perform insufficient validation of length values when processing Web",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127072",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127072:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-93583 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-93583 📢 Source: OTRS 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True A stored Cross-Site Scripting (XSS) vulnerability has been identified in EV Observe before 202",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93583",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93583:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-79626 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-79626 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products contain a use-after-free vulnerability in the WebSocket handling of t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-79626",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-79626:2026-11-30T08:49"
+  },
+  {
+   "ts": "2026-11-30T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-127071 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-127071 📢 Source: CERTVDE 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The affected products contain a use-after-free vulnerability in the WebSocket handling",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127071",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127071:2026-11-30T08:49"
+  },
   {
    "ts": "2026-11-30T08:19:07+00:00",
    "level": "general",
@@ -391,116 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138382",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138382:2026-11-29T16:19"
-  },
-  {
-   "ts": "2026-11-29T16:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2017-20292 (CVSS 9.8)",
-   "body": "🚨 CVE-2017-20292 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2017-20292",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2017-20292:2026-11-29T16:19"
-  },
-  {
-   "ts": "2026-11-29T16:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2015-20131 (CVSS 7.1)",
-   "body": "🚨 CVE-2015-20131 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False D-Link DIR-820L rev A before 1.06B02 and rev B before 2.03B01 contain a missing authenti",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2015-20131",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2015-20131:2026-11-29T16:19"
-  },
-  {
-   "ts": "2026-11-29T13:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-138378 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-138378 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138378",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138378:2026-11-29T13:49"
-  },
-  {
-   "ts": "2026-11-29T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138377 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-138377 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True AsyncSSH 1.13.1 before 2.24.2 contains an improper certificate validation vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138377",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138377:2026-11-29T13:49"
-  },
-  {
-   "ts": "2026-11-29T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138376 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-138376 📢 Source: VulnCheck 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True AsyncSSH 1.13.1 before 2.24.2 contains an improper authentication vulnerability in SSHCo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138376",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138376:2026-11-29T13:49"
-  },
-  {
-   "ts": "2026-11-29T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138374 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-138374 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True AsyncSSH 2.7.0 before 2.24.2 contains an argument injection vulnerability that allows at",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138374",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138374:2026-11-29T13:49"
-  },
-  {
-   "ts": "2026-11-29T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Atari Homebrew Awards Cancelled",
-   "body": "Lobsters · 점수 61",
-   "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-   "source": "Lobsters",
-   "id": "community:https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/:2026-11-29T12:19"
-  },
-  {
-   "ts": "2026-11-29T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Knuth: Moratorium on Bug Reports",
-   "body": "Lobsters · 점수 52",
-   "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-   "source": "Lobsters",
-   "id": "community:https://www-cs-faculty.stanford.edu/~knuth/moratorium.html:2026-11-29T12:19"
-  },
-  {
-   "ts": "2026-11-29T11:49:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Most people who pay for AI chatbots quit within a year, stud",
-   "body": "Lemmy · technology · 점수 243",
-   "link": "https://qz.com/ai-chatbot-subscribers-retention-anthropic-openai-ipo-111826",
-   "source": "Lemmy · technology",
-   "id": "community:https://qz.com/ai-chatbot-subscribers-retention-anthropic-openai-ipo-111826:2026-11-29T11:49"
-  },
-  {
-   "ts": "2026-11-29T11:49:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Computer Disease (2020)",
-   "body": "Hacker News · 점수 240",
-   "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-   "source": "Hacker News",
-   "id": "community:https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/:2026-11-29T11:49"
-  },
-  {
-   "ts": "2026-11-29T11:49:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] A Developer Has Spent Sixteen Years Reconstructing Pizza Tyc",
-   "body": "Lemmy · technology · 점수 174",
-   "link": "https://handheldhideout.neocities.org/articles/a-developer-has-spent-sixteen-years-reconstructing-pizza-tycoon",
-   "source": "Lemmy · technology",
-   "id": "community:https://handheldhideout.neocities.org/articles/a-developer-has-spent-sixteen-years-reconstructing-pizza-tycoon:2026-11-29T11:49"
   }
  ]
 }
