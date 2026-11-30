@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30T21:49:07+00:00",
+ "generated_at": "2026-11-30T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T22:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-75938 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-75938 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in openshift/cluster-api-provider-ibmcloud. When the IBMPowerVSCluster.Spe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75938",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75938:2026-11-30T22:19"
+  },
   {
    "ts": "2026-11-30T21:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "source": "Hacker News",
    "id": "community:https://twitter.com/AndrewCurran_/status/2127127873802911864:2026-11-30T11:19"
-  },
-  {
-   "ts": "2026-11-30T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Claude and I found a dwarf planet candidate",
-   "body": "Hacker News · 점수 383",
-   "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "source": "Hacker News",
-   "id": "community:https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate:2026-11-30T11:19"
   }
  ]
 }
