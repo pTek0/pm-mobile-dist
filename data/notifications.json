@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-11-30T18:19:07+00:00",
+ "generated_at": "2026-11-30T18:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-11-30T18:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2023-54425 (CVSS 9.8)",
+   "body": "🚨 CVE-2023-54425 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L cont",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2023-54425",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2023-54425:2026-11-30T18:49"
+  },
+  {
+   "ts": "2026-11-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2023-54424 (CVSS 8.7)",
+   "body": "🚨 CVE-2023-54424 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True JIESHUN JieLink+ Intelligent Terminal Operation Platform contains a SQL injection vulnera",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2023-54424",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2023-54424:2026-11-30T18:49"
+  },
+  {
+   "ts": "2026-11-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139990 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-139990 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139990",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139990:2026-11-30T18:49"
+  },
+  {
+   "ts": "2026-11-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139989 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-139989 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Languagemodels 1.0.0 contains a template injection vulnerability in Config.use_hf_model",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139989",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139989:2026-11-30T18:49"
+  },
+  {
+   "ts": "2026-11-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139986 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-139986 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True freeDiameter through 1.6.0 contains a heap-based buffer overflow vulnerability in the ap",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139986",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139986:2026-11-30T18:49"
+  },
   {
    "ts": "2026-11-30T18:19:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-127072",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127072:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-93583 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-93583 📢 Source: OTRS 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True A stored Cross-Site Scripting (XSS) vulnerability has been identified in EV Observe before 202",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93583",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93583:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-79626 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-79626 📢 Source: CERTVDE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The affected products contain a use-after-free vulnerability in the WebSocket handling of t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-79626",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-79626:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-127071 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-127071 📢 Source: CERTVDE 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The affected products contain a use-after-free vulnerability in the WebSocket handling",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127071",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127071:2026-11-30T08:49"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-80310 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-80310 📢 Source: DIVD 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True An attacker-controlled IP address or file name value in the EYE-SV600 (EyeM4 logger) web inter",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80310",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80310:2026-11-30T08:19"
-  },
-  {
-   "ts": "2026-11-30T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-80308 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-80308 📢 Source: DIVD 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True A communication-related request handler in the EYE-SV600 (EyeM4 logger) copies attacker-suppli",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-80308",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-80308:2026-11-30T08:19"
   }
  ]
 }
