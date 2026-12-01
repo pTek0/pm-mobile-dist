@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-01T13:49:08+00:00",
+ "generated_at": "2026-12-01T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-88913 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-88913 📢 Source: autodesk 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-88913",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-88913:2026-12-01T14:19"
+  },
+  {
+   "ts": "2026-12-01T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-88911 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-88911 📢 Source: autodesk 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when o",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-88911",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-88911:2026-12-01T14:19"
+  },
+  {
+   "ts": "2026-12-01T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-100961 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-100961 📢 Source: nvidia 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False NVIDIA NVTabular contains a vulnerability where a remote attacker could cause deserializat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100961",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100961:2026-12-01T14:19"
+  },
   {
    "ts": "2026-12-01T12:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-118964",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118964:2026-12-01T08:49"
-  },
-  {
-   "ts": "2026-12-01T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110478 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-110478 📢 Source: tlt_net 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True In Teltonika Networks RUTOS devices a vulnerability exists that may allow a remote attacke",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110478",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110478:2026-12-01T08:49"
-  },
-  {
-   "ts": "2026-12-01T08:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-125615 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-125615 📢 Source: jpcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: False Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125615",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125615:2026-12-01T08:19"
-  },
-  {
-   "ts": "2026-12-01T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130473 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-130473 📢 Source: Foxit 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A path hijacking vulnerability exists in the Foxit PDF Editor/Reader’s startup process beca",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130473",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130473:2026-12-01T07:19"
   }
  ]
 }
