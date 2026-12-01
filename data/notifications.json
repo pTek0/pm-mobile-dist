@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-01T12:19:09+00:00",
+ "generated_at": "2026-12-01T12:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-108045 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-108045 📢 Source: CERTVDE 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An authenticated local attacker with low privileges can use the routing service of the le",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108045",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108045:2026-12-01T12:49"
+  },
+  {
+   "ts": "2026-12-01T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-108044 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-108044 📢 Source: CERTVDE 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated remote attacker can use the routing service of the VPN client, whic",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108044",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108044:2026-12-01T12:49"
+  },
+  {
+   "ts": "2026-12-01T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-108043 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-108043 📢 Source: CERTVDE 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated remote attacker who controls the server responses (e.g. through a m",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108043",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108043:2026-12-01T12:49"
+  },
   {
    "ts": "2026-12-01T12:19:08+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-130473",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130473:2026-12-01T07:19"
-  },
-  {
-   "ts": "2026-12-01T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130470 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-130470 📢 Source: Foxit 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False A cryptographic weakness exists in Foxit PDF Editor/Reader’s AES-256 file encryption implem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130470",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130470:2026-12-01T07:19"
-  },
-  {
-   "ts": "2026-12-01T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-95792 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-95792 📢 Source: hpe 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A potential security vulnerability identified with HPE IceWall MFA products could be exploited ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-95792",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-95792:2026-12-01T06:49"
-  },
-  {
-   "ts": "2026-12-01T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-128115 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-128115 📢 Source: Fluid Attacks 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from pro",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128115",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128115:2026-12-01T06:49"
   }
  ]
 }
