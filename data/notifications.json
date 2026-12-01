@@ -1,7 +1,177 @@
 {
- "generated_at": "2026-12-01T09:49:09+00:00",
+ "generated_at": "2026-12-01T10:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138248 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-138248 📢 Source: TYPO3 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True The CSV data target wrote to any path inside the project and accepted any file type. A backe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138248",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138248:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138245 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138245 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138245",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138245:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-138244 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-138244 📢 Source: TYPO3 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a re",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138244",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138244:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138243 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138243 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Virtual properties restricted to the detail view were also returned in list responses when t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138243",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138243:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138242 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-138242 📢 Source: TYPO3 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Invalid security role configurations, such as an owner role with arguments, were evaluated a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138242",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138242:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138241 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138241 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Columns restricted to the create operation could also be changed by any update, including fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138241",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138241:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138240 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-138240 📢 Source: TYPO3 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Relation writes could reference inline child records and file references of other records, w",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138240",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138240:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138239 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138239 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Records created through a relation accepted all columns of the related table, including pass",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138239",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138239:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138237 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138237 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Records restricted to frontend user groups, such as content elements or pages with access se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138237",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138237:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138236 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138236 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Create and update responses returned the written record to callers who were allowed to write",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138236",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138236:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138235 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138235 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Embedded relations did not evaluate the access rules, storage folders and record types of th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138235",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138235:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129771 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-129771 📢 Source: TYPO3 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The extension replaces the token check of the multisite backend login from the extension",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129771",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129771:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129715 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-129715 📢 Source: INCIBE 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True Authentication bypass due to implicit type conversion in phpMiniAdmin, versions 1.9.150",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129715",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129715:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125169 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-125169 📢 Source: TYPO3 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Disabled resource servers are only hidden from the login screen. Logins started directly wit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125169",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125169:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125168 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-125168 📢 Source: TYPO3 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The Keycloak resource server grants administrator rights to every new user, and with \"overri",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125168",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125168:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125167 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-125167 📢 Source: TYPO3 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The extension links an existing backend user to an OAuth account when the username or e-mail",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125167",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125167:2026-12-01T10:19"
+  },
+  {
+   "ts": "2026-12-01T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125166 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-125166 📢 Source: TYPO3 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The extension renders documentation files in the TYPO3 backend. It did not verify that a req",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125166",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125166:2026-12-01T10:19"
+  },
   {
    "ts": "2026-12-01T09:49:08+00:00",
    "level": "general",
@@ -331,176 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-109159",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109159:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-108122 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-108122 📢 Source: redhat 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attri",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108122",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108122:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-107934 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-107934 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A privilege escalation from host to domain admin vulnerability was found in the FreeIPA",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107934",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107934:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Nvdriver is a clean-room, open-source Rust Linux kernel driv",
-   "body": "Hacker News · 점수 743",
-   "link": "https://github.com/QuixiAI/nvdriver",
-   "source": "Hacker News",
-   "id": "community:https://github.com/QuixiAI/nvdriver:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] I built an LLM where Gemini 4 wrote the initial weights as c",
-   "body": "Hacker News · 점수 457",
-   "link": "https://weights-as-code.pages.dev/",
-   "source": "Hacker News",
-   "id": "community:https://weights-as-code.pages.dev/:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Cryptanalytic result from Anthropic: paper title leaked",
-   "body": "Hacker News · 점수 452",
-   "link": "https://twitter.com/justalexoki/status/2127397764250456277",
-   "source": "Hacker News",
-   "id": "community:https://twitter.com/justalexoki/status/2127397764250456277:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] After 15 months with GrapheneOS, I won't go back to stock An",
-   "body": "Lemmy · technology · 점수 440",
-   "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-   "source": "Lemmy · technology",
-   "id": "community:https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Philip Emanuel Weidmann, developer of Heretic, found dead",
-   "body": "Hacker News · 점수 301",
-   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-   "source": "Hacker News",
-   "id": "community:https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/:2026-11-30T23:19"
-  },
-  {
-   "ts": "2026-11-30T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-75938 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-75938 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in openshift/cluster-api-provider-ibmcloud. When the IBMPowerVSCluster.Spe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75938",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75938:2026-11-30T22:19"
-  },
-  {
-   "ts": "2026-11-30T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-92440 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-92440 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92440",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92440:2026-11-30T21:19"
-  },
-  {
-   "ts": "2026-11-30T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-128967 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-128967 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128967",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128967:2026-11-30T21:19"
-  },
-  {
-   "ts": "2026-11-30T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125092 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-125092 📢 Source: Kong 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125092",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125092:2026-11-30T21:19"
-  },
-  {
-   "ts": "2026-11-30T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125089 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-125089 📢 Source: Kong 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can se",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125089",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125089:2026-11-30T21:19"
-  },
-  {
-   "ts": "2026-11-30T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125088 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-125088 📢 Source: Kong 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125088",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125088:2026-11-30T21:19"
-  },
-  {
-   "ts": "2026-11-30T20:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125083 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-125083 📢 Source: Kong 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the acce",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125083",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125083:2026-11-30T20:49"
-  },
-  {
-   "ts": "2026-11-30T20:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125019 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-125019 📢 Source: Kong 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gatewa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125019",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125019:2026-11-30T20:49"
-  },
-  {
-   "ts": "2026-11-30T20:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-93329 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-93329 📢 Source: GoogleCloud 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-prox",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93329",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93329:2026-11-30T20:49"
-  },
-  {
-   "ts": "2026-11-30T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125628 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-125628 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A **type confusion** has been found in the ldapsrv_do_call() function in ldap_backend.c of ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125628",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125628:2026-11-30T20:19"
   }
  ]
 }
