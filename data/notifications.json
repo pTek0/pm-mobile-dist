@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-01T20:19:07+00:00",
+ "generated_at": "2026-12-01T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136236 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-136236 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An integer underflow in the illumos bhyve virtio-blk device model allows a guest to cause",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136236",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136236:2026-12-01T20:49"
+  },
+  {
+   "ts": "2026-12-01T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136235 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-136235 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write in the illumos bhyve virtio implementation allows a guest to corru",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136235",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136235:2026-12-01T20:49"
+  },
+  {
+   "ts": "2026-12-01T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134177 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-134177 📢 Source: illumos 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The illumos IPv4 input path mishandles self-encapsulated packets received without IPsec pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134177",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134177:2026-12-01T20:49"
+  },
+  {
+   "ts": "2026-12-01T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-114586 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-114586 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Three memory-safety flaws in illumos STREAMS processing allow a local user to read and mo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114586",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114586:2026-12-01T20:49"
+  },
+  {
+   "ts": "2026-12-01T20:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-113880 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-113880 📢 Source: illumos 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt k",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113880",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113880:2026-12-01T20:49"
+  },
   {
    "ts": "2026-12-01T20:19:06+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-108045",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108045:2026-12-01T12:49"
-  },
-  {
-   "ts": "2026-12-01T12:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-108044 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-108044 📢 Source: CERTVDE 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated remote attacker can use the routing service of the VPN client, whic",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108044:2026-12-01T12:49"
-  },
-  {
-   "ts": "2026-12-01T12:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-108043 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-108043 📢 Source: CERTVDE 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated remote attacker who controls the server responses (e.g. through a m",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108043",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108043:2026-12-01T12:49"
-  },
-  {
-   "ts": "2026-12-01T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141173 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-141173 📢 Source: SICK AG 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's snapshot processing mechanism. Un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141173",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141173:2026-12-01T12:19"
-  },
-  {
-   "ts": "2026-12-01T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107133 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-107133 📢 Source: SICK AG 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's firmware update upload handler wh",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107133",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107133:2026-12-01T12:19"
-  },
-  {
-   "ts": "2026-12-01T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107132 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-107132 📢 Source: SICK AG 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's SFTP functionality. Under certain",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107132",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107132:2026-12-01T12:19"
   }
  ]
 }
