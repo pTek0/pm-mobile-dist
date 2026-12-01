@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-01T05:19:07+00:00",
+ "generated_at": "2026-12-01T05:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-140448 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-140448 📢 Source: SNOWFLAKE 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Improper path matching in Snowflake CLI & Snowflake CLI labs versions prior to 3.33.0 caus",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140448",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140448:2026-12-01T05:49"
+  },
   {
    "ts": "2026-12-01T04:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-100281",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100281:2026-11-30T18:19"
-  },
-  {
-   "ts": "2026-11-30T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139903 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-139903 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Kudu before 1.48.0 contains a missing authorization vulnerability in the cloud agent malwa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139903",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139903:2026-11-30T16:49"
   }
  ]
 }
