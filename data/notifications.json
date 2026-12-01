@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-01T15:19:08+00:00",
+ "generated_at": "2026-12-01T15:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104017 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-104017 📢 Source: HeroDevs 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In jackson-dataformat-protobuf, ProtobufParser._finishBytes() allocates a byte[] from the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104017",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104017:2026-12-01T15:49"
+  },
+  {
+   "ts": "2026-12-01T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104015 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-104015 📢 Source: HeroDevs 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In jackson-dataformat-avro, decodeBytes() in both the default native decoder (JacksonAvro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104015",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104015:2026-12-01T15:49"
+  },
   {
    "ts": "2026-12-01T14:49:08+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-125166",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125166:2026-12-01T10:19"
-  },
-  {
-   "ts": "2026-12-01T09:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-114224 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-114224 📢 Source: tlt_net 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Command injection in the Package Manager service in Teltonika Networks RUTOS 7.08.2 befor",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114224",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114224:2026-12-01T09:49"
-  },
-  {
-   "ts": "2026-12-01T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-104616 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-104616 📢 Source: suse 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Missing authentication when copying Secrets and ConfigMaps listed in a Bundle's downstreamRes",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104616",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104616:2026-12-01T08:49"
   }
  ]
 }
