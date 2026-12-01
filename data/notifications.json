@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-01T18:49:08+00:00",
+ "generated_at": "2026-12-01T19:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T19:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-67202 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-67202 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True AppFlowy-Cloud through 0.9.64 contains a missing authentication vulnerability in the file",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67202",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-67202:2026-12-01T19:19"
+  },
+  {
+   "ts": "2026-12-01T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-18377 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-18377 📢 Source: ABB 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Authentication Bypass Using an Alternate Path or Channel vulnerability in ABB Ability ™ Edg",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18377",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18377:2026-12-01T19:19"
+  },
   {
    "ts": "2026-12-01T18:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141091",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141091:2026-12-01T10:49"
-  },
-  {
-   "ts": "2026-12-01T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138248 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-138248 📢 Source: TYPO3 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True The CSV data target wrote to any path inside the project and accepted any file type. A backe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138248",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138248:2026-12-01T10:19"
-  },
-  {
-   "ts": "2026-12-01T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138245 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-138245 📢 Source: TYPO3 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138245",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138245:2026-12-01T10:19"
   }
  ]
 }
