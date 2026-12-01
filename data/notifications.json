@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-01T06:19:07+00:00",
+ "generated_at": "2026-12-01T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-95792 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-95792 📢 Source: hpe 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A potential security vulnerability identified with HPE IceWall MFA products could be exploited ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-95792",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-95792:2026-12-01T06:49"
+  },
+  {
+   "ts": "2026-12-01T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-128115 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-128115 📢 Source: Fluid Attacks 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from pro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128115",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128115:2026-12-01T06:49"
+  },
   {
    "ts": "2026-12-01T05:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-139989",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139989:2026-11-30T18:49"
-  },
-  {
-   "ts": "2026-11-30T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139986 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-139986 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True freeDiameter through 1.6.0 contains a heap-based buffer overflow vulnerability in the ap",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139986",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139986:2026-11-30T18:49"
-  },
-  {
-   "ts": "2026-11-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-100281 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-100281 📢 Source: WDC PSIRT 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Improper validation of a file path in the WD Drive Manager service (WDDriveService.exe)",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100281",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100281:2026-11-30T18:19"
   }
  ]
 }
