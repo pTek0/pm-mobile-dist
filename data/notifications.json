@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-01T06:49:07+00:00",
+ "generated_at": "2026-12-01T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130473 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-130473 📢 Source: Foxit 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A path hijacking vulnerability exists in the Foxit PDF Editor/Reader’s startup process beca",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130473",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130473:2026-12-01T07:19"
+  },
+  {
+   "ts": "2026-12-01T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130470 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-130470 📢 Source: Foxit 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False A cryptographic weakness exists in Foxit PDF Editor/Reader’s AES-256 file encryption implem",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130470",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130470:2026-12-01T07:19"
+  },
   {
    "ts": "2026-12-01T06:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2023-54424",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2023-54424:2026-11-30T18:49"
-  },
-  {
-   "ts": "2026-11-30T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139990 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-139990 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139990",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139990:2026-11-30T18:49"
-  },
-  {
-   "ts": "2026-11-30T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139989 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-139989 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Languagemodels 1.0.0 contains a template injection vulnerability in Config.use_hf_model",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139989",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139989:2026-11-30T18:49"
   }
  ]
 }
