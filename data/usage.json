@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-01T23:57:11+09:00",
+ "generated_at": "2026-12-02T00:27:11+09:00",
  "plan": "Max 20x",
  "tokens_total": 7074070192,
  "msgs_total": 33797,
  "window_5h": {
-  "used": 574923,
+  "used": 0,
   "limit": 344138474,
-  "pct": 0.2,
-  "resets_at": "2026-12-02T00:00:00+09:00",
-  "msgs": 7,
+  "pct": 0.0,
+  "resets_at": null,
+  "msgs": 0,
   "basis": "measured",
   "limit_basis": "estimated"
  },
  "window_weekly": {
-  "used": 112348353,
+  "used": 111847115,
   "limit": null,
   "pct": null,
   "resets_at": null,
-  "msgs": 632,
+  "msgs": 629,
   "basis": "measured",
   "limit_basis": null,
   "window_basis": "rolling_7d"
