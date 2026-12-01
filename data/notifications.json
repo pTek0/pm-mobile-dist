@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-01T01:49:07+00:00",
+ "generated_at": "2026-12-01T02:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-140094 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-140094 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in openshift-apiserver. Incomplete authorization checks in the Templat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140094",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140094:2026-12-01T02:19"
+  },
+  {
+   "ts": "2026-12-01T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103657 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-103657 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True A flaw was found in cloud-provider-kubevirt. This vulnerability allows an authenticated ten",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103657",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103657:2026-12-01T02:19"
+  },
   {
    "ts": "2026-12-01T00:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-107691",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107691:2026-11-30T16:49"
-  },
-  {
-   "ts": "2026-11-30T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107690 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-107690 📢 Source: BlackDuck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107690",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107690:2026-11-30T16:49"
-  },
-  {
-   "ts": "2026-11-30T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-105966 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-105966 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Missing Authorization vulnerability in Apache Camel Undertow component. This issue affects ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105966",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105966:2026-11-30T16:19"
   }
  ]
 }
