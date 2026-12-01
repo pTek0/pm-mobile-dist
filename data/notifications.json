@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-01T11:49:08+00:00",
+ "generated_at": "2026-12-01T12:19:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-01T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141173 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-141173 📢 Source: SICK AG 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's snapshot processing mechanism. Un",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141173",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141173:2026-12-01T12:19"
+  },
+  {
+   "ts": "2026-12-01T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107133 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-107133 📢 Source: SICK AG 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's firmware update upload handler wh",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107133",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107133:2026-12-01T12:19"
+  },
+  {
+   "ts": "2026-12-01T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107132 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-107132 📢 Source: SICK AG 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability exists in the device's SFTP functionality. Under certain",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107132",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107132:2026-12-01T12:19"
+  },
+  {
+   "ts": "2026-12-01T12:19:09+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] AI agent engineer is the only job title needed",
+   "body": "Lemmy · programming.dev · 점수 50",
+   "link": "https://sopuli.xyz/pictrs/image/745f3151-9171-4db5-9434-18cede1681e1.webp",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://sopuli.xyz/pictrs/image/745f3151-9171-4db5-9434-18cede1681e1.webp:2026-12-01T12:19"
+  },
   {
    "ts": "2026-12-01T11:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-128115",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128115:2026-12-01T06:49"
-  },
-  {
-   "ts": "2026-12-01T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140448 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-140448 📢 Source: SNOWFLAKE 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Improper path matching in Snowflake CLI & Snowflake CLI labs versions prior to 3.33.0 caus",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140448",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140448:2026-12-01T05:49"
-  },
-  {
-   "ts": "2026-12-01T04:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119002 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-119002 📢 Source: huawei 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False OOB read vulnerability in the image processing module. Impact: Successful exploitation of ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119002",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119002:2026-12-01T04:19"
-  },
-  {
-   "ts": "2026-12-01T04:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119001 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-119001 📢 Source: huawei 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False OOB write vulnerability in the image processing module. Impact: Successful exploitation of",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119001",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119001:2026-12-01T04:19"
-  },
-  {
-   "ts": "2026-12-01T03:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139995 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-139995 📢 Source: github-security-advisories 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True React Router applications performing server-side route discovery may co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139995",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139995:2026-12-01T03:19"
   }
  ]
 }
