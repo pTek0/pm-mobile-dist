@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-02T16:49:07+00:00",
+ "generated_at": "2026-12-02T17:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-16023 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-16023 📢 Source: symantec 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False A Time-of-Check Time-of-Use (TOCTOU) race condition vulnerability in the Symantec Managem",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-16023",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-16023:2026-12-02T17:19"
+  },
   {
    "ts": "2026-12-02T16:49:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142005",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142005:2026-12-02T10:49"
-  },
-  {
-   "ts": "2026-12-02T10:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125737 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-125737 📢 Source: Zohocorp 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8043 was affected by a authorization v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125737",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125737:2026-12-02T10:49"
   }
  ]
 }
