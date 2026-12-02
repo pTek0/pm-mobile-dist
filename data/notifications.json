@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-02T01:49:07+00:00",
+ "generated_at": "2026-12-02T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-124614 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-124614 📢 Source: ASUS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Stack-based Buffer Overflow in ASUS Router firmware allows an unauthenticated user on the ad",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-124614",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124614:2026-12-02T02:19"
+  },
+  {
+   "ts": "2026-12-02T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-122998 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-122998 📢 Source: ASUS 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An improper verification of source of a communication channel vulnerability in ASUS System C",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122998",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122998:2026-12-02T02:19"
+  },
   {
    "ts": "2026-12-02T01:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137297",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137297:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-137296 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-137296 📢 Source: hpe 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premis",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137296",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137296:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-137295 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-137295 📢 Source: hpe 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Broken authentication controls in the affected interface of HPE Networking Central On-Prem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137295",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137295:2026-12-01T20:19"
   }
  ]
 }
