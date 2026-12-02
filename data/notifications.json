@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-02T07:49:07+00:00",
+ "generated_at": "2026-12-02T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136348 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-136348 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - Stored XSS in checkout and customer address fields in E",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136348",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136348:2026-12-02T08:19"
+  },
+  {
+   "ts": "2026-12-02T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136347 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-136347 📢 Source: Joomla 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - SSRF and signature verification bypass in PayPal webhoo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136347",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136347:2026-12-02T08:19"
+  },
+  {
+   "ts": "2026-12-02T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136331 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-136331 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - Path traversal leading to arbitrary file read and delet",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136331",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136331:2026-12-02T08:19"
+  },
   {
    "ts": "2026-12-02T07:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-127155",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127155:2026-12-01T21:19"
-  },
-  {
-   "ts": "2026-12-01T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136236 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-136236 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An integer underflow in the illumos bhyve virtio-blk device model allows a guest to cause",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136236",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136236:2026-12-01T20:49"
-  },
-  {
-   "ts": "2026-12-01T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136235 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-136235 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write in the illumos bhyve virtio implementation allows a guest to corru",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136235",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136235:2026-12-01T20:49"
-  },
-  {
-   "ts": "2026-12-01T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-134177 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-134177 📢 Source: illumos 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The illumos IPv4 input path mishandles self-encapsulated packets received without IPsec pr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134177",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134177:2026-12-01T20:49"
   }
  ]
 }
