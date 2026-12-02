@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-02T03:19:07+00:00",
+ "generated_at": "2026-12-02T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130319 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-130319 📢 Source: rapid7 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Velociraptor users usually need various permissions to call VQL plugins on the server from ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130319",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130319:2026-12-02T03:49"
+  },
   {
    "ts": "2026-12-02T02:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137298",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137298:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137297 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-137297 📢 Source: hpe 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False Command injection vulnerabilities in the API endpoint of HPE Networking Central On-Premises (",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137297",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137297:2026-12-01T20:19"
   }
  ]
 }
