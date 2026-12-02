@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-02T20:19:08+00:00",
+ "generated_at": "2026-12-02T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-95800 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-95800 📢 Source: hpe 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A vulnerability in the HPE Networking SSE agent for Windows could allow an unauthenticated remo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-95800",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-95800:2026-12-02T20:49"
+  },
+  {
+   "ts": "2026-12-02T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142134 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-142134 📢 Source: AMZN 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142134",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142134:2026-12-02T20:49"
+  },
   {
    "ts": "2026-12-02T20:19:08+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-103154",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103154:2026-12-02T14:19"
-  },
-  {
-   "ts": "2026-12-02T13:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-104695 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-104695 📢 Source: TR-CERT 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an SQL command ('SQL injection') v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104695",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104695:2026-12-02T13:49"
-  },
-  {
-   "ts": "2026-12-02T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135284 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-135284 📢 Source: JetBrains 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform de",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135284",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135284:2026-12-02T12:49"
   }
  ]
 }
