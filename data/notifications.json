@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-02T14:49:07+00:00",
+ "generated_at": "2026-12-02T15:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T15:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-13637 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-13637 📢 Source: synology 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13637",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13637:2026-12-02T15:19"
+  },
   {
    "ts": "2026-12-02T14:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-81106",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81106:2026-12-02T09:19"
-  },
-  {
-   "ts": "2026-12-02T09:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81105 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-81105 📢 Source: dell 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Inco",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81105",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81105:2026-12-02T09:19"
   }
  ]
 }
