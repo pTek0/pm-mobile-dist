@@ -1,7 +1,97 @@
 {
- "generated_at": "2026-12-02T12:19:07+00:00",
+ "generated_at": "2026-12-02T12:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135284 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-135284 📢 Source: JetBrains 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135284",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135284:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142096 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-142096 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in php_sw",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142096",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142096:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142095 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-142095 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Swoole before 6.1.14 and 6.2.x before 6.2.7 contains a memory leak in the HTTP/2 header ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142095",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142095:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142092 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-142092 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False lvm_read before 2.0 contains an unsafe deserialization vulnerability in read() that all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142092",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142092:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142091 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-142091 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False GSV-TTS-Lite before 0.4.8 contains an unsafe deserialization vulnerability in gsv_tts/ ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142091",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142091:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137262 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-137262 📢 Source: EEF 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Privilege Management vulnerability in erlef-cna Varsel allows a user whose role was l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137262",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137262:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136110 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-136110 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136110",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136110:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-136043 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-136043 📢 Source: Patchstack 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for WooCommerc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136043",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136043:2026-12-02T12:49"
+  },
+  {
+   "ts": "2026-12-02T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134591 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-134591 📢 Source: EEF 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Insertion of Sensitive Information into Log File vulnerability in erlef-cna Varsel allows a rea",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134591",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134591:2026-12-02T12:49"
+  },
   {
    "ts": "2026-12-02T11:49:07+00:00",
    "level": "general",
@@ -411,96 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-124614",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124614:2026-12-02T02:19"
-  },
-  {
-   "ts": "2026-12-02T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-122998 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-122998 📢 Source: ASUS 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An improper verification of source of a communication channel vulnerability in ASUS System C",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122998",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122998:2026-12-02T02:19"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141600 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-141600 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141600",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141600:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141599 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-141599 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Trigger.dev 4.5.1 before 4.8.10 contains an improper authorization vulnerability in the ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141599",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141599:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141598 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-141598 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True wcmatch before 13.0 contains a regular expression denial of service vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141598",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141598:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141596 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-141596 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent()",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141596",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141596:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141595 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-141595 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True libexpat through 2.11.0 contains a denial of service vulnerability in storeAtts() in lib",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141595",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141595:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141594 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-141594 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False kafe2 through 2.11.0 contains an unsafe deserialization vulnerability in YamlReaderMixi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141594",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141594:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141593 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-141593 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HENDRICS 6.0 through 8.5.1 contains an eval injection vulnerability in read_from_netcdf",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141593",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141593:2026-12-02T01:49"
-  },
-  {
-   "ts": "2026-12-02T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141592 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-141592 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Kangas before 2.4.12 contains an eval injection vulnerability that allows attackers to ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141592",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141592:2026-12-02T01:49"
   }
  ]
 }
