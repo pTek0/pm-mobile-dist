@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-02T13:49:07+00:00",
+ "generated_at": "2026-12-02T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103154 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-103154 📢 Source: HCL 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True HCL BigFix Service Management is affected by a Server-Side Request Forgery (SSRF) vulnerabilit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103154",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103154:2026-12-02T14:19"
+  },
   {
    "ts": "2026-12-02T13:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-59339",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59339:2026-12-02T07:49"
-  },
-  {
-   "ts": "2026-12-02T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130319 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-130319 📢 Source: rapid7 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Velociraptor users usually need various permissions to call VQL plugins on the server from ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130319",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130319:2026-12-02T03:49"
   }
  ]
 }
