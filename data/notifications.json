@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-02T10:19:07+00:00",
+ "generated_at": "2026-12-02T10:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-129728 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-129728 📢 Source: INCIBE 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Missing authorization checks in the scdemu.sys driver of PowerISO for Windows. The driver ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129728",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129728:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125684 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-125684 📢 Source: Zohocorp 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8043 was affected by authenticated XML",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125684",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125684:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125682 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-125682 📢 Source: Zohocorp 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an authenticated ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125682",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125682:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125693 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-125693 📢 Source: Zohocorp 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8050 was affected by high-privilege arbi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125693",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125693:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125692 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-125692 📢 Source: Zohocorp 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8043 was affected by a privilege escal",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125692",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125692:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142005 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-142005 📢 Source: WrenSecurity 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request pa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142005",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142005:2026-12-02T10:49"
+  },
+  {
+   "ts": "2026-12-02T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125737 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-125737 📢 Source: Zohocorp 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Zohocorp ManageEngine ADManager Plus version below 8043 was affected by a authorization v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125737",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125737:2026-12-02T10:49"
+  },
   {
    "ts": "2026-12-02T09:19:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138115",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138115:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137266 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-137266 📢 Source: Semtech 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A symbolic link following vulnerability in the ctrmgr container manager of Semtech AirLin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137266",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137266:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-118856 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-118856 📢 Source: Semtech 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certific",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118856",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118856:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Amazon Ergo: A fast, cost-effective open-weights model",
-   "body": "Hacker News · 점수 709",
-   "link": "https://www.aboutamazon.com/amazon-ergo",
-   "source": "Hacker News",
-   "id": "community:https://www.aboutamazon.com/amazon-ergo:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Cryptopocalypse",
-   "body": "Hacker News · 점수 410",
-   "link": "https://www.argmin.net/p/cryptopocalypse",
-   "source": "Hacker News",
-   "id": "community:https://www.argmin.net/p/cryptopocalypse:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Michael Caine has died",
-   "body": "Hacker News · 점수 387",
-   "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-   "source": "Hacker News",
-   "id": "community:https://deadline.com/2026/12/michael-caine-dead-2-1237237066/:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Goals don't work. Rely on your values",
-   "body": "Hacker News · 점수 382",
-   "link": "https://adam.ci/train/goals-do-not-work/",
-   "source": "Hacker News",
-   "id": "community:https://adam.ci/train/goals-do-not-work/:2026-12-01T23:19"
-  },
-  {
-   "ts": "2026-12-01T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Claude 5-minute prompt cache vs GPT 30-minute cache: the cos",
-   "body": "Hacker News · 점수 301",
-   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "source": "Hacker News",
-   "id": "community:https://www.requesty.ai/blog/claude-5-minute-prompt-cache:2026-12-01T23:19"
   }
  ]
 }
