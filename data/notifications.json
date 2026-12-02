@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-02T18:49:07+00:00",
+ "generated_at": "2026-12-02T19:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-18543 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-18543 📢 Source: Fortra 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18543",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18543:2026-12-02T19:19"
+  },
   {
    "ts": "2026-12-02T18:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142092",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142092:2026-12-02T12:49"
-  },
-  {
-   "ts": "2026-12-02T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142091 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-142091 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False GSV-TTS-Lite before 0.4.8 contains an unsafe deserialization vulnerability in gsv_tts/ ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142091",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142091:2026-12-02T12:49"
   }
  ]
 }
