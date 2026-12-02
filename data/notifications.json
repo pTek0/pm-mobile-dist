@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-02T07:19:07+00:00",
+ "generated_at": "2026-12-02T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136356 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-136356 📢 Source: Joomla 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - CSRF and missing authorization in migration tool allowing",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136356",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136356:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136351 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-136351 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - Unauthenticated disclosure of guest order details in pa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136351",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136351:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136332 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-136332 📢 Source: Joomla 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomshaper.com - CSRF token check bypass in administrator API controller",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136332",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136332:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59361 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-59361 📢 Source: vmware 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True RedisVectorStore is vulnerable to RediSearch query injection when metadata filter expression",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59361",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59361:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59345 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-59345 📢 Source: vmware 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ExtractedTextFormatter is vulnerable to a denial of service when processing untrusted text e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59345",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59345:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59344 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-59344 📢 Source: vmware 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True CoherenceVectorStore is vulnerable to a metadata filter bypass when evaluating filter expres",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59344",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59344:2026-12-02T07:49"
+  },
+  {
+   "ts": "2026-12-02T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59339 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-59339 📢 Source: vmware 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True FilterExpressionTextParser, the vector store filter expression parser, is vulnerable to a de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59339",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59339:2026-12-02T07:49"
+  },
   {
    "ts": "2026-12-02T03:49:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-134177",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134177:2026-12-01T20:49"
-  },
-  {
-   "ts": "2026-12-01T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-114586 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-114586 📢 Source: illumos 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Three memory-safety flaws in illumos STREAMS processing allow a local user to read and mo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114586",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114586:2026-12-01T20:49"
-  },
-  {
-   "ts": "2026-12-01T20:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-113880 (CVSS 9.5)",
-   "body": "🚨 CVE-2026-113880 📢 Source: illumos 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt k",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113880",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113880:2026-12-01T20:49"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137302 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-137302 📢 Source: hpe 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True A cross-site request forgery (CSRF) vulnerability exists in the web interface of HPE Networkin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137302",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137302:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137301 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-137301 📢 Source: hpe 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True A vulnerability in the web-based management interface of HPE Networking Central On-Premises (C",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137301",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137301:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137300 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-137300 📢 Source: hpe 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True An authentication bypass vulnerability exists in the session handling mechanism of HPE Network",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137300",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137300:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137299 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-137299 📢 Source: hpe 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A query string injection vulnerability exists in the API of HPE Networking Central On-Premises",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137299",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137299:2026-12-01T20:19"
-  },
-  {
-   "ts": "2026-12-01T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137298 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-137298 📢 Source: hpe 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True An authenticated prototype pollution vulnerability exists in the API of HPE Networking Central",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137298",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137298:2026-12-01T20:19"
   }
  ]
 }
