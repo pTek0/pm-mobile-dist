@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-02T08:19:07+00:00",
+ "generated_at": "2026-12-02T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-02T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81087 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-81087 📢 Source: dell 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Serve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81087",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81087:2026-12-02T08:49"
+  },
+  {
+   "ts": "2026-12-02T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81086 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-81086 📢 Source: dell 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81086",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81086:2026-12-02T08:49"
+  },
+  {
+   "ts": "2026-12-02T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135275 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-135275 📢 Source: openjs 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False @fastify /busboy is a streaming parser for HTML form data, including multipart/form-data u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135275",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135275:2026-12-02T08:49"
+  },
+  {
+   "ts": "2026-12-02T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81084 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-81084 📢 Source: dell 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81084",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81084:2026-12-02T08:49"
+  },
   {
    "ts": "2026-12-02T08:19:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-140085",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140085:2026-12-01T21:19"
-  },
-  {
-   "ts": "2026-12-01T21:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140083 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-140083 📢 Source: canonical 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Improper certificate validation in HTTPS session creation in Canonical pylxd before ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140083",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140083:2026-12-01T21:19"
-  },
-  {
-   "ts": "2026-12-01T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139907 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-139907 📢 Source: elastic 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False An uncontrolled resource consumption vulnerability was identified in the Filebeat http_en",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139907",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139907:2026-12-01T21:19"
-  },
-  {
-   "ts": "2026-12-01T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127159 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-127159 📢 Source: canonical 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Uncontrolled resource consumption in the migration protocol of Canonical LXD before 6.10",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127159",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127159:2026-12-01T21:19"
-  },
-  {
-   "ts": "2026-12-01T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127155 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-127155 📢 Source: canonical 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Uncontrolled resource consumption in the upload API endpoints of Canonical LXD before 6.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127155",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127155:2026-12-01T21:19"
   }
  ]
 }
