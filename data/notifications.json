@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-03T10:19:07+00:00",
+ "generated_at": "2026-12-03T10:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-119584 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-119584 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A memory leak was found in 389 Directory Server (389-ds-base). When processing an LDAP Sear",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119584",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119584:2026-12-03T10:49"
+  },
+  {
+   "ts": "2026-12-03T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-118472 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-118472 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in 389 Directory Server. A missing validation check in the Virtual List Vi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118472",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118472:2026-12-03T10:49"
+  },
+  {
+   "ts": "2026-12-03T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109845 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-109845 📢 Source: Nozomi 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A denial of service vulnerability was discovered in the WPA handshake processing functiona",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109845",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109845:2026-12-03T10:49"
+  },
+  {
+   "ts": "2026-12-03T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109578 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-109578 📢 Source: Nozomi 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A denial of service vulnerability was discovered in the Bluetooth Low Energy (BLE) capture",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109578",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109578:2026-12-03T10:49"
+  },
   {
    "ts": "2026-12-03T09:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115550",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115550:2026-12-03T02:49"
-  },
-  {
-   "ts": "2026-12-03T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115549 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-115549 📢 Source: ibm 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote attacker to obtain sensitive inform",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115549",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115549:2026-12-03T02:49"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-75119 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-75119 📢 Source: ibm 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75119",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75119:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142780 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-142780 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Simple Donation For Woo Lite before 1.0.1 contains a business logic vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142780",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142780:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129270 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-129270 📢 Source: ibm 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False IBM Db2 for Linux, UNIX and Windows (including Db2 Connect Server) 11.5.0 through 11.5.9, and",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129270",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129270:2026-12-03T02:19"
   }
  ]
 }
