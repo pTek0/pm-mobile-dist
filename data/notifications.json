@@ -1,7 +1,177 @@
 {
- "generated_at": "2026-12-03T07:19:07+00:00",
+ "generated_at": "2026-12-03T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-60049 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-60049 📢 Source: CERTVDE 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True A high privileged remote attacker can perform path traversal attack on the devices backend Op",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-60049",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-60049:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-60048 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-60048 📢 Source: CERTVDE 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A high privileged remote attacker, that got a shell on the mbCONNECT24/mymbCONNECT24 instan",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-60048",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-60048:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-60047 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-60047 📢 Source: CERTVDE 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A high privileged remote attacker can perform a code injection in the devices backend CTM p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-60047",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-60047:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47817 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47817 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True queue.insert_runner did not record who queued a job, and queue.process_runner ran queued job",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47817",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47817:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47815 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47815 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False When SSDP master discovery is enabled, a minion accepted the first responder on the local n",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47815",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47815:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47811 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47811 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47811",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47811:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47810 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47810 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin whi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47810",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47810:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47808 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-47808 📢 Source: vmware 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47808",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47808:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47806 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-47806 📢 Source: vmware 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The runner_check and wheel_check call sites in the master passed only keyword arguments to t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47806",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47806:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47805 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47805 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47805",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47805:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47804 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47804 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True peer_run validated only the minion identity and function name. It did not restrict the argum",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47804",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47804:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47799 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-47799 📢 Source: vmware 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True salt.utils.path.join normalized path components but did not verify that the joined path stay",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47799",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47799:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47798 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-47798 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The eauth token directory was created world-listable (mode 0755). Each token file is named ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47798",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47798:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47797 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-47797 📢 Source: vmware 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell comm",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47797",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47797:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-47796 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-47796 📢 Source: vmware 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by inte",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-47796",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47796:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-41867 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-41867 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True clean_path() normalized paths before resolving symlinks, which let a symlink survive and byp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-41867",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-41867:2026-12-03T07:49"
+  },
+  {
+   "ts": "2026-12-03T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-41866 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-41866 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Symlink entries in a ZIP archive were created by archive.unzip without validating that their",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-41866",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-41866:2026-12-03T07:49"
+  },
   {
    "ts": "2026-12-03T07:19:06+00:00",
    "level": "important",
@@ -331,176 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142691",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142691:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GitHub Language Trends | 2015-01 - 2026-11",
-   "body": "Lemmy · programming.dev · 점수 71",
-   "link": "https://lemmy.ca/pictrs/image/a44466b5-226e-4f82-bee3-5dae8cbd6e54.png",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.ca/pictrs/image/a44466b5-226e-4f82-bee3-5dae8cbd6e54.png:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Ford alerts 700,000 SUV owners of carbon monoxide poisoning ",
-   "body": "Lemmy · technology · 점수 57",
-   "link": "https://www.nhtsa.gov/press-releases/ford-recall-carbon-monoxide-risk",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.nhtsa.gov/press-releases/ford-recall-carbon-monoxide-risk:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Nvidia Partners With SpaceX To Launch Datacenters Into Space",
-   "body": "Lemmy · technology · 점수 53",
-   "link": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-   "source": "Lemmy · technology",
-   "id": "community:https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GameMaker adopts Godot's AI policy, hoping to establish cons",
-   "body": "Hacker News · 점수 183",
-   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "source": "Hacker News",
-   "id": "community:https://gamemaker.io/en/blog/gamemaker-ai-contributions:2026-12-03T00:19"
-  },
-  {
-   "ts": "2026-12-03T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Ask HN: Who is hiring? (December 2026)",
-   "body": "Hacker News · 점수 146",
-   "link": "https://news.ycombinator.com/item?id=50716606",
-   "source": "Hacker News",
-   "id": "community:https://news.ycombinator.com/item?id=50716606:2026-12-03T00:19"
-  },
-  {
-   "ts": "2026-12-03T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Flock to Layoff More Than a Quarter of Staff After the Compa",
-   "body": "Lemmy · technology · 점수 115",
-   "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/:2026-12-03T00:19"
-  },
-  {
-   "ts": "2026-12-03T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Sanders Declares AI a 'National Emergency,' Warning It Threa",
-   "body": "Lemmy · technology · 점수 95",
-   "link": "https://www.commondreams.org/news/sanders-ai-national-emergency",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.commondreams.org/news/sanders-ai-national-emergency:2026-12-03T00:19"
-  },
-  {
-   "ts": "2026-12-03T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Take care redacting WebP images",
-   "body": "Lobsters · 점수 92",
-   "link": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
-   "source": "Lobsters",
-   "id": "community:https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html:2026-12-03T00:19"
-  },
-  {
-   "ts": "2026-12-02T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Apple honors Warren Buffett on their homepage",
-   "body": "Hacker News · 점수 275",
-   "link": "https://www.apple.com",
-   "source": "Hacker News",
-   "id": "community:https://www.apple.com:2026-12-02T23:49"
-  },
-  {
-   "ts": "2026-12-02T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The end of freelance web development",
-   "body": "Hacker News · 점수 255",
-   "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "source": "Hacker News",
-   "id": "community:https://marcarea.com/weblog/2026/11/04/ai-and-me:2026-12-02T23:49"
-  },
-  {
-   "ts": "2026-12-02T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Nvidia Partners with SpaceX to Launch Datacenters into Space",
-   "body": "Hacker News · 점수 224",
-   "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "source": "Hacker News",
-   "id": "community:https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880:2026-12-02T23:49"
-  },
-  {
-   "ts": "2026-12-02T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries",
-   "body": "Hacker News · 점수 201",
-   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "source": "Hacker News",
-   "id": "community:https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html:2026-12-02T23:49"
-  },
-  {
-   "ts": "2026-12-02T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Advent of code",
-   "body": "Lemmy · programming.dev · 점수 186",
-   "link": "https://infosec.pub/api/v3/image_proxy?url=https%3A%2F%2Fpub-674f534bd92c46499cdea70eb26cc215.r2.dev%2Fposts%2Fsq%2FMi%2FsqMiGVHtSQdVQLO.jpg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://infosec.pub/api/v3/image_proxy?url=https%3A%2F%2Fpub-674f534bd92c46499cdea70eb26cc215.r2.dev%2Fposts%2Fsq%2FMi%2FsqMiGVHtSQdVQLO.jpg:2026-12-02T23:49"
-  },
-  {
-   "ts": "2026-12-02T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] NSA advises immediate transition to post-quantum cryptograph",
-   "body": "Hacker News · 점수 1401",
-   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "source": "Hacker News",
-   "id": "community:https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/:2026-12-02T23:19"
-  },
-  {
-   "ts": "2026-12-02T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Iran threatens to attack US datacenters; US residents reply ",
-   "body": "Lemmy · technology · 점수 708",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana:2026-12-02T23:19"
-  },
-  {
-   "ts": "2026-12-02T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] CellGemma – Model built to help accelerate discovery of new ",
-   "body": "Hacker News · 점수 558",
-   "link": "https://deepmind.google/models/gemma/cellgemma/",
-   "source": "Hacker News",
-   "id": "community:https://deepmind.google/models/gemma/cellgemma/:2026-12-02T23:19"
-  },
-  {
-   "ts": "2026-12-02T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] What to Make of the NSA Advisory",
-   "body": "Hacker News · 점수 370",
-   "link": "https://words.filippo.io/nsa-advisory/",
-   "source": "Hacker News",
-   "id": "community:https://words.filippo.io/nsa-advisory/:2026-12-02T23:19"
   }
  ]
 }
