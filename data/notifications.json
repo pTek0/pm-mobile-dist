@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-03T16:49:08+00:00",
+ "generated_at": "2026-12-03T17:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-121847 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-121847 📢 Source: redhat 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A flaw was found in 389-ds-base. After a client authenticated as a replication bind DN esta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121847",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121847:2026-12-03T17:19"
+  },
+  {
+   "ts": "2026-12-03T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142141 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-142141 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142141",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142141:2026-12-03T17:19"
+  },
   {
    "ts": "2026-12-03T16:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-119584",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119584:2026-12-03T10:49"
-  },
-  {
-   "ts": "2026-12-03T10:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-118472 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-118472 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in 389 Directory Server. A missing validation check in the Virtual List Vi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118472",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118472:2026-12-03T10:49"
-  },
-  {
-   "ts": "2026-12-03T10:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-109845 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-109845 📢 Source: Nozomi 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A denial of service vulnerability was discovered in the WPA handshake processing functiona",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109845",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109845:2026-12-03T10:49"
   }
  ]
 }
