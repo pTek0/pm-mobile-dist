@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-03T20:49:07+00:00",
+ "generated_at": "2026-12-03T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144438 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-144438 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True PAPPL 1.2.0 through 1.4.13 contains an integer overflow vulnerability in papplJobFilterI",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144438",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144438:2026-12-03T21:19"
+  },
+  {
+   "ts": "2026-12-03T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144437 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-144437 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True PAPPL through 1.4.13 contains a divide-by-zero vulnerability in papplJobFilterImage() in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144437",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144437:2026-12-03T21:19"
+  },
+  {
+   "ts": "2026-12-03T21:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-108183 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-108183 📢 Source: ibm 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arb",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108183",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108183:2026-12-03T21:19"
+  },
+  {
+   "ts": "2026-12-03T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112767 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-112767 📢 Source: Silabs 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False A privileged executable search-path vulnerability in the UpdateParam.bat script included wit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112767",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112767:2026-12-03T21:19"
+  },
   {
    "ts": "2026-12-03T20:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-110481",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110481:2026-12-03T12:19"
-  },
-  {
-   "ts": "2026-12-03T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-109146 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-109146 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements Used in a Template Engine vulnerability in Apac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109146",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109146:2026-12-03T12:19"
-  },
-  {
-   "ts": "2026-12-03T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] California Sue Kalshi for Running an Illegal Gambling Operat",
-   "body": "Lemmy · technology · 점수 162",
-   "link": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
-   "source": "Lemmy · technology",
-   "id": "community:https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports:2026-12-03T11:49"
-  },
-  {
-   "ts": "2026-12-03T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Impro",
-   "body": "Lemmy · technology · 점수 142",
-   "link": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot:2026-12-03T11:49"
-  },
-  {
-   "ts": "2026-12-03T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] ICE Deploying Tech to Monitor Social Media Constantly",
-   "body": "Lemmy · technology · 점수 102",
-   "link": "https://futurism.com/future-society/ice-dhs-monitor-social-media-privacy",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/future-society/ice-dhs-monitor-social-media-privacy:2026-12-03T11:49"
   }
  ]
 }
