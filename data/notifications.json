@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-03T17:19:08+00:00",
+ "generated_at": "2026-12-03T17:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144268 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-144268 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Zealot 5.3.0 through 6.2.2 contains a missing authorization vulnerability in Api::Collab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144268",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144268:2026-12-03T17:49"
+  },
+  {
+   "ts": "2026-12-03T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144267 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-144267 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Volmarg Personal Management System 2.0.0 through 3.0.0 contains a hardcoded AES-256 key ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144267",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144267:2026-12-03T17:49"
+  },
   {
    "ts": "2026-12-03T17:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://github.com/laravel/go",
    "source": "Hacker News",
    "id": "community:https://github.com/laravel/go:2026-12-03T11:19"
-  },
-  {
-   "ts": "2026-12-03T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Amber Eye: a Slay the Spire engine approaching top-level pla",
-   "body": "Hacker News · 점수 234",
-   "link": "https://8e9f.github.io/amber_eye/",
-   "source": "Hacker News",
-   "id": "community:https://8e9f.github.io/amber_eye/:2026-12-03T11:19"
-  },
-  {
-   "ts": "2026-12-03T10:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119584 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-119584 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A memory leak was found in 389 Directory Server (389-ds-base). When processing an LDAP Sear",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119584",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119584:2026-12-03T10:49"
   }
  ]
 }
