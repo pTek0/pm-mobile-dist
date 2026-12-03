@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-03T05:49:07+00:00",
+ "generated_at": "2026-12-03T06:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T06:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135701 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-135701 📢 Source: EEF 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135701",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135701:2026-12-03T06:19"
+  },
+  {
+   "ts": "2026-12-03T06:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126333 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-126333 📢 Source: EEF 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126333",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126333:2026-12-03T06:19"
+  },
   {
    "ts": "2026-12-03T04:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141544",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141544:2026-12-02T22:19"
-  },
-  {
-   "ts": "2026-12-02T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142046 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-142046 📢 Source: JetBrains 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authenticat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142046",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142046:2026-12-02T21:49"
-  },
-  {
-   "ts": "2026-12-02T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142044 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-142044 📢 Source: JetBrains 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142044:2026-12-02T21:49"
   }
  ]
 }
