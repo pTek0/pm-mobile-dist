@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-03T11:49:08+00:00",
+ "generated_at": "2026-12-03T12:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115689 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-115689 📢 Source: apache 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Improper Authentication vulnerability in Apache Camel Netty HTTP component. This issue ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115689",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115689:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115278 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-115278 📢 Source: apache 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Certificate Validation vulnerability in Apache Camel Vert.x components. This issue",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115278",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115278:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112253 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112253 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Restriction of XML External Entity Reference vulnerability in Apache Camel XSLT Sa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112253",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112253:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112194 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112194 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Restriction of XML External Entity Reference vulnerability in Apache Camel Smooks ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112194",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112194:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111476 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-111476 📢 Source: apache 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of CRLF Sequences ('CRLF Injection') vulnerability in Apache Camel ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111476",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111476:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-110481 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-110481 📢 Source: apache 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Certificate Validation vulnerability in Apache Camel Milo component. This issue af",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110481",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110481:2026-12-03T12:19"
+  },
+  {
+   "ts": "2026-12-03T12:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109146 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-109146 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements Used in a Template Engine vulnerability in Apac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109146",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109146:2026-12-03T12:19"
+  },
   {
    "ts": "2026-12-03T11:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-47796",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-47796:2026-12-03T07:49"
-  },
-  {
-   "ts": "2026-12-03T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-41867 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-41867 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True clean_path() normalized paths before resolving symlinks, which let a symlink survive and byp",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-41867",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-41867:2026-12-03T07:49"
-  },
-  {
-   "ts": "2026-12-03T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-41866 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-41866 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Symlink entries in a ZIP archive were created by archive.unzip without validating that their",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-41866",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-41866:2026-12-03T07:49"
-  },
-  {
-   "ts": "2026-12-03T07:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-18919 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-18919 📢 Source: synology 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True An improper neutralization of special elements used in an SQL command vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18919",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18919:2026-12-03T07:19"
-  },
-  {
-   "ts": "2026-12-03T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-16549 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-16549 📢 Source: synology 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A missing authorization vulnerability in Central Management System package in DSM before 2",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-16549",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-16549:2026-12-03T07:19"
-  },
-  {
-   "ts": "2026-12-03T07:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-13660 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-13660 📢 Source: synology 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True A missing authorization vulnerability in Central Management System package in DSM befo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13660",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13660:2026-12-03T07:19"
-  },
-  {
-   "ts": "2026-12-03T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135701 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-135701 📢 Source: EEF 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135701",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135701:2026-12-03T06:19"
-  },
-  {
-   "ts": "2026-12-03T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126333 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-126333 📢 Source: EEF 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126333",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126333:2026-12-03T06:19"
   }
  ]
 }
