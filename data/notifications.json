@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-03T22:19:07+00:00",
+ "generated_at": "2026-12-03T22:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144453 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-144453 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True AgentCrew before 0.25.1 contains a server-side request forgery and local file read vulne",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144453",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144453:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144451 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144451 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveabl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144451",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144451:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144450 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144450 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False galpy through 1.12.2 contains an insecure deserialization vulnerability that allows att",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144450",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144450:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144449 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144449 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144449",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144449:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144448 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144448 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Cell-ACDC through 1.9.0 contains a code injection vulnerability that allows attackers t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144448",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144448:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144447 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144447 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False MassCube before 1.2.23 contains an insecure deserialization vulnerability that allows a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144447",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144447:2026-12-03T22:49"
+  },
+  {
+   "ts": "2026-12-03T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144446 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-144446 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False bitproto before 1.3.3 contains a code injection vulnerability that allows attackers to ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144446",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144446:2026-12-03T22:49"
+  },
   {
    "ts": "2026-12-03T22:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-129902",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129902:2026-12-03T12:49"
-  },
-  {
-   "ts": "2026-12-03T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126635 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-126635 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OD",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126635",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126635:2026-12-03T12:49"
-  },
-  {
-   "ts": "2026-12-03T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-122029 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-122029 📢 Source: apache 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in Apache Camel Hazelcast component. This i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122029",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122029:2026-12-03T12:49"
-  },
-  {
-   "ts": "2026-12-03T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-121883 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-121883 📢 Source: apache 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in Apache Camel Netty component. This issue",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121883",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121883:2026-12-03T12:49"
-  },
-  {
-   "ts": "2026-12-03T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119026 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-119026 📢 Source: apache 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Improper Authentication vulnerability in Apache Camel OAuth component. This issue affects A",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119026",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119026:2026-12-03T12:49"
-  },
-  {
-   "ts": "2026-12-03T12:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-115689 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-115689 📢 Source: apache 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Improper Authentication vulnerability in Apache Camel Netty HTTP component. This issue ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115689",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115689:2026-12-03T12:19"
-  },
-  {
-   "ts": "2026-12-03T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115278 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-115278 📢 Source: apache 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Certificate Validation vulnerability in Apache Camel Vert.x components. This issue",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115278",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115278:2026-12-03T12:19"
-  },
-  {
-   "ts": "2026-12-03T12:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-112253 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-112253 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Restriction of XML External Entity Reference vulnerability in Apache Camel XSLT Sa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112253",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112253:2026-12-03T12:19"
   }
  ]
 }
