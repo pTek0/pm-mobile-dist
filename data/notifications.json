@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-03T06:49:07+00:00",
+ "generated_at": "2026-12-03T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T07:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-18919 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-18919 📢 Source: synology 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True An improper neutralization of special elements used in an SQL command vulnerability in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18919",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18919:2026-12-03T07:19"
+  },
+  {
+   "ts": "2026-12-03T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-16549 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-16549 📢 Source: synology 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A missing authorization vulnerability in Central Management System package in DSM before 2",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-16549",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-16549:2026-12-03T07:19"
+  },
+  {
+   "ts": "2026-12-03T07:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-13660 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-13660 📢 Source: synology 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True A missing authorization vulnerability in Central Management System package in DSM befo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13660",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13660:2026-12-03T07:19"
+  },
   {
    "ts": "2026-12-03T06:19:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://words.filippo.io/nsa-advisory/",
    "source": "Hacker News",
    "id": "community:https://words.filippo.io/nsa-advisory/:2026-12-02T23:19"
-  },
-  {
-   "ts": "2026-12-02T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Anthropic and OpenAI should release their secret internal mo",
-   "body": "Hacker News · 점수 335",
-   "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "source": "Hacker News",
-   "id": "community:https://www.dwarkesh.com/p/no-internal-external-gap:2026-12-02T23:19"
-  },
-  {
-   "ts": "2026-12-02T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135265 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135265 📢 Source: HashiCorp 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False HashiCorp Consul Community Edition and Consul Enterprise up to 2.1.0 are vulnerable to ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135265",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135265:2026-12-02T22:49"
-  },
-  {
-   "ts": "2026-12-02T22:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141544 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-141544 📢 Source: github-security-advisories 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True ### Impact Apps using an Email or Phone OTP provider could allow an una",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141544",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141544:2026-12-02T22:19"
   }
  ]
 }
