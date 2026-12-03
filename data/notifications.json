@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-03T08:49:07+00:00",
+ "generated_at": "2026-12-03T09:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125689 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-125689 📢 Source: TV 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True An out-of-bounds write vulnerability in TeamViewer Full Client prior to version 15.84 has been ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125689",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125689:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125688 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-125688 📢 Source: TV 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for Linux prior to",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125688",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125688:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125687 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-125687 📢 Source: TV 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Improper access control in the local inter-process communication (IPC) interface of the TeamView",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125687",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125687:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125686 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-125686 📢 Source: TV 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125686",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125686:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-118469 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-118469 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in 389 Directory Server. The Virtual List View (VLV) request control's bef",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118469",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118469:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111586 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-111586 📢 Source: TV 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper limitation of a pathname to a restricted directory in the remote file transfer functio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111586",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111586:2026-12-03T09:19"
+  },
+  {
+   "ts": "2026-12-03T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-92373 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-92373 📢 Source: TV 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Improper access control in the local inter-process communication (IPC) interface of TeamViewer ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92373",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92373:2026-12-03T09:19"
+  },
   {
    "ts": "2026-12-03T08:19:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-129270",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129270:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-131585 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-131585 📢 Source: ibm 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True IBM AIX 7.2, and 7.3 and VIOS 4.1 NIM could allow an unauthenticated attacker under certain co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-131585",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-131585:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127176 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-127176 📢 Source: ibm 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False IBM PowerVM VIOS 4.1 could allow a local authorized user to escalate their privileges due an ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127176",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127176:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126931 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-126931 📢 Source: ibm 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a local attacker to gain elevated privileges or",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126931",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126931:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126924 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-126924 📢 Source: ibm 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True IBM AIX 7.2, and 7.3 and VIOS 4.1 NIM could allow an authenticated attacker to execute valid N",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126924",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126924:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126923 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-126923 📢 Source: ibm 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True IBM AIX 7.2, and 7.3 and VIOS 4.1 NIM could allow a remote authenticated attacker to bypass se",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126923",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126923:2026-12-03T02:19"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-13136 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-13136 📢 Source: synology 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True An incorrect authorization in the remote service of Synology MailPlus Server before 4.0",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13136",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13136:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138179 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-138179 📢 Source: ibm 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a local attacker to execute arbitrary code with",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138179",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138179:2026-12-03T01:49"
   }
  ]
 }
