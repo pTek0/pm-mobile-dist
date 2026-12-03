@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-03T07:49:07+00:00",
+ "generated_at": "2026-12-03T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-92352 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-92352 📢 Source: Unisoc 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Transient DOS when processing a malformed 5G NR RRC setup message due to improper input val",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92352",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92352:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-92351 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-92351 📢 Source: Unisoc 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Transient DOS when processing a malformed 5G NR RRC message due to improper input validatio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92351",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92351:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-92350 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-92350 📢 Source: Unisoc 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Transient DOS when processing a malformed sequence of messages after UE registration due to",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92350",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92350:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-88254 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-88254 📢 Source: Unisoc 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Memory Corruption when processing an H.264 video stream due to an integer overflow. 📅 Publi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-88254",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-88254:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-88253 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-88253 📢 Source: Unisoc 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: False Memory Corruption when processing a malformed JPEG image due to a missing bounds check.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-88253",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-88253:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59384 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-59384 📢 Source: vmware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False During parallel state execution, the state compiler pickled the __context__ dictionary with",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59384",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59384:2026-12-03T08:19"
+  },
+  {
+   "ts": "2026-12-03T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-59325 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-59325 📢 Source: vmware 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True pkg.installed and pkg.install skipped GPG signature verification for packages installed with",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59325",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59325:2026-12-03T08:19"
+  },
   {
    "ts": "2026-12-03T07:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138179",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138179:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138178 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-138178 📢 Source: ibm 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a local attacker to execute arbitrary code due ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138178",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138178:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-121835 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-121835 📢 Source: ibm 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary comma",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121835",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121835:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-119106 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-119106 📢 Source: ibm 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119106:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T01:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2025-15660 (CVSS 9.6)",
-   "body": "🚨 CVE-2025-15660 📢 Source: synology 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: False A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2025-15660",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-15660:2026-12-03T01:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142693 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-142693 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True walt.id Wallet API v2 before 1.2.1 contains an unauthenticated server-side request forge",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142693",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142693:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142692 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-142692 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pound 4.17 before 4.24 contains an integer underflow vulnerability in the list-valued he",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142692",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142692:2026-12-03T00:49"
-  },
-  {
-   "ts": "2026-12-03T00:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-142691 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-142691 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass and path tra",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142691",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142691:2026-12-03T00:49"
   }
  ]
 }
