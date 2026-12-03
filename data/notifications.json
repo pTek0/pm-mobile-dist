@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-03T03:49:07+00:00",
+ "generated_at": "2026-12-03T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T04:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-84107 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-84107 📢 Source: ibm 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False IBM Guardium Data Protection 12.2 could allow a local attacker to obtain sensitive information",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84107",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84107:2026-12-03T04:19"
+  },
+  {
+   "ts": "2026-12-03T04:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-125618 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-125618 📢 Source: ibm 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125618",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125618:2026-12-03T04:19"
+  },
   {
    "ts": "2026-12-03T03:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142044",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142044:2026-12-02T21:49"
-  },
-  {
-   "ts": "2026-12-02T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142043 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-142043 📢 Source: JetBrains 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet we",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142043",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142043:2026-12-02T21:49"
-  },
-  {
-   "ts": "2026-12-02T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136858 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-136858 📢 Source: JetBrains 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136858",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136858:2026-12-02T21:49"
   }
  ]
 }
