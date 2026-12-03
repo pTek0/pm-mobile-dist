@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-03T03:19:07+00:00",
+ "generated_at": "2026-12-03T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-03T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133442 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-133442 📢 Source: ibm 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Hibernate ORM 7.0.0.Beta2 through 7.2.25.Final, 7.3.0.CR1 through 7.4.16.Final, and 8.0.0.Alph",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133442",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133442:2026-12-03T03:49"
+  },
   {
    "ts": "2026-12-03T02:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-136858",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136858:2026-12-02T21:49"
-  },
-  {
-   "ts": "2026-12-02T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136959 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-136959 📢 Source: Sonatype 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Sonatype Nexus Repository 3 CE/Pro does not treat the Git submodules of a proxied CocoaPo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136959",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136959:2026-12-02T21:49"
   }
  ]
 }
