@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-04T13:49:08+00:00",
+ "generated_at": "2026-12-04T14:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T14:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144944 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-144944 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorizat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144944",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144944:2026-12-04T14:19"
+  },
   {
    "ts": "2026-12-04T13:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144674",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144674:2026-12-04T01:49"
-  },
-  {
-   "ts": "2026-12-04T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144673 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144673 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True UVdesk core-framework through 1.1.7 contains a privilege escalation vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144673",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144673:2026-12-04T01:49"
   }
  ]
 }
