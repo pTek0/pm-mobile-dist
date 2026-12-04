@@ -1,7 +1,137 @@
 {
- "generated_at": "2026-12-04T19:19:07+00:00",
+ "generated_at": "2026-12-04T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120100 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-120100 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the Site Search AJAX action in dotCMS versions before 26.10.29-0",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120100",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120100:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120099 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-120099 📢 Source: dotCMS 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the Rules engine in dotCMS versions before 26.10.29-01 allows an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120099",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120099:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120098 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-120098 📢 Source: dotCMS 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the Login As feature (/api/v1/users/loginas) in dotCMS versions ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120098",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120098:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120097 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-120097 📢 Source: dotCMS 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False Insufficient restrictions on Velocity view tools during content field rendering in dotCMS ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120097",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120097:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120096 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-120096 📢 Source: dotCMS 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the push publishing endpoints REST API (/api/v1/environments/endp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120096",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120096:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120094 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-120094 📢 Source: dotCMS 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the dotAI embeddings endpoint (POST /api/v1/ai/embeddings) in do",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120094",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120094:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120093 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-120093 📢 Source: dotCMS 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Improper privilege management in the Velocity viewtools $cmsuser, $contents, $categories a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120093",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120093:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120088 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-120088 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the Roles & Tools DWR methods RoleAjax.saveRolePermission, saveRo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120088",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120088:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-116974 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-116974 📢 Source: dotCMS 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False The GraphQL response cache for /api/v1/graphql in dotCMS before 26.10.23-02 (25.07.10 LTS ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116974",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116974:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-116973 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-116973 📢 Source: dotCMS 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the push-publishing bundle upload endpoints (POST /api/bundle, P",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116973",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116973:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-116971 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-116971 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the Apps configuration API (AppsAPI and the /api/v1/apps REST end",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116971",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116971:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115992 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-115992 📢 Source: dotCMS 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Improper authorization in user role management (the UserAjax.updateUserRoles DWR method us",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115992",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115992:2026-12-04T19:49"
+  },
+  {
+   "ts": "2026-12-04T19:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115991 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-115991 📢 Source: dotCMS 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: False Exposure of sensitive information in the content lock-check endpoints (PUT /api/conten",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115991",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115991:2026-12-04T19:49"
+  },
   {
    "ts": "2026-12-04T19:19:06+00:00",
    "level": "important",
@@ -371,136 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145037",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145037:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144969 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144969 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True ZITADEL 4.0.0 before 4.20.8 contains an account takeover vulnerability in Login V2 that ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144969",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144969:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144965 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-144965 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Docutils before 0.23.1 contains a local file disclosure vulnerability in the HTML and OD",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144965",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144965:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144963 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-144963 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Docutils before 0.23.1 contains a TeX injection vulnerability in the LaTeX writer that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144963",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144963:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144962 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144962 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144962",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144962:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-144956 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-144956 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Hoverfly before 1.12.17 contains an improper certificate validation vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144956",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144956:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144951 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144951 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Sync-in Server 2.4.0 before 2.6.1 contains a regular expression denial of service vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144951",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144951:2026-12-04T15:19"
-  },
-  {
-   "ts": "2026-12-04T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144944 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144944 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorizat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144944",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144944:2026-12-04T14:19"
-  },
-  {
-   "ts": "2026-12-04T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139828 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-139828 📢 Source: TR-CERT 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an LDAP query ('LDAP injection') vulne",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139828",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139828:2026-12-04T13:49"
-  },
-  {
-   "ts": "2026-12-04T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139866 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-139866 📢 Source: TR-CERT 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Authorization bypass through User-Controlled key vulnerability in TÜBİTAK BİLGEM Yazılım T",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139866",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139866:2026-12-04T13:19"
-  },
-  {
-   "ts": "2026-12-04T12:49:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136376 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-136376 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - SQL injection in search time filters in JoomRecipe e",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136376",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136376:2026-12-04T12:49"
-  },
-  {
-   "ts": "2026-12-04T12:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136372 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-136372 📢 Source: Joomla 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Invoice PDFs stored in publicly accessible folder in Joo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136372",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136372:2026-12-04T12:49"
-  },
-  {
-   "ts": "2026-12-04T12:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129782 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-129782 📢 Source: INCIBE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Out-of-bounds write in the zwlr_virtual_pointer_v1 protocol implementation of Hyprland for",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129782",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129782:2026-12-04T12:49"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136369 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-136369 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomInvoice extensi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136369",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136369:2026-12-04T12:19"
   }
  ]
 }
