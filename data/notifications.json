@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-04T20:49:07+00:00",
+ "generated_at": "2026-12-04T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130019 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-130019 📢 Source: apache 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True When a table is loaded or committed, Polaris read the table metadata file from the table's ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130019",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130019:2026-12-04T21:19"
+  },
+  {
+   "ts": "2026-12-04T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-129974 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-129974 📢 Source: apache 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True When a table was renamed into a different namespace, Polaris did not validate the table's s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129974",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129974:2026-12-04T21:19"
+  },
+  {
+   "ts": "2026-12-04T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115980 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-115980 📢 Source: dotCMS 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Three issues in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v23, were ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115980",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115980:2026-12-04T21:19"
+  },
   {
    "ts": "2026-12-04T20:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145051",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145051:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145046 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-145046 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FreeRDP before 3.33.1 contains a denial of service vulnerability in progressive_surface_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145046",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145046:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145044 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-145044 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FreeRDP before 3.33.1 contains an uncontrolled resource consumption vulnerability in the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145044:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145043 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-145043 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Stoatchat through 0.16.1 contains a missing authorization vulnerability in the PATCH /se",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145043",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145043:2026-12-04T16:19"
   }
  ]
 }
