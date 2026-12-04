@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-04T22:19:07+00:00",
+ "generated_at": "2026-12-04T22:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T22:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-108367 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-108367 📢 Source: hp 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Potential local privilege escalation vulnerabilities have been identified in the Fortemedia AP",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108367",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108367:2026-12-04T22:49"
+  },
+  {
+   "ts": "2026-12-04T22:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135761 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-135761 📢 Source: flexera 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A relative path traversal vulnerability in Revenera FlexNet Publisher lmadmin versions 11.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135761",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135761:2026-12-04T22:49"
+  },
   {
    "ts": "2026-12-04T22:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145182",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145182:2026-12-04T17:19"
-  },
-  {
-   "ts": "2026-12-04T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145179 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-145179 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True StoreEngine before 2.7.1 contains a missing authorization vulnerability that allows unau",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145179",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145179:2026-12-04T17:19"
-  },
-  {
-   "ts": "2026-12-04T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145176 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-145176 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True quinn-proto 0.11.0 before 0.11.18 contains a denial of service vulnerability that allows",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145176",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145176:2026-12-04T17:19"
   }
  ]
 }
