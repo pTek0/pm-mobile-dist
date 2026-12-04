@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-04T15:49:07+00:00",
+ "generated_at": "2026-12-04T16:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145055 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-145055 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145055",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145055:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145051 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-145051 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the Log",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145051",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145051:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145046 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145046 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FreeRDP before 3.33.1 contains a denial of service vulnerability in progressive_surface_",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145046",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145046:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145044 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145044 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FreeRDP before 3.33.1 contains an uncontrolled resource consumption vulnerability in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145044",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145044:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145043 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145043 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Stoatchat through 0.16.1 contains a missing authorization vulnerability in the PATCH /se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145043",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145043:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145042 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-145042 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Zebra zebrad before 7.1.0 and zebra-state before 17.0.0 contain a memory exhaustion vuln",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145042",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145042:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145040 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-145040 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145040",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145040:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145039 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-145039 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the pro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145039",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145039:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145038 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-145038 📢 Source: VulnCheck 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerabilit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145038",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145038:2026-12-04T16:19"
+  },
+  {
+   "ts": "2026-12-04T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145037 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145037 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows rem",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145037",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145037:2026-12-04T16:19"
+  },
   {
    "ts": "2026-12-04T15:19:06+00:00",
    "level": "general",
@@ -401,106 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-81135",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81135:2026-12-04T09:19"
-  },
-  {
-   "ts": "2026-12-04T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81133 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-81133 📢 Source: dell 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81133",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81133:2026-12-04T09:19"
-  },
-  {
-   "ts": "2026-12-04T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138128 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-138128 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138128",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138128:2026-12-04T09:19"
-  },
-  {
-   "ts": "2026-12-04T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136044 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-136044 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136044:2026-12-04T09:19"
-  },
-  {
-   "ts": "2026-12-04T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-118966 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-118966 📢 Source: Nokia 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauth",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118966",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118966:2026-12-04T09:19"
-  },
-  {
-   "ts": "2026-12-04T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144736 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144736 📢 Source: twcert 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The S-HR Human Resource Management System developed by Interinfo has an Arbitrary File Read",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144736",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144736:2026-12-04T06:49"
-  },
-  {
-   "ts": "2026-12-04T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-105108 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-105108 📢 Source: TuranSec 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False An OS command injection vulnerability in the diagnostic utilities (Ping6, Tracert, Ping,",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105108",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105108:2026-12-04T02:49"
-  },
-  {
-   "ts": "2026-12-04T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-105102 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-105102 📢 Source: TuranSec 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105102",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105102:2026-12-04T02:49"
-  },
-  {
-   "ts": "2026-12-04T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-105104 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-105104 📢 Source: TuranSec 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: False Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105104",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105104:2026-12-04T02:49"
-  },
-  {
-   "ts": "2026-12-04T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-105103 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-105103 📢 Source: TuranSec 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: False A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105103",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105103:2026-12-04T02:49"
-  },
-  {
-   "ts": "2026-12-04T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-105101 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-105101 📢 Source: TuranSec 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False An OS command injection vulnerability in the ping diagnostic function ( InternetState.ja",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105101",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105101:2026-12-04T02:49"
   }
  ]
 }
