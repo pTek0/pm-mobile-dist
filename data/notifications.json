@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-04T21:49:07+00:00",
+ "generated_at": "2026-12-04T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135760 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-135760 📢 Source: flexera 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True External control of a file path in Revenera FlexNet Publisher lmadmin versions 11.19.10 an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135760",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135760:2026-12-04T22:19"
+  },
+  {
+   "ts": "2026-12-04T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135759 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-135759 📢 Source: flexera 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True A directory traversal vulnerability in the importLicense function of Revenera FlexNet Publis",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135759",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135759:2026-12-04T22:19"
+  },
   {
    "ts": "2026-12-04T21:49:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145176",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145176:2026-12-04T17:19"
-  },
-  {
-   "ts": "2026-12-04T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145173 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-145173 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False radare2 6.1.6 through 6.2.6 contains an OS command injection vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145173",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145173:2026-12-04T17:19"
-  },
-  {
-   "ts": "2026-12-04T16:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145165 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-145165 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in removeSubsets() that al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145165",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145165:2026-12-04T16:49"
   }
  ]
 }
