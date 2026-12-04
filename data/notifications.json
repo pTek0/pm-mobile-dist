@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-04T13:19:08+00:00",
+ "generated_at": "2026-12-04T13:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-139828 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-139828 📢 Source: TR-CERT 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an LDAP query ('LDAP injection') vulne",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139828",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139828:2026-12-04T13:49"
+  },
   {
    "ts": "2026-12-04T13:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144673",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144673:2026-12-04T01:49"
-  },
-  {
-   "ts": "2026-12-04T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144669 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144669 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Combodo iTop through 3.3.0-1 contains an SQL injection vulnerability that allows authent",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144669",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144669:2026-12-04T01:49"
   }
  ]
 }
