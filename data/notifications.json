@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-04T10:49:08+00:00",
+ "generated_at": "2026-12-04T11:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Qwen4-35B-A3B",
+   "body": "Hacker News · 점수 732",
+   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hacker News",
+   "id": "community:https://huggingface.co/Qwen/Qwen4-35B-A3B:2026-12-04T11:19"
+  },
+  {
+   "ts": "2026-12-04T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] I quit big tech to build with AI",
+   "body": "Hacker News · 점수 612",
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "source": "Hacker News",
+   "id": "community:https://drawsolve.com/blog/building-with-ai:2026-12-04T11:19"
+  },
+  {
+   "ts": "2026-12-04T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Post-quantum key exchange in Tailscale v1.106",
+   "body": "Hacker News · 점수 442",
+   "link": "https://tailscale.com/blog/pqc-key-exchange",
+   "source": "Hacker News",
+   "id": "community:https://tailscale.com/blog/pqc-key-exchange:2026-12-04T11:19"
+  },
+  {
+   "ts": "2026-12-04T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "body": "Hacker News · 점수 341",
+   "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "source": "Hacker News",
+   "id": "community:https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090:2026-12-04T11:19"
+  },
+  {
+   "ts": "2026-12-04T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] YouTube TV’s base plan now costs $89.99 per month after a pr",
+   "body": "Lemmy · technology · 점수 298",
+   "link": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.theverge.com/streaming/1049530/youtube-tv-price-increase:2026-12-04T11:19"
+  },
   {
    "ts": "2026-12-04T09:49:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "source": "Hacker News",
    "id": "community:https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html:2026-12-03T23:19"
-  },
-  {
-   "ts": "2026-12-03T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144453 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144453 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True AgentCrew before 0.25.1 contains a server-side request forgery and local file read vulne",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144453",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144453:2026-12-03T22:49"
-  },
-  {
-   "ts": "2026-12-03T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144451 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-144451 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveabl",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144451",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144451:2026-12-03T22:49"
-  },
-  {
-   "ts": "2026-12-03T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144450 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-144450 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False galpy through 1.12.2 contains an insecure deserialization vulnerability that allows att",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144450",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144450:2026-12-03T22:49"
-  },
-  {
-   "ts": "2026-12-03T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144449 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-144449 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144449",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144449:2026-12-03T22:49"
-  },
-  {
-   "ts": "2026-12-03T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144448 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-144448 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Cell-ACDC through 1.9.0 contains a code injection vulnerability that allows attackers t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144448",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144448:2026-12-03T22:49"
   }
  ]
 }
