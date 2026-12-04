@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-04T21:19:07+00:00",
+ "generated_at": "2026-12-04T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145360 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-145360 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability tha",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145360",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145360:2026-12-04T21:49"
+  },
+  {
+   "ts": "2026-12-04T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145359 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-145359 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145359",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145359:2026-12-04T21:49"
+  },
+  {
+   "ts": "2026-12-04T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145358 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145358 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145358",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145358:2026-12-04T21:49"
+  },
+  {
+   "ts": "2026-12-04T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145355 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145355 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows N",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145355",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145355:2026-12-04T21:49"
+  },
   {
    "ts": "2026-12-04T21:19:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145165",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145165:2026-12-04T16:49"
-  },
-  {
-   "ts": "2026-12-04T16:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145164 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-145164 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145164",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145164:2026-12-04T16:49"
-  },
-  {
-   "ts": "2026-12-04T16:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145157 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-145157 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True orange-orm before 5.6.1 contains an authorization bypass vulnerability that allows authe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145157",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145157:2026-12-04T16:49"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145055 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-145055 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145055",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145055:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145051 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-145051 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the Log",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145051",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145051:2026-12-04T16:19"
   }
  ]
 }
