@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-04T20:19:08+00:00",
+ "generated_at": "2026-12-04T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120770 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-120770 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the cache (/api/v1/caches), Redis (/api/v1/redis) and JVM informa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120770",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120770:2026-12-04T20:49"
+  },
+  {
+   "ts": "2026-12-04T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120767 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-120767 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy content save (ContentletAjax DWR endpoint) in dotCMS v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120767",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120767:2026-12-04T20:49"
+  },
+  {
+   "ts": "2026-12-04T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120766 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-120766 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy menu link and container publishing actions and the sha",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120766",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120766:2026-12-04T20:49"
+  },
+  {
+   "ts": "2026-12-04T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120765 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-120765 📢 Source: dotCMS 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False Deserialization of untrusted data in the Redis cache and pub/sub codecs in dotCMS versions",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120765",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120765:2026-12-04T20:49"
+  },
+  {
+   "ts": "2026-12-04T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120762 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-120762 📢 Source: dotCMS 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the push-publish bundle receiver (user import handler) in dotCMS",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120762",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120762:2026-12-04T20:49"
+  },
   {
    "ts": "2026-12-04T19:49:06+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145043",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145043:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145042 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-145042 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Zebra zebrad before 7.1.0 and zebra-state before 17.0.0 contain a memory exhaustion vuln",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145042",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145042:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145040 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-145040 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145040",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145040:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145039 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-145039 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the pro",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145039",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145039:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145038 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-145038 📢 Source: VulnCheck 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145038",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145038:2026-12-04T16:19"
-  },
-  {
-   "ts": "2026-12-04T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145037 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-145037 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows rem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145037",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145037:2026-12-04T16:19"
   }
  ]
 }
