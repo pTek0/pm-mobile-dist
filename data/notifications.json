@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-04T23:19:07+00:00",
+ "generated_at": "2026-12-04T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145488 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-145488 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True GPAC through 26.07.0 contains a NULL pointer dereference vulnerability that allows attac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145488",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145488:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144497 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-144497 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144497",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144497:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Avoiding embarrassment is getting expensive",
+   "body": "Hacker News · 점수 424",
+   "link": "https://tornikeo.com/avoiding-embarrassment/",
+   "source": "Hacker News",
+   "id": "community:https://tornikeo.com/avoiding-embarrassment/:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Grand Theft Auto 6 Piracy Surges as Unofficial PC Version Sp",
+   "body": "Lemmy · technology · 점수 411",
+   "link": "https://www.cnet.com/tech/gaming/grand-theft-auto-6-pc-version-piracy/",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.cnet.com/tech/gaming/grand-theft-auto-6-pc-version-piracy/:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] How I almost found the eMudhra d=4 Private Key",
+   "body": "Hacker News · 점수 338",
+   "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "source": "Hacker News",
+   "id": "community:https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] CleanYourTV: Remove Ads and Bloat from Android TV and Google",
+   "body": "Hacker News · 점수 329",
+   "link": "https://cleanyour.tv",
+   "source": "Hacker News",
+   "id": "community:https://cleanyour.tv:2026-12-04T23:49"
+  },
+  {
+   "ts": "2026-12-04T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Got PQC?",
+   "body": "Hacker News · 점수 287",
+   "link": "https://www.gotpqc.com",
+   "source": "Hacker News",
+   "id": "community:https://www.gotpqc.com:2026-12-04T23:49"
+  },
   {
    "ts": "2026-12-04T23:19:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115978",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115978:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-115977 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-115977 📢 Source: dotCMS 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: False Improper verification of SAML responses in the bundled dotSAML plugin in dotCMS versio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115977",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115977:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115976 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-115976 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of SQL in the container \"Sort contentlets by\" setting in dotCMS ve",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115976",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115976:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115527 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-115527 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of SQL input in the Accessibility Checker (the POST /api/v1/acheck",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115527",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115527:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115526 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-115526 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy DWR PermissionAjax methods resetAssetPermissions and s",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115526",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115526:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115525 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-115525 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the legacy bulk workflow action handler (WfTaskAjax.executeActio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115525",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115525:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115524 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-115524 📢 Source: dotCMS 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Path traversal in the push-publish bundle receiver (BundlePublisherResource, /api/bundlePu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115524",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115524:2026-12-04T19:19"
-  },
-  {
-   "ts": "2026-12-04T19:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-115523 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-115523 📢 Source: dotCMS 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: False Improper authorization in the legacy push-publishing endpoint and environment manageme",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115523",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115523:2026-12-04T19:19"
   }
  ]
 }
