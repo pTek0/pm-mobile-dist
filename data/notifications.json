@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-04T17:19:07+00:00",
+ "generated_at": "2026-12-04T17:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T17:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-144337 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-144337 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored c",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144337",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144337:2026-12-04T17:49"
+  },
   {
    "ts": "2026-12-04T17:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "source": "Hacker News",
    "id": "community:https://huggingface.co/Qwen/Qwen4-35B-A3B:2026-12-04T11:19"
-  },
-  {
-   "ts": "2026-12-04T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] I quit big tech to build with AI",
-   "body": "Hacker News · 점수 612",
-   "link": "https://drawsolve.com/blog/building-with-ai",
-   "source": "Hacker News",
-   "id": "community:https://drawsolve.com/blog/building-with-ai:2026-12-04T11:19"
   }
  ]
 }
