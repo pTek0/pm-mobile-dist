@@ -1,7 +1,147 @@
 {
- "generated_at": "2026-12-04T18:49:07+00:00",
+ "generated_at": "2026-12-04T19:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-64884 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-64884 📢 Source: dotCMS 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: False An incomplete restricted-class check in the Velocity template sandbox (SecureIntrospect",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-64884",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-64884:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-64883 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-64883 📢 Source: dotCMS 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: False Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV temporary-file C",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-64883",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-64883:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115986 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-115986 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the folder move operation (FolderAPI.move) in dotCMS versions bef",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115986",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115986:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115985 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-115985 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in several legacy DWR methods in dotCMS versions prior to 26.10.22-0",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115985",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115985:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115984 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-115984 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing or incorrect authorization checks in several legacy Struts actions in dotCMS allow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115984",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115984:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115979 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-115979 📢 Source: dotCMS 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Insertion of sensitive information into a log file in the push publishing receiver in dotC",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115979",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115979:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115978 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-115978 📢 Source: dotCMS 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False Insertion of sensitive information into a log file in the push publishing receiver (for ex",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115978",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115978:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115977 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-115977 📢 Source: dotCMS 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: False Improper verification of SAML responses in the bundled dotSAML plugin in dotCMS versio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115977",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115977:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115976 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-115976 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of SQL in the container \"Sort contentlets by\" setting in dotCMS ve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115976",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115976:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115527 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-115527 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of SQL input in the Accessibility Checker (the POST /api/v1/acheck",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115527",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115527:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115526 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-115526 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy DWR PermissionAjax methods resetAssetPermissions and s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115526",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115526:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115525 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-115525 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper authorization in the legacy bulk workflow action handler (WfTaskAjax.executeActio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115525",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115525:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115524 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-115524 📢 Source: dotCMS 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Path traversal in the push-publish bundle receiver (BundlePublisherResource, /api/bundlePu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115524",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115524:2026-12-04T19:19"
+  },
+  {
+   "ts": "2026-12-04T19:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115523 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-115523 📢 Source: dotCMS 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: False Improper authorization in the legacy push-publishing endpoint and environment manageme",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115523",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115523:2026-12-04T19:19"
+  },
   {
    "ts": "2026-12-04T18:49:07+00:00",
    "level": "general",
@@ -361,146 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-136369",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136369:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136368 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136368 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unauthenticated IDOR in public invoice and quote view in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136368",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136368:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136360 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-136360 📢 Source: Joomla 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Exposure of secret code and API keys in JoomMedia extens",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136360",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136360:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125736 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-125736 📢 Source: Zohocorp 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ZohoCorp ManageEngine Applications Manager versions 182000 and below were affected by an ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125736",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125736:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136358 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-136358 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomMedia extension",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136358",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136358:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123027 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-123027 📢 Source: Zohocorp 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True ZohoCorp ManageEngine Applications Manager versions 182600 and below were affected by an im",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123027",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123027:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119614 (CVSS 7.9)",
-   "body": "🚨 CVE-2026-119614 📢 Source: redhat 💣 CVSS Score: 7.9 (HIGH) 📡 Remotely Exploitable: False A flaw was found in CRIU. This vulnerability allows an attacker to break container isolati",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119614",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119614:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136364 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-136364 📢 Source: Joomla 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unrestricted file upload in JoomMedia extension 1.0.0-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136364",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136364:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] 1.1.1.1 is a palindrome",
-   "body": "Lobsters · 점수 56",
-   "link": "https://cachebag.sh/journal/palindrome/",
-   "source": "Lobsters",
-   "id": "community:https://cachebag.sh/journal/palindrome/:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI likely behind wave of successful cyberattacks hitting Jap",
-   "body": "Lemmy · technology · 점수 50",
-   "link": "https://www.heise.de/en/news/AI-likely-behind-wave-of-successful-cyberattacks-hitting-Japan-11542967.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.heise.de/en/news/AI-likely-behind-wave-of-successful-cyberattacks-hitting-Japan-11542967.html:2026-12-04T12:19"
-  },
-  {
-   "ts": "2026-12-04T11:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-130609 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-130609 📢 Source: TR-CERT 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130609",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130609:2026-12-04T11:49"
-  },
-  {
-   "ts": "2026-12-04T11:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-121827 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-121827 📢 Source: Zohocorp 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121827",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121827:2026-12-04T11:49"
-  },
-  {
-   "ts": "2026-12-04T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Everyone's focused on Flock, meanwhile NYPD and other police",
-   "body": "Lemmy · technology · 점수 182",
-   "link": "https://en.wikipedia.org/wiki/Domain_Awareness_System",
-   "source": "Lemmy · technology",
-   "id": "community:https://en.wikipedia.org/wiki/Domain_Awareness_System:2026-12-04T11:49"
-  },
-  {
-   "ts": "2026-12-04T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The million data centres in space is NOT a good idea (shocke",
-   "body": "Lemmy · technology · 점수 164",
-   "link": "https://futurism.com/science-energy/one-million-spacex-data-centers-environmental-catastrophe",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/science-energy/one-million-spacex-data-centers-environmental-catastrophe:2026-12-04T11:49"
-  },
-  {
-   "ts": "2026-12-04T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] US banks are sharing Social Security numbers with advertisin",
-   "body": "Lemmy · technology · 점수 115",
-   "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-   "source": "Lemmy · technology",
-   "id": "community:https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/:2026-12-04T11:49"
   }
  ]
 }
