@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-05T11:19:07+00:00",
+ "generated_at": "2026-12-05T11:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-05T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] California to chatbot-weary customers: Starting in 2027, you",
+   "body": "Lemmy · technology · 점수 197",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "source": "Lemmy · technology",
+   "id": "community:https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/:2026-12-05T11:49"
+  },
+  {
+   "ts": "2026-12-05T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Japanese artist creates 600 million fake records with AI to ",
+   "body": "Lemmy · technology · 점수 187",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future:2026-12-05T11:49"
+  },
+  {
+   "ts": "2026-12-05T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Backlash grows in the US over Amazon delivery drones",
+   "body": "Lemmy · technology · 점수 103",
+   "link": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones:2026-12-05T11:49"
+  },
+  {
+   "ts": "2026-12-05T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Post-Quantum GitHub SSH",
+   "body": "Lobsters · 점수 80",
+   "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "source": "Lobsters",
+   "id": "community:https://bauer.codes/post/2026/12/post-quantum-github-ssh/:2026-12-05T11:49"
+  },
   {
    "ts": "2026-12-05T11:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115980",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115980:2026-12-04T21:19"
-  },
-  {
-   "ts": "2026-12-04T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120770 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-120770 📢 Source: dotCMS 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the cache (/api/v1/caches), Redis (/api/v1/redis) and JVM informa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120770",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120770:2026-12-04T20:49"
-  },
-  {
-   "ts": "2026-12-04T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120767 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-120767 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy content save (ContentletAjax DWR endpoint) in dotCMS v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120767",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120767:2026-12-04T20:49"
-  },
-  {
-   "ts": "2026-12-04T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120766 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-120766 📢 Source: dotCMS 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the legacy menu link and container publishing actions and the sha",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120766",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120766:2026-12-04T20:49"
-  },
-  {
-   "ts": "2026-12-04T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120765 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-120765 📢 Source: dotCMS 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False Deserialization of untrusted data in the Redis cache and pub/sub codecs in dotCMS versions",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120765",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120765:2026-12-04T20:49"
   }
  ]
 }
