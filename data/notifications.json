@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-05T10:19:07+00:00",
+ "generated_at": "2026-12-05T10:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-05T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133890 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-133890 📢 Source: openjs 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133890",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133890:2026-12-05T10:49"
+  },
   {
    "ts": "2026-12-05T10:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-120097",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120097:2026-12-04T19:49"
-  },
-  {
-   "ts": "2026-12-04T19:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120096 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-120096 📢 Source: dotCMS 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Missing authorization in the push publishing endpoints REST API (/api/v1/environments/endp",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120096",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120096:2026-12-04T19:49"
   }
  ]
 }
