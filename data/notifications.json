@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-06T07:49:07+00:00",
+ "generated_at": "2026-12-06T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-06T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136104 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-136104 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migratio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136104",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136104:2026-12-06T08:19"
+  },
   {
    "ts": "2026-12-06T00:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135956",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135956:2026-12-05T14:19"
-  },
-  {
-   "ts": "2026-12-05T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135940 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-135940 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135940",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135940:2026-12-05T14:19"
   }
  ]
 }
