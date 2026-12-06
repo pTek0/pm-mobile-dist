@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-06T08:19:07+00:00",
+ "generated_at": "2026-12-06T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-06T08:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145755 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-145755 📢 Source: mitre 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g.,",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145755",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145755:2026-12-06T08:49"
+  },
   {
    "ts": "2026-12-06T08:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135990",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135990:2026-12-05T14:19"
-  },
-  {
-   "ts": "2026-12-05T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135956 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-135956 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in ThimPress LearnPress learnpress allo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135956",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135956:2026-12-05T14:19"
   }
  ]
 }
