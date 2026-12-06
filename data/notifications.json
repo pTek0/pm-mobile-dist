@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-06T15:19:08+00:00",
+ "generated_at": "2026-12-06T15:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-06T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-93466 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-93466 📢 Source: zephyr 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93466",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93466:2026-12-06T15:49"
+  },
+  {
+   "ts": "2026-12-06T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107469 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-107469 📢 Source: zephyr 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107469",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107469:2026-12-06T15:49"
+  },
   {
    "ts": "2026-12-06T15:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145582",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145582:2026-12-06T00:49"
-  },
-  {
-   "ts": "2026-12-06T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145581 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-145581 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js W",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145581",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145581:2026-12-06T00:49"
-  },
-  {
-   "ts": "2026-12-06T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145578 (CVSS 8.9)",
-   "body": "🚨 CVE-2026-145578 📢 Source: VulnCheck 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145578",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145578:2026-12-06T00:49"
   }
  ]
 }
