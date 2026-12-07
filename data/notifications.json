@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-07T20:49:07+00:00",
+ "generated_at": "2026-12-07T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126195 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-126195 📢 Source: GitHub_M 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Ray is an AI compute engine. Prior to 2.57.0, the NumpyDatasource used by the public ray.da",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126195",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126195:2026-12-07T21:19"
+  },
+  {
+   "ts": "2026-12-07T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-62375 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-62375 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, VLVRequestControl.decode ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-62375",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-62375:2026-12-07T21:19"
+  },
+  {
+   "ts": "2026-12-07T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123983 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-123983 📢 Source: hp 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. Th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123983",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123983:2026-12-07T21:19"
+  },
+  {
+   "ts": "2026-12-07T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104819 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-104819 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. F",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104819:2026-12-07T21:19"
+  },
   {
    "ts": "2026-12-07T20:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-124042",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124042:2026-12-07T17:19"
-  },
-  {
-   "ts": "2026-12-07T16:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146705 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-146705 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Tavotsu basesec before 0.2.1 contains a code execution vulnerability that allows attack",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146705",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146705:2026-12-07T16:49"
-  },
-  {
-   "ts": "2026-12-07T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-77245 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-77245 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77245",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77245:2026-12-07T15:49"
-  },
-  {
-   "ts": "2026-12-07T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145373 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-145373 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145373",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145373:2026-12-07T15:49"
-  },
-  {
-   "ts": "2026-12-07T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146677 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-146677 📢 Source: JetBrains 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146677",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146677:2026-12-07T15:49"
   }
  ]
 }
