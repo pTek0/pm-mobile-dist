@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-07T17:19:07+00:00",
+ "generated_at": "2026-12-07T17:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T17:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109872 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-109872 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The ThemeREX Addons plugin for WordPress is vulnerable to Directory Traversal in all ver",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109872",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109872:2026-12-07T17:49"
+  },
+  {
+   "ts": "2026-12-07T17:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-84991 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-84991 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True whatsapp-api-js is a TypeScript server agnostic Whatsapp's Official API framework. Prior t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84991",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84991:2026-12-07T17:49"
+  },
+  {
+   "ts": "2026-12-07T17:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-65152 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-65152 📢 Source: nvidia 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False NVIDIA GPU Display Driver for Linux contains a vulnerability in its kernel-mode driver wher",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-65152",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-65152:2026-12-07T17:49"
+  },
   {
    "ts": "2026-12-07T17:19:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141137",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141137:2026-12-07T12:19"
-  },
-  {
-   "ts": "2026-12-07T12:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135217 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135217 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the legacy adaptive streaming (HLS, DASH and MSS) demuxers of GStreamer",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135217",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135217:2026-12-07T12:19"
-  },
-  {
-   "ts": "2026-12-07T12:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135216 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135216 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in GStreamer's robust MPEG audio (MPA-ROBUST) RTP depayloader. A remote, u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135216",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135216:2026-12-07T12:19"
-  },
-  {
-   "ts": "2026-12-07T12:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135214 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135214 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in GStreamer's RTP JPEG 2000 depayloader in gst-plugins-good. A remote, un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135214",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135214:2026-12-07T12:19"
   }
  ]
 }
