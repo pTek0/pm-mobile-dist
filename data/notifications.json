@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-07T16:19:07+00:00",
+ "generated_at": "2026-12-07T16:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T16:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146705 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-146705 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Tavotsu basesec before 0.2.1 contains a code execution vulnerability that allows attack",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146705",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146705:2026-12-07T16:49"
+  },
   {
    "ts": "2026-12-07T15:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-146463",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146463:2026-12-07T08:49"
-  },
-  {
-   "ts": "2026-12-07T08:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-142118 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-142118 📢 Source: airbus 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142118",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142118:2026-12-07T08:49"
   }
  ]
 }
