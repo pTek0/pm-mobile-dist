@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-07T08:19:07+00:00",
+ "generated_at": "2026-12-07T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146463 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-146463 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Electronic Bulletin Board System developed by Excellent Infotek has an Arbitrary Fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146463",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146463:2026-12-07T08:49"
+  },
+  {
+   "ts": "2026-12-07T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142118 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-142118 📢 Source: airbus 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142118",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142118:2026-12-07T08:49"
+  },
+  {
+   "ts": "2026-12-07T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142121 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-142121 📢 Source: airbus 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice serv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142121",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142121:2026-12-07T08:49"
+  },
+  {
+   "ts": "2026-12-07T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142119 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-142119 📢 Source: airbus 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the inte",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142119",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142119:2026-12-07T08:49"
+  },
   {
    "ts": "2026-12-07T07:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145803",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145803:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145801 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-145801 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnera",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145801",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145801:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145800 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-145800 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145800",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145800:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145797 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-145797 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability tha",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145797",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145797:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145796 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-145796 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Lcapy through 1.26 contains a code injection vulnerability that allows attackers to exe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145796",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145796:2026-12-06T15:19"
   }
  ]
 }
