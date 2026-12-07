@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-07T20:19:07+00:00",
+ "generated_at": "2026-12-07T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-62970 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-62970 📢 Source: GitHub_M 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nex",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-62970",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-62970:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123981 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-123981 📢 Source: hp 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. Th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123981",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123981:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123980 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-123980 📢 Source: hp 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. Th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123980",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123980:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123979 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-123979 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123979",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123979:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-119327 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-119327 📢 Source: GitHub_M 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True uv is a Python package and project manager written in Rust. Prior to 0.13.4, the defa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119327",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119327:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115582 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-115582 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True imgproxy is a server for resizing, processing, and converting images. From 3.15.0 to 3.31",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115582",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115582:2026-12-07T20:49"
+  },
+  {
+   "ts": "2026-12-07T20:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-82401 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-82401 📢 Source: GitHub_M 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-82401",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-82401:2026-12-07T20:49"
+  },
   {
    "ts": "2026-12-07T20:19:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-146677",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146677:2026-12-07T15:49"
-  },
-  {
-   "ts": "2026-12-07T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146676 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-146676 📢 Source: JetBrains 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user emai",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146676",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146676:2026-12-07T15:49"
-  },
-  {
-   "ts": "2026-12-07T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146675 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-146675 📢 Source: JetBrains 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146675",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146675:2026-12-07T15:49"
-  },
-  {
-   "ts": "2026-12-07T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2025-59173 (CVSS 8.6)",
-   "body": "🚨 CVE-2025-59173 📢 Source: ERIC 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Ericsson Core Network Operations Manager (CNOM) versions prior to 2.7 contain an External Cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2025-59173",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-59173:2026-12-07T15:19"
-  },
-  {
-   "ts": "2026-12-07T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146666 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-146666 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True SEOChecker for Umbraco CMS 13.0.0 through 13.6.2 contains a path traversal vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146666",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146666:2026-12-07T15:19"
-  },
-  {
-   "ts": "2026-12-07T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146663 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-146663 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False mapdl-archive from 0.2.5 before 0.5.0 contains an insecure deserialization vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146663",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146663:2026-12-07T15:19"
-  },
-  {
-   "ts": "2026-12-07T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146662 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-146662 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False asammdf GUI before 8.8.34 contains a code execution vulnerability that allows local att",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146662",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146662:2026-12-07T15:19"
-  },
-  {
-   "ts": "2026-12-07T15:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146661 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-146661 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146661",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146661:2026-12-07T15:19"
   }
  ]
 }
