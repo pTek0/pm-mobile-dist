@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-07T09:49:07+00:00",
+ "generated_at": "2026-12-07T10:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T10:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-125690 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-125690 📢 Source: TV 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unaut",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125690",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125690:2026-12-07T10:19"
+  },
   {
    "ts": "2026-12-07T08:49:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-107469",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107469:2026-12-06T15:49"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145803 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-145803 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True ACF Frontend Admin 3.30.2 before 3.30.6 contains a missing authorization vulnerability i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145803",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145803:2026-12-06T15:19"
   }
  ]
 }
