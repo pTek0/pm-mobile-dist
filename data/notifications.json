@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-07T06:49:07+00:00",
+ "generated_at": "2026-12-07T07:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146432 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-146432 📢 Source: CIRCL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Pandora's web application fails to enforce authorization checks on several routes that serve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146432",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146432:2026-12-07T07:19"
+  },
+  {
+   "ts": "2026-12-07T07:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146430 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-146430 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The CapturePrivate resource in website/web/ genericapi.py handles POST requests to make ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146430",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146430:2026-12-07T07:19"
+  },
   {
    "ts": "2026-12-07T04:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145669",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145669:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145649 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-145649 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True JeecgBoot before 3.9.6 fails to limit verification attempts for the 6-digit SMS code",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145649",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145649:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145604 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-145604 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Builderz Labs Mission Control 2.1.0 before 2.4.0 contains an authorization bypass vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145604",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145604:2026-12-06T15:19"
   }
  ]
 }
