@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-07T21:49:07+00:00",
+ "generated_at": "2026-12-07T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-100282 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-100282 📢 Source: WDC PSIRT 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False A time-of-check time-of-use race condition in the installers (WDDriveUtilitiesSetup.exe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100282",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100282:2026-12-07T22:19"
+  },
   {
    "ts": "2026-12-07T21:49:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-124049",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124049:2026-12-07T17:19"
-  },
-  {
-   "ts": "2026-12-07T17:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-124048 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-124048 📢 Source: ProgressSoftware 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserializatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-124048",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124048:2026-12-07T17:19"
   }
  ]
 }
