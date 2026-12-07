@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-07T15:19:07+00:00",
+ "generated_at": "2026-12-07T15:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77245 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-77245 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77245",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77245:2026-12-07T15:49"
+  },
+  {
+   "ts": "2026-12-07T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145373 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-145373 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145373",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145373:2026-12-07T15:49"
+  },
+  {
+   "ts": "2026-12-07T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146677 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-146677 📢 Source: JetBrains 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146677",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146677:2026-12-07T15:49"
+  },
+  {
+   "ts": "2026-12-07T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146676 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-146676 📢 Source: JetBrains 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user emai",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146676",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146676:2026-12-07T15:49"
+  },
+  {
+   "ts": "2026-12-07T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146675 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-146675 📢 Source: JetBrains 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146675",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146675:2026-12-07T15:49"
+  },
   {
    "ts": "2026-12-07T15:19:06+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142118",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142118:2026-12-07T08:49"
-  },
-  {
-   "ts": "2026-12-07T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142121 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-142121 📢 Source: airbus 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice serv",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142121",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142121:2026-12-07T08:49"
-  },
-  {
-   "ts": "2026-12-07T08:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-142119 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-142119 📢 Source: airbus 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the inte",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142119",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142119:2026-12-07T08:49"
-  },
-  {
-   "ts": "2026-12-07T07:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146441 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-146441 📢 Source: CIRCL 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo's web interface in the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146441",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146441:2026-12-07T07:49"
-  },
-  {
-   "ts": "2026-12-07T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146432 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-146432 📢 Source: CIRCL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Pandora's web application fails to enforce authorization checks on several routes that serve",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146432",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146432:2026-12-07T07:19"
-  },
-  {
-   "ts": "2026-12-07T07:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-146430 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-146430 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The CapturePrivate resource in website/web/ genericapi.py handles POST requests to make ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146430",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146430:2026-12-07T07:19"
   }
  ]
 }
