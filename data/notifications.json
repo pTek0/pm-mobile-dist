@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-07T07:19:08+00:00",
+ "generated_at": "2026-12-07T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-07T07:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146441 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-146441 📢 Source: CIRCL 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo's web interface in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146441",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146441:2026-12-07T07:49"
+  },
   {
    "ts": "2026-12-07T07:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145796",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145796:2026-12-06T15:19"
-  },
-  {
-   "ts": "2026-12-06T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145669 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-145669 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAP",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145669",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145669:2026-12-06T15:19"
   }
  ]
 }
