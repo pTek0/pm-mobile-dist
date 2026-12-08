@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-08T19:19:08+00:00",
+ "generated_at": "2026-12-08T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77625 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-77625 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True auth-fetch-mcp is an MCP server that lets AI assistants fetch content from authenticated w",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77625",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77625:2026-12-08T19:49"
+  },
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146623 (CVSS 8.9)",
+   "body": "🚨 CVE-2026-146623 📢 Source: AMZN 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning comp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146623",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146623:2026-12-08T19:49"
+  },
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137016 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-137016 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True RabbitMQ is a messaging and streaming broker. From 4.0.0 until 4.0.25, 4.1.16, 4.2.10, an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137016",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137016:2026-12-08T19:49"
+  },
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123346 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-123346 📢 Source: Fortra 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True DCS for Windows contains a path traversal vulnerability in configuration package processing",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123346",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123346:2026-12-08T19:49"
+  },
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77595 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-77595 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77595",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77595:2026-12-08T19:49"
+  },
+  {
+   "ts": "2026-12-08T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-110790 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-110790 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True DataEase is an open source data visualization and analysis tool. Prior to 2.10.26, the au",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110790",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110790:2026-12-08T19:49"
+  },
   {
    "ts": "2026-12-08T19:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-129184",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129184:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129183 (CVSS 9.5)",
-   "body": "🚨 CVE-2026-129183 📢 Source: WatchGuard 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True A stack-based buffer overflow vulnerability in Fireware OS's Management Server conn",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129183",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129183:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129112 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-129112 📢 Source: WatchGuard 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True An injection vulnerability in the WatchGuard System Manager (WSM) Management Server",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129112",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129112:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129106 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-129106 📢 Source: WatchGuard 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write vulnerability in the FireCluster kernel module of WatchGuard Fi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129106:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129093 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-129093 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True An improper authentication vulnerability in the WatchGuard System Manager (WSM) Man",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129093",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129093:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-103934 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-103934 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103934",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103934:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-103633 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-103633 📢 Source: WatchGuard 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True An incorrect calculation of buffer size vulnerability in the WatchGuard Fireware OS H.3",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103633",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103633:2026-12-08T17:19"
   }
  ]
 }
