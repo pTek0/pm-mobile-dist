@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-08T08:49:07+00:00",
+ "generated_at": "2026-12-08T09:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144296 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-144296 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. Starting in version 5.1-milestone-1 and prior to ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144296",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144296:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-140859 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-140859 📢 Source: jpcert 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True JMA Standard Receipt Software WebORCA On-Premises Edition provided by ORCA Management Organ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140859",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140859:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137167 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-137167 📢 Source: jpcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True JMA Standard Receipt Software WebORCA On-Premises Edition provided by ORCA Management Organ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137167",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137167:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115672 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-115672 📢 Source: Hitachi 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Uncontrolled Search Path Element Vulnerability in JP1/Automatic Job Management System 3 - M",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115672",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115672:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115671 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-115671 📢 Source: Hitachi 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Uncontrolled Search Path Element Vulnerability in JP1/Automatic Job Management System 3 for",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115671",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115671:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115670 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-115670 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Reliance on Untrusted Inputs in a Security Decision Vulnerability in JP1/Automatic Job Man",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115670",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115670:2026-12-08T09:19"
+  },
+  {
+   "ts": "2026-12-08T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115669 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-115669 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Heap-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3 - Manag",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115669",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115669:2026-12-08T09:19"
+  },
   {
    "ts": "2026-12-08T08:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-106638",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-106638:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-106637 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-106637 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Versio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-106637",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-106637:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-106636 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-106636 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-106636",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-106636:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129603 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-129603 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129603",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129603:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129600 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-129600 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/I",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129600",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129600:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129597 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-129597 📢 Source: Hitachi 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects J",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129597",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129597:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129596 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-129596 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desk",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129596",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129596:2026-12-08T06:19"
-  },
-  {
-   "ts": "2026-12-08T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129592 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-129592 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects J",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129592",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129592:2026-12-08T06:19"
   }
  ]
 }
