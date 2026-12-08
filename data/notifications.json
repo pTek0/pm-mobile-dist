@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-08T02:19:07+00:00",
+ "generated_at": "2026-12-08T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T02:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142372 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-142372 📢 Source: EEF 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142372",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142372:2026-12-08T02:49"
+  },
+  {
+   "ts": "2026-12-08T02:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146733 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-146733 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affec",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146733",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146733:2026-12-08T02:49"
+  },
   {
    "ts": "2026-12-08T02:19:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-104819",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104819:2026-12-07T21:19"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-62970 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-62970 📢 Source: GitHub_M 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nex",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-62970",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-62970:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123981 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-123981 📢 Source: hp 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. Th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123981",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123981:2026-12-07T20:49"
   }
  ]
 }
