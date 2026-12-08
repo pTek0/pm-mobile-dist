@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-08T06:49:07+00:00",
+ "generated_at": "2026-12-08T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-120164 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-120164 📢 Source: sap 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120164",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120164:2026-12-08T07:19"
+  },
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129608 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-129608 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affect",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129608",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129608:2026-12-08T07:19"
+  },
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107483 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-107483 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Incorrect Authorization Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Int",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107483",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107483:2026-12-08T07:19"
+  },
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107482 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-107482 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Authentication Bypass by Spoofing Vulnerability in JP1/Integrated Management 3 - Manager a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107482",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107482:2026-12-08T07:19"
+  },
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107106 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-107106 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Incorrect Permission Assignment for Critical Resource Vulnerability in JP1/Integrated Man",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107106",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107106:2026-12-08T07:19"
+  },
+  {
+   "ts": "2026-12-08T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-106644 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-106644 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Versio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-106644",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-106644:2026-12-08T07:19"
+  },
   {
    "ts": "2026-12-08T06:49:06+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-129605",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129605:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129604 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-129604 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2. This i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129604",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129604:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129602 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-129602 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Des",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129602",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129602:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129601 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-129601 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129601",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129601:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129599 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-129599 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129599",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129599:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129598 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-129598 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT De",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129598",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129598:2026-12-08T05:49"
-  },
-  {
-   "ts": "2026-12-08T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129594 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-129594 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2. This i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129594",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129594:2026-12-08T05:49"
   }
  ]
 }
