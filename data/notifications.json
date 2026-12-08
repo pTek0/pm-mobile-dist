@@ -1,7 +1,117 @@
 {
- "generated_at": "2026-12-08T10:49:07+00:00",
+ "generated_at": "2026-12-08T11:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144697 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-144697 📢 Source: Ribose 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The streaming decompressor `compressed_src_read()` in `src/librepgp/stream-parse.cpp` infla",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144697",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144697:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144690 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-144690 📢 Source: Ribose 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True When RNP decrypts a message whose session key is encrypted to a public key (a version 3 PKE",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144690",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144690:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144689 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-144689 📢 Source: Ribose 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A heap-based buffer overflow exists in the DSA signature verification of RNP when it is bui",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144689",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144689:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-147170 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-147170 📢 Source: CIRCL 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True MISP decodes JSON request bodies using the simdjson PHP extension whenever a simdjson de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147170",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147170:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-113479 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-113479 📢 Source: CERTVDE 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The API compares an authentication hash using the loose equality operator instead of a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113479",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113479:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-113477 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-113477 📢 Source: CERTVDE 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The device database stores user passwords in a recoverable format encrypted with AES-128-E",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113477",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113477:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Ask HN: Is learning a waste of time?",
+   "body": "Hacker News · 점수 736",
+   "link": "https://news.ycombinator.com/item?id=50797973",
+   "source": "Hacker News",
+   "id": "community:https://news.ycombinator.com/item?id=50797973:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Unprivileged users can hijack TCP ports on Linux kernels sin",
+   "body": "Hacker News · 점수 634",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "source": "Hacker News",
+   "id": "community:https://www.openwall.com/lists/oss-security/2026/12/07/3:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Small acts of kindness matter more than you think (2023)",
+   "body": "Hacker News · 점수 380",
+   "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "source": "Hacker News",
+   "id": "community:https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Ask HN: Is AI \"Skill\" Irrelevant?",
+   "body": "Hacker News · 점수 375",
+   "link": "https://news.ycombinator.com/item?id=50796504",
+   "source": "Hacker News",
+   "id": "community:https://news.ycombinator.com/item?id=50796504:2026-12-08T11:19"
+  },
+  {
+   "ts": "2026-12-08T11:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "body": "Hacker News · 점수 368",
+   "link": "https://cohere.com/blog/transcribe-2",
+   "source": "Hacker News",
+   "id": "community:https://cohere.com/blog/transcribe-2:2026-12-08T11:19"
+  },
   {
    "ts": "2026-12-08T10:49:06+00:00",
    "level": "important",
@@ -391,116 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-107483",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107483:2026-12-08T07:19"
-  },
-  {
-   "ts": "2026-12-08T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107482 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-107482 📢 Source: Hitachi 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Authentication Bypass by Spoofing Vulnerability in JP1/Integrated Management 3 - Manager a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107482",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107482:2026-12-08T07:19"
-  },
-  {
-   "ts": "2026-12-08T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107106 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-107106 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Incorrect Permission Assignment for Critical Resource Vulnerability in JP1/Integrated Man",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107106:2026-12-08T07:19"
-  },
-  {
-   "ts": "2026-12-08T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-106644 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-106644 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Versio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-106644",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-106644:2026-12-08T07:19"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-121789 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-121789 📢 Source: Hitachi 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Missing Authorization Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121789",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121789:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-121788 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-121788 📢 Source: Hitachi 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121788",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121788:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-110389 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-110389 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in JP1/SNMP System Observer. This issue affe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110389",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110389:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-110388 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-110388 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Path Traversal Vulnerability in JP1/File Transmission Server/FTP. This issue affects J",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110388",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110388:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-110387 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-110387 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper Validation of Specified Quantity in Input Vulnerability in JP1/File Transmiss",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110387",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110387:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-110386 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-110386 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Proce",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110386",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110386:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107481 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-107481 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Missing Authorization Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107481",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107481:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107480 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-107480 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107480",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107480:2026-12-08T06:49"
   }
  ]
 }
