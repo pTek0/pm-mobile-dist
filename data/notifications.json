@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-08T10:19:08+00:00",
+ "generated_at": "2026-12-08T10:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T10:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-86558 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-86558 📢 Source: zte 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True ZTE SCP1.0 contains an improper interface access control vulnerability, which may result in d",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86558",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86558:2026-12-08T10:49"
+  },
+  {
+   "ts": "2026-12-08T10:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-133354 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-133354 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133354",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133354:2026-12-08T10:49"
+  },
   {
    "ts": "2026-12-08T10:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-107480",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107480:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107476 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-107476 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True SQL Injection Vulnerability in JP1/Integrated Management 3 - Manager. This issue affects J",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107476",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107476:2026-12-08T06:49"
-  },
-  {
-   "ts": "2026-12-08T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-107440 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-107440 📢 Source: Hitachi 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107440",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107440:2026-12-08T06:49"
   }
  ]
 }
