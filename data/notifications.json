@@ -1,7 +1,97 @@
 {
- "generated_at": "2026-12-08T01:49:07+00:00",
+ "generated_at": "2026-12-08T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146732 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-146732 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSyst",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146732",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146732:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120174 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-120174 📢 Source: sap 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The SAP Extended Passport library did not properly validate certain incoming requests. An unau",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120174",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120174:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-120172 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-120172 📢 Source: sap 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage log",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120172",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120172:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-120171 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-120171 📢 Source: sap 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended ext",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120171",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120171:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-120166 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-120166 📢 Source: sap 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120166",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120166:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120162 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-120162 📢 Source: sap 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True SAP Gateway does not properly initialize memory before including it in certain responses. An u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120162",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120162:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-120161 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-120161 📢 Source: sap 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120161",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120161:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109792 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-109792 📢 Source: sap 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input process",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109792",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109792:2026-12-08T02:19"
+  },
+  {
+   "ts": "2026-12-08T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-89109 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-89109 📢 Source: sap 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-89109",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-89109:2026-12-08T02:19"
+  },
   {
    "ts": "2026-12-08T01:49:06+00:00",
    "level": "important",
@@ -411,96 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-123981",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123981:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123980 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-123980 📢 Source: hp 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. Th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123980",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123980:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123979 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-123979 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123979",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123979:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-119327 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-119327 📢 Source: GitHub_M 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True uv is a Python package and project manager written in Rust. Prior to 0.13.4, the defa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119327",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119327:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115582 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-115582 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True imgproxy is a server for resizing, processing, and converting images. From 3.15.0 to 3.31",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115582",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115582:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-82401 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-82401 📢 Source: GitHub_M 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-82401",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-82401:2026-12-07T20:49"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-108391 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-108391 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Mobile Next is an MCP server for mobile development and automation. Prior to 0.0.51, sta",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108391",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108391:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136386 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-136386 📢 Source: Joomla 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Modification of arbitrary user accounts via contact save",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136386",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136386:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136384 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-136384 📢 Source: Joomla 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unrestricted file upload in site form in JoomMap exten",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136384",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136384:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-64853 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-64853 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyOb",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-64853",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-64853:2026-12-07T20:19"
   }
  ]
 }
