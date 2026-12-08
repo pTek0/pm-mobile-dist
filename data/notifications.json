@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-08T03:49:07+00:00",
+ "generated_at": "2026-12-08T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T04:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145737 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-145737 📢 Source: mitre 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True In Solace Event Brokers before 10.26.11.15216, a stack-based buffer overflow in the SMF ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145737",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145737:2026-12-08T04:19"
+  },
   {
    "ts": "2026-12-08T02:49:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-123983",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123983:2026-12-07T21:19"
-  },
-  {
-   "ts": "2026-12-07T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-104819 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-104819 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. F",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104819",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104819:2026-12-07T21:19"
   }
  ]
 }
