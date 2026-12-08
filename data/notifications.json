@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-08T18:49:07+00:00",
+ "generated_at": "2026-12-08T19:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141494 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-141494 📢 Source: adobe 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False ColdFusion is affected by a Server-Side Request Forgery (SSRF) vulnerability that could res",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141494",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141494:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138009 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-138009 📢 Source: adobe 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False ColdFusion is affected by an Improper Control of Generation of Code ('Code Injection') vuln",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138009",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138009:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-138008 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-138008 📢 Source: adobe 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True ColdFusion is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138008",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138008:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136791 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-136791 📢 Source: adobe 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True ColdFusion is affected by an Incorrect Authorization vulnerability that could result in priv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136791",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136791:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-136790 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-136790 📢 Source: adobe 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True ColdFusion is affected by an Improper Input Validation vulnerability that could result in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136790",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136790:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-136785 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-136785 📢 Source: adobe 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True ColdFusion is affected by an Improper Control of Generation of Code ('Code Injection') vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136785",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136785:2026-12-08T19:19"
+  },
+  {
+   "ts": "2026-12-08T19:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-130526 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-130526 📢 Source: adobe 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE'",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130526",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130526:2026-12-08T19:19"
+  },
   {
    "ts": "2026-12-08T18:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-103633",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103633:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-103632 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-103632 📢 Source: WatchGuard 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A type confusion vulnerability in Fireware OS's SIP/H.323 proxy allows a remote, unauth",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103632",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103632:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-103599 (CVSS 8.9)",
-   "body": "🚨 CVE-2026-103599 📢 Source: WatchGuard 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True A missing input validation vulnerability in Fireware OS's FTP proxy allows a remote, un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103599",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103599:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-103596 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-103596 📢 Source: WatchGuard 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True A server-side request forgery (SSRF) vulnerability in Fireware OS's WebFTP proxy al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103596",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103596:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147535 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147535 📢 Source: XWiki 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True XWiki OpenID Connect is a set of extensions that make XWiki an OpenID Connect provider or le",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147535",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147535:2026-12-08T16:49"
-  },
-  {
-   "ts": "2026-12-08T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-102285 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-102285 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Apollo Router Core is a configurable graph router written in Rust to run a federated supe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102285",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102285:2026-12-08T16:49"
-  },
-  {
-   "ts": "2026-12-08T16:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-76638 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-76638 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-76638",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-76638:2026-12-08T16:49"
-  },
-  {
-   "ts": "2026-12-08T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-76637 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-76637 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-76637",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-76637:2026-12-08T16:49"
   }
  ]
 }
