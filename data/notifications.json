@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-08T12:19:07+00:00",
+ "generated_at": "2026-12-08T12:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147264 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147264 📢 Source: CIRCL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjso",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147264",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147264:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136162 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-136162 📢 Source: siemens 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True The BRCV SFB of the affected products does not properly validate incoming data. This could",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136162",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136162:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136161 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-136161 📢 Source: siemens 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True The PUT/GET service of the affected products does not properly validate incoming requests.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136161",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136161:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135681 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-135681 📢 Source: siemens 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True The web server of the affected products does not implement sufficient request-origin verif",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135681",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135681:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133110 (CVSS 8.9)",
+   "body": "🚨 CVE-2026-133110 📢 Source: siemens 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True Affected products do not properly restrict file system access in the filebrowser of the pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133110",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133110:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-121879 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-121879 📢 Source: siemens 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been identified in SICAM FCM Configurator (All versions). Director",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121879",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121879:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-101197 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-101197 📢 Source: siemens 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A vulnerability has been identified in SCALANCE LPE9403 (6GK5998-3GS00-2AC2) (All version",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-101197",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-101197:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138157 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-138157 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True chiaki-ng 1.7.1 before 1.10.1 contains a stack buffer overflow vulnerability in http_ps4",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138157",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138157:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138156 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-138156 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True chiaki-ng 1.7.2 before 1.10.1 contains a stack buffer overflow vulnerability in get_stun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138156",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138156:2026-12-08T12:49"
+  },
+  {
+   "ts": "2026-12-08T12:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138155 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-138155 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True chiaki-ng 1.7.1 before 1.10.1 contains a stack buffer overflow vulnerability in get_stun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138155",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138155:2026-12-08T12:49"
+  },
   {
    "ts": "2026-12-08T11:49:07+00:00",
    "level": "general",
@@ -401,106 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115662",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115662:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115661 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-115661 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3 - Manage",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115661",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115661:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115660 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-115660 📢 Source: Hitachi 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Out-of-Bounds Write Vulnerability in JP1/Automatic Job Management System 3 - Manager. This",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115660",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115660:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115309 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-115309 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in JP1 Products. This issue affects JP1/Integrat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115309",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115309:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115308 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-115308 📢 Source: Hitachi 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in JP1 Products. This issue affects JP1/Integrate",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115308",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115308:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115307 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-115307 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Predictable from Observable State Vulnerability in JP1 Products. This issue affects JP1/In",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115307",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115307:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-115306 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-115306 📢 Source: Hitachi 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True External Control of File Path Vulnerability in JP1 Products. This issue affects JP1/In",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115306",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115306:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-114780 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-114780 📢 Source: Hitachi 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True External Control of File Path Vulnerability in Hitachi Advanced Database. This issue affec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114780",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114780:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-114779 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-114779 📢 Source: Hitachi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Incorrect Permission Assignment Vulnerability in Hitachi Advanced Database and Hitachi Ad",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114779",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114779:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-114778 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-114778 📢 Source: Hitachi 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False OS Command Injection Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114778",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114778:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-114765 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-114765 📢 Source: Hitachi 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Da",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114765",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114765:2026-12-08T08:49"
   }
  ]
 }
