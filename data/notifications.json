@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-08T00:49:07+00:00",
+ "generated_at": "2026-12-08T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146728 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-146728 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146728",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146728:2026-12-08T01:19"
+  },
+  {
+   "ts": "2026-12-08T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144465 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-144465 📢 Source: AISLE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before 4.0.0-canary.29 contains a missing aut",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144465",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144465:2026-12-08T01:19"
+  },
   {
    "ts": "2026-12-08T00:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-81193",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81193:2026-12-07T18:49"
-  },
-  {
-   "ts": "2026-12-07T18:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-146758 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-146758 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True OneDev before 17.2.5 contains an authentication bypass vulnerability that lets attac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146758",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146758:2026-12-07T18:49"
-  },
-  {
-   "ts": "2026-12-07T18:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146757 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-146757 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False BlueKitchen BTstack through 1.8.3 contains a heap-based buffer overflow in the AVRCP co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146757",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146757:2026-12-07T18:49"
   }
  ]
 }
