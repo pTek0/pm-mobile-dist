@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-08T19:49:07+00:00",
+ "generated_at": "2026-12-08T20:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-79765 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-79765 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Termix is a web-based server management platform with SSH, RDP, and VNC connectivity. ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-79765",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-79765:2026-12-08T20:19"
+  },
+  {
+   "ts": "2026-12-08T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-110783 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-110783 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True SIPGO is a library for writing SIP services in the GO language. From 0.22.1 until 1.5.0, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110783",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110783:2026-12-08T20:19"
+  },
+  {
+   "ts": "2026-12-08T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-104794 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-104794 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Go ShangMi (Commercial Cryptography) Library (GMSM) is a cryptographic library that cover",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-104794",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-104794:2026-12-08T20:19"
+  },
+  {
+   "ts": "2026-12-08T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81173 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-81173 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, J",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81173",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81173:2026-12-08T20:19"
+  },
+  {
+   "ts": "2026-12-08T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147354 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147354 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147354",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147354:2026-12-08T20:19"
+  },
   {
    "ts": "2026-12-08T19:49:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-133504",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133504:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-133164 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-133164 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True A heap overflow vulnerability in WatchGuard Fireware OS's IKE daemon (iked) allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133164",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133164:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129311 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-129311 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129311",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129311:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129310 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-129310 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129310",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129310:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129189 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-129189 📢 Source: WatchGuard 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True A use-after-free vulnerability in Fireware OS's Management Server connection allows",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129189",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129189:2026-12-08T17:19"
-  },
-  {
-   "ts": "2026-12-08T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129184 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-129184 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True An improper verification of cryptographic signature vulnerability in the Fireware O",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129184:2026-12-08T17:19"
   }
  ]
 }
