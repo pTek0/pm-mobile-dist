@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-08T12:49:07+00:00",
+ "generated_at": "2026-12-08T13:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147294 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-147294 📢 Source: CIRCL 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True MISP deployments that use the CustomAuth external authentication front end store, per user, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147294",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147294:2026-12-08T13:19"
+  },
   {
    "ts": "2026-12-08T12:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115663",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115663:2026-12-08T08:49"
-  },
-  {
-   "ts": "2026-12-08T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115662 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-115662 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3 - Manage",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115662",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115662:2026-12-08T08:49"
   }
  ]
 }
