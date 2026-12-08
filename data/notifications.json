@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-08T01:19:07+00:00",
+ "generated_at": "2026-12-08T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146730 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-146730 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146730",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146730:2026-12-08T01:49"
+  },
+  {
+   "ts": "2026-12-08T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146462 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-146462 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146462",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146462:2026-12-08T01:49"
+  },
+  {
+   "ts": "2026-12-08T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146839 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-146839 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False coturn before 4.19.0 contains a use-after-free in the admin telnet CLI. run_cli_input() in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146839",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146839:2026-12-08T01:49"
+  },
+  {
+   "ts": "2026-12-08T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146729 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-146729 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146729",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146729:2026-12-08T01:49"
+  },
   {
    "ts": "2026-12-08T01:19:06+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-64853",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-64853:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141203 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-141203 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unauthenticated arbitrary file deletion in JoomRecipe ex",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141203",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141203:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138707 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-138707 📢 Source: Joomla 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Missing authorization in legacy Huru importer in JoomHelpd",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138707",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138707:2026-12-07T20:19"
-  },
-  {
-   "ts": "2026-12-07T18:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-59972 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-59972 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-59972",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-59972:2026-12-07T18:49"
-  },
-  {
-   "ts": "2026-12-07T18:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-81193 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-81193 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True phonenumbers is a Go port of Google's libphonenumber library. Prior to 1.8.1 and 2.0.4, Pa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81193",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81193:2026-12-07T18:49"
   }
  ]
 }
