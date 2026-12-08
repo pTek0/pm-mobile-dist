@@ -1,7 +1,167 @@
 {
- "generated_at": "2026-12-08T16:49:08+00:00",
+ "generated_at": "2026-12-08T17:19:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133507 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-133507 📢 Source: WatchGuard 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write vulnerability in the IP Spoofing kernel module of WatchGuard Fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133507",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133507:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133504 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-133504 📢 Source: WatchGuard 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write vulnerability in the Multi-WAN kernel module of WatchGuard Fire",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133504",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133504:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-133164 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-133164 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True A heap overflow vulnerability in WatchGuard Fireware OS's IKE daemon (iked) allows ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133164",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133164:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129311 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-129311 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129311",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129311:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-129310 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-129310 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129310",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129310:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129189 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-129189 📢 Source: WatchGuard 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True A use-after-free vulnerability in Fireware OS's Management Server connection allows",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129189",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129189:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129184 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-129184 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True An improper verification of cryptographic signature vulnerability in the Fireware O",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129184",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129184:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129183 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-129183 📢 Source: WatchGuard 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True A stack-based buffer overflow vulnerability in Fireware OS's Management Server conn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129183",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129183:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129112 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-129112 📢 Source: WatchGuard 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True An injection vulnerability in the WatchGuard System Manager (WSM) Management Server",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129112",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129112:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-129106 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-129106 📢 Source: WatchGuard 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds write vulnerability in the FireCluster kernel module of WatchGuard Fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129106",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129106:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129093 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-129093 📢 Source: WatchGuard 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True An improper authentication vulnerability in the WatchGuard System Manager (WSM) Man",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129093",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129093:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-103934 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-103934 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103934",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103934:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103633 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-103633 📢 Source: WatchGuard 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True An incorrect calculation of buffer size vulnerability in the WatchGuard Fireware OS H.3",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103633",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103633:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103632 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-103632 📢 Source: WatchGuard 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A type confusion vulnerability in Fireware OS's SIP/H.323 proxy allows a remote, unauth",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103632",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103632:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103599 (CVSS 8.9)",
+   "body": "🚨 CVE-2026-103599 📢 Source: WatchGuard 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True A missing input validation vulnerability in Fireware OS's FTP proxy allows a remote, un",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103599",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103599:2026-12-08T17:19"
+  },
+  {
+   "ts": "2026-12-08T17:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-103596 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-103596 📢 Source: WatchGuard 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True A server-side request forgery (SSRF) vulnerability in Fireware OS's WebFTP proxy al",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103596",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103596:2026-12-08T17:19"
+  },
   {
    "ts": "2026-12-08T16:49:07+00:00",
    "level": "general",
@@ -341,166 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147393",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147393:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144308 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-144308 📢 Source: autodesk 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True A maliciously crafted webpage, when visited by a user with the Autodesk Fusion desktop appl",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144308",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144308:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144223 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144223 📢 Source: autodesk 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False An unauthenticated local process, when accessing the embedded WebView debugging interfac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144223",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144223:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144222 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-144222 📢 Source: autodesk 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A maliciously crafted script or add-in, when executed in the Autodesk Fusion desktop appl",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144222",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144222:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147391 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-147391 📢 Source: esaqa 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False Psono App for Android versions 2.5.0 through 3.3.3 handled password and passkey provider re",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147391",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147391:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147388 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-147388 📢 Source: esaqa 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Psono Client browser extension versions 3.0.6 through 4.8.1 accepted WebAuthn request messages",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147388",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147388:2026-12-08T15:19"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-147374 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-147374 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147374",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147374:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147285 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-147285 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True qpdf before 12.4.3 contains a denial of service vulnerability in QPDF_linearization.cc t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147285",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147285:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147283 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-147283 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Worklenz before 3.4.3 contains a missing authorization vulnerability that allows any aut",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147283",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147283:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147281 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-147281 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Contiki-NG through 5.2 contains an infinite loop vulnerability in RPL-Lite insert_srh_h",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147281",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147281:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147280 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-147280 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Contiki-NG through 5.2 contains an out-of-bounds write vulnerability in uip_icmp6_error_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147280",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147280:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-147279 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-147279 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Atom through 7.0 contains an authorization bypass vulnerability in the Custom Compon",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147279",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147279:2026-12-08T14:49"
-  },
-  {
-   "ts": "2026-12-08T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-24219 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-24219 📢 Source: nvidia 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False NVIDIA Isaac Lab for all platforms contains a vulnerability where an attacker could cause c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-24219",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-24219:2026-12-08T14:19"
-  },
-  {
-   "ts": "2026-12-08T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110350 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-110350 📢 Source: nvidia 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110350",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110350:2026-12-08T14:19"
-  },
-  {
-   "ts": "2026-12-08T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110349 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-110349 📢 Source: nvidia 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download o",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110349",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110349:2026-12-08T14:19"
-  },
-  {
-   "ts": "2026-12-08T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110348 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-110348 📢 Source: nvidia 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download o",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110348",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110348:2026-12-08T14:19"
-  },
-  {
-   "ts": "2026-12-08T14:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110347 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-110347 📢 Source: nvidia 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an allocatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110347",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110347:2026-12-08T14:19"
   }
  ]
 }
