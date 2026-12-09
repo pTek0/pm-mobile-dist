@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-09T01:49:08+00:00",
+ "generated_at": "2026-12-09T02:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137758 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-137758 📢 Source: huawei 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False SQL injection vulnerability in the media library module. Impact: Successful exploitation o",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137758",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137758:2026-12-09T02:19"
+  },
+  {
+   "ts": "2026-12-09T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137719 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-137719 📢 Source: ASUS 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False **unsupported-when-assigned** An uncontrolled Search Path Element in ASUS Touchpad driver pa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137719",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137719:2026-12-09T02:19"
+  },
+  {
+   "ts": "2026-12-09T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2025-71481 (CVSS 9.2)",
+   "body": "🚨 CVE-2025-71481 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71481",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71481:2026-12-09T02:19"
+  },
+  {
+   "ts": "2026-12-09T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2025-71480 (CVSS 7.1)",
+   "body": "🚨 CVE-2025-71480 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Shinobi before commit 92d34a63 contains a path traversal vulnerability in the HLS stream ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71480",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71480:2026-12-09T02:19"
+  },
   {
    "ts": "2026-12-09T01:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-121274",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121274:2026-12-08T22:49"
-  },
-  {
-   "ts": "2026-12-08T22:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-138263 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-138263 📢 Source: hackerone 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Plesk for Windows up to 18.0.82.5 allows an authenticated hosting user to gain elevate",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138263",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138263:2026-12-08T22:49"
-  },
-  {
-   "ts": "2026-12-08T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133508 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-133508 📢 Source: adobe 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Acrobat for Edge is affected by an out-of-bounds write vulnerability that could result in ar",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133508",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133508:2026-12-08T22:19"
-  },
-  {
-   "ts": "2026-12-08T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132886 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-132886 📢 Source: adobe 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Acrobat for Edge is affected by a Use After Free vulnerability that could result in arbitrar",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132886",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132886:2026-12-08T22:19"
-  },
-  {
-   "ts": "2026-12-08T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123451 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-123451 📢 Source: Fortra 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Fortra DCS for Windows allows a local user to influence AutoDiscovery endpoint configurati",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123451",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123451:2026-12-08T22:19"
   }
  ]
 }
