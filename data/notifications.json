@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-09T16:19:09+00:00",
+ "generated_at": "2026-12-09T16:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-42330 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-42330 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True FastGPT is an open-source LLM platform for building AI applications on a knowledge base. P",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-42330",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-42330:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112196 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112196 📢 Source: isc 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Stork REST API endpoint GET /sse?stream=message is exposed with no authentication required",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112196",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112196:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-81857 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-81857 📢 Source: Nozomi 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A denial of service vulnerability was discovered in the S7 protocol parsing functionality du",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81857",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-81857:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-74831 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-74831 📢 Source: Nozomi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A bypass of the restriction on system commands was discovered in the internal console interf",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-74831",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-74831:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-33928 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-33928 📢 Source: Nozomi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A SQL injection vulnerability was discovered in the alert filtering functionality due to ins",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-33928",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-33928:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-33927 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-33927 📢 Source: Nozomi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A SQL injection vulnerability was discovered in the query filtering functionality due to imp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-33927",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-33927:2026-12-09T16:49"
+  },
+  {
+   "ts": "2026-12-09T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-33925 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-33925 📢 Source: Nozomi 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Two OS command injection vulnerabilities were discovered in the update installation functio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-33925",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-33925:2026-12-09T16:49"
+  },
   {
    "ts": "2026-12-09T16:19:08+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-148718",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148718:2026-12-09T13:49"
-  },
-  {
-   "ts": "2026-12-09T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138620 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-138620 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in grub2. Negative width or height values from an unsigned theme file can",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138620",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138620:2026-12-09T13:49"
-  },
-  {
-   "ts": "2026-12-09T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136678 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-136678 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS direct",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136678",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136678:2026-12-09T13:49"
-  },
-  {
-   "ts": "2026-12-09T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136524 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-136524 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in GRUB2. Incomplete repair of the doubly linked command list when removi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136524",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136524:2026-12-09T13:49"
-  },
-  {
-   "ts": "2026-12-09T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144126 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144126 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144126",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144126:2026-12-09T13:19"
-  },
-  {
-   "ts": "2026-12-09T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144080 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144080 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144080",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144080:2026-12-09T13:19"
-  },
-  {
-   "ts": "2026-12-09T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144078 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-144078 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Forge12 Interactive GmbH Double Opt-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144078",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144078:2026-12-09T13:19"
-  },
-  {
-   "ts": "2026-12-09T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133719 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-133719 📢 Source: NCSC.ch 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Improper validation of an array index (CWE-129) in the AMT trusted application of the mai",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133719",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133719:2026-12-09T13:19"
   }
  ]
 }
