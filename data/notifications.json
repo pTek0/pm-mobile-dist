@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-09T21:19:08+00:00",
+ "generated_at": "2026-12-09T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149020 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-149020 📢 Source: PostgreSQL 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True For updatable cursors and the catalog functions, the driver reads table and schema name",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149020",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149020:2026-12-09T21:49"
+  },
+  {
+   "ts": "2026-12-09T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149019 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-149019 📢 Source: PostgreSQL 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Two releases of psqlODBC introduced or made reachable again five defects while fixing e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149019",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149019:2026-12-09T21:49"
+  },
   {
    "ts": "2026-12-09T21:19:08+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-130175",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130175:2026-12-09T17:19"
-  },
-  {
-   "ts": "2026-12-09T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-86402 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-86402 📢 Source: forcepoint 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True An out-of-bounds write vulnerability in Forcepoint NGFW Security Engine allows an un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86402",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86402:2026-12-09T17:19"
-  },
-  {
-   "ts": "2026-12-09T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-122184 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-122184 📢 Source: microsoft 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False None 📅 Published Date: 2026-12-09T16:49:52.632Z https://cvefeed.io/vuln/detail/CVE-2026",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122184:2026-12-09T17:19"
   }
  ]
 }
