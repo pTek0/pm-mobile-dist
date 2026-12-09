@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-09T19:19:10+00:00",
+ "generated_at": "2026-12-09T19:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146624 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-146624 📢 Source: AMZN 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Improper link resolution before file access in the ssh_keygen PAM module in AWS Research and",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146624",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146624:2026-12-09T19:49"
+  },
   {
    "ts": "2026-12-09T19:19:09+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144316",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144316:2026-12-09T15:49"
-  },
-  {
-   "ts": "2026-12-09T15:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137447 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-137447 📢 Source: f5 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with pe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137447",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137447:2026-12-09T15:49"
   }
  ]
 }
