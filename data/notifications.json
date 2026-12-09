@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-09T14:19:08+00:00",
+ "generated_at": "2026-12-09T14:49:10+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T14:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148830 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-148830 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True many-notes before 0.19.0 contains an incomplete fix for a prior path traversal vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148830",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148830:2026-12-09T14:49"
+  },
   {
    "ts": "2026-12-09T14:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://lemmy.world/pictrs/image/9c25e598-2e46-43ed-8b86-e53467463203.jpeg",
    "source": "Lemmy · programming.dev",
    "id": "community:https://lemmy.world/pictrs/image/9c25e598-2e46-43ed-8b86-e53467463203.jpeg:2026-12-09T11:19"
-  },
-  {
-   "ts": "2026-12-09T10:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148666 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-148666 📢 Source: CIRCL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In the Ninja Forms plugin for WordPress up to and including 3.15.5, the favorite-fields impo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148666",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148666:2026-12-09T10:49"
   }
  ]
 }
