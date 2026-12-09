@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-09T07:19:07+00:00",
+ "generated_at": "2026-12-09T07:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120525 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-120525 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Code Snippets plugin for WordPress is vulnerable to Cross-Site Request Forgery in al",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120525",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120525:2026-12-09T07:49"
+  },
   {
    "ts": "2026-12-09T07:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-136474",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136474:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136473 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-136473 📢 Source: hp 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136473",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136473:2026-12-08T23:19"
   }
  ]
 }
