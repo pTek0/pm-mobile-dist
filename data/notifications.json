@@ -1,7 +1,137 @@
 {
- "generated_at": "2026-12-09T07:49:08+00:00",
+ "generated_at": "2026-12-09T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147431 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147431 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's HTTP/2 to HTTP/1 request conversion does not validate the `:authority` pseudo-heade",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147431",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147431:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147430 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147430 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's HTTP/3-to-HTTP/1 conversion in `netty-codec-http3` maps the HTTP/3 `:authority` pse",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147430",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147430:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147425 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147425 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147425",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147425:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147423 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147423 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True `HpackDecoder` in `netty-codec-http2` builds a stream error for failed HPACK header validat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147423",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147423:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147420 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147420 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True When `HttpObjectAggregator` rejects a request that carries an `Expect` header, `HttpObjectD",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147420",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147420:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147419 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147419 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeSta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147419",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147419:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147411 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147411 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessiv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147411",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147411:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147406 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147406 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's kqueue native transport does not detect a TCP connection reset (RST) that arrives a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147406",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147406:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147024 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-147024 📢 Source: redhat 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the OpenShift Console. WebSocket upgrade requests bypass Origin validatio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147024",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147024:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-86329 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-86329 📢 Source: redhat 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud O",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86329",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86329:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148488 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-148488 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False In OpenStack Ironic before 39.0.0, an unprivileged local Linux user on a conductor host may",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148488",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148488:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-148486 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-148486 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initializatio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148486",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148486:2026-12-09T08:19"
+  },
+  {
+   "ts": "2026-12-09T08:19:07+00:00",
+   "level": "general",
+   "category": "project",
+   "title": "프로젝트 갱신: finance",
+   "body": "**★ 2026-12-09 텔레그램 코인 전용화 + 'CLI 오류' 수리(ptek-capital, 실주문·DRY_RUN·crontab 무접촉)**: 08:20 알림 = 코인 리포트(BTC·ETH·XRP·AAVE·TA",
+   "link": "",
+   "source": "PROJECTS.md",
+   "id": "project:프로젝트 갱신: finance:2026-12-09T08:19"
+  },
   {
    "ts": "2026-12-09T07:49:07+00:00",
    "level": "general",
@@ -371,136 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147617",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147617:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The EU is sneaking Chat Control through the backdoor",
-   "body": "Hacker News · 점수 523",
-   "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "source": "Hacker News",
-   "id": "community:https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Ask HN: I'm burned out",
-   "body": "Hacker News · 점수 514",
-   "link": "https://news.ycombinator.com/item?id=50808749",
-   "source": "Hacker News",
-   "id": "community:https://news.ycombinator.com/item?id=50808749:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Record number of downloads and donations for LibreOffice",
-   "body": "Lemmy · technology · 점수 409",
-   "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-   "source": "Lemmy · technology",
-   "id": "community:https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] State of AI, 2026",
-   "body": "Hacker News · 점수 241",
-   "link": "https://openrouter.ai/state-of-ai/2026",
-   "source": "Hacker News",
-   "id": "community:https://openrouter.ai/state-of-ai/2026:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Elon Musk Loses Nearly $20 Billion as Tesla-SpaceX Merger Ta",
-   "body": "Lemmy · technology · 점수 230",
-   "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/07/elon-musk-loses-over-25-billion-as-tesla-spacex-merger-talks-crumble/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.forbes.com/sites/zacharyfolk/2026/12/07/elon-musk-loses-over-25-billion-as-tesla-spacex-merger-talks-crumble/:2026-12-08T23:49"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123456 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-123456 📢 Source: Fortra 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Fortra DCS for Windows contains an insecure password-delivery mechanism in password-protect",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123456",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123456:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136478 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-136478 📢 Source: hp 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136478",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136478:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136477 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136477 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136477",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136477:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136476 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136476 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136476",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136476:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127315 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-127315 📢 Source: Everpure 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True An improper authorization (mass assignment) flaw in the hosted PX-Central service could a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127315",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127315:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123454 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-123454 📢 Source: Fortra 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Fortra DCS for Windows uses default Windows credentials when polling administrator-configur",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123454",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123454:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136475 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136475 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136475",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136475:2026-12-08T23:19"
-  },
-  {
-   "ts": "2026-12-08T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136474 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-136474 📢 Source: hp 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HP has identified potential security vulnerabilities in the HP advance software that may enable",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136474",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136474:2026-12-08T23:19"
   }
  ]
 }
