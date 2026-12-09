@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-09T12:49:13+00:00",
+ "generated_at": "2026-12-09T13:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144126 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-144126 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144126",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144126:2026-12-09T13:19"
+  },
+  {
+   "ts": "2026-12-09T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144080 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-144080 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144080",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144080:2026-12-09T13:19"
+  },
+  {
+   "ts": "2026-12-09T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144078 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-144078 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Forge12 Interactive GmbH Double Opt-",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144078",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144078:2026-12-09T13:19"
+  },
+  {
+   "ts": "2026-12-09T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133719 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-133719 📢 Source: NCSC.ch 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Improper validation of an array index (CWE-129) in the AMT trusted application of the mai",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133719",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133719:2026-12-09T13:19"
+  },
+  {
+   "ts": "2026-12-09T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133716 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-133716 📢 Source: NCSC.ch 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False OS command injection in the log export handler of the root-privileged dji_blackbox daemon i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133716",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133716:2026-12-09T13:19"
+  },
   {
    "ts": "2026-12-09T12:49:12+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147024",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147024:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-86329 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-86329 📢 Source: redhat 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud O",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86329",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86329:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148488 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-148488 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False In OpenStack Ironic before 39.0.0, an unprivileged local Linux user on a conductor host may",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148488",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148488:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-148486 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-148486 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initializatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148486",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148486:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "project",
-   "title": "프로젝트 갱신: finance",
-   "body": "**★ 2026-12-09 텔레그램 코인 전용화 + 'CLI 오류' 수리(ptek-capital, 실주문·DRY_RUN·crontab 무접촉)**: 08:20 알림 = 코인 리포트(BTC·ETH·XRP·AAVE·TA",
-   "link": "",
-   "source": "PROJECTS.md",
-   "id": "project:프로젝트 갱신: finance:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120525 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-120525 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Code Snippets plugin for WordPress is vulnerable to Cross-Site Request Forgery in al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120525",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120525:2026-12-09T07:49"
   }
  ]
 }
