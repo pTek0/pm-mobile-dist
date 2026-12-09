@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-09T12:19:08+00:00",
+ "generated_at": "2026-12-09T12:49:13+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T12:49:12+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133565 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-133565 📢 Source: EEF 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Integer Overflow or Wraparound vulnerability in the packet parser in Erlang OTP erts allows a ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133565",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133565:2026-12-09T12:49"
+  },
+  {
+   "ts": "2026-12-09T12:49:12+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129343 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-129343 📢 Source: EEF 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Improper Following of a Certificate's Chain of Trust vulnerability in Erlang OTP public_ke",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129343",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129343:2026-12-09T12:49"
+  },
+  {
+   "ts": "2026-12-09T12:49:12+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-128875 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-128875 📢 Source: EEF 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Heap-based Buffer Overflow vulnerability in Erlang OTP erts (inet_drv) allows an unauthent",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128875",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128875:2026-12-09T12:49"
+  },
+  {
+   "ts": "2026-12-09T12:49:12+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123639 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-123639 📢 Source: EEF 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True When a TLS or DTLS peer sends a certificate chain that is not ordered from the end-entity cert",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123639",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123639:2026-12-09T12:49"
+  },
+  {
+   "ts": "2026-12-09T12:49:12+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148633 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-148633 📢 Source: eclipse 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In Eclipse Implementation of JAXB Fast Infoset (`com.sun.xml.fastinfoset:FastInfoset`) ver",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148633",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148633:2026-12-09T12:49"
+  },
   {
    "ts": "2026-12-09T12:19:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-120525",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120525:2026-12-09T07:49"
-  },
-  {
-   "ts": "2026-12-09T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-95678 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-95678 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Formidable Forms Pro plugin for WordPress is vulnerable to Stored Cross-Site Scriptin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-95678",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-95678:2026-12-09T07:19"
-  },
-  {
-   "ts": "2026-12-09T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-93837 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-93837 📢 Source: Wordfence 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Sucuri Security is vulnerable to second-order Stored Cross-Site Scripting via its SiteChe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93837",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93837:2026-12-09T07:19"
-  },
-  {
-   "ts": "2026-12-09T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133417 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-133417 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Seraphinite Accelerator plugin for WordPress is vulnerable to PHP Code Injection in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133417",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133417:2026-12-09T07:19"
-  },
-  {
-   "ts": "2026-12-09T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132624 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-132624 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The SiteOrigin Widgets Bundle plugin for WordPress is vulnerable to Local File Inclusion",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132624",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132624:2026-12-09T07:19"
-  },
-  {
-   "ts": "2026-12-09T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119633 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-119633 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The BackWPup – WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to R",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119633",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119633:2026-12-09T07:19"
   }
  ]
 }
