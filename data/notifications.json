@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-09T17:19:09+00:00",
+ "generated_at": "2026-12-09T17:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T17:49:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-83824 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-83824 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True IXP Manager is a full-stack web application for managing Internet Exchange Points. Fro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-83824",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-83824:2026-12-09T17:49"
+  },
+  {
+   "ts": "2026-12-09T17:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-63185 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-63185 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Bracex is a Bash style brace expander for Python. Prior to 3.0, the invalid-brace parser i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63185",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-63185:2026-12-09T17:49"
+  },
+  {
+   "ts": "2026-12-09T17:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147497 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-147497 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False Wazuh Agent from 4.14.1 before 4.14.10 contains a symlink following vulnerability in wa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147497",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147497:2026-12-09T17:49"
+  },
+  {
+   "ts": "2026-12-09T17:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147496 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-147496 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Wazuh API from 4.0.0 before 4.14.10 contains an authorization bypass vulnerability in th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147496",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147496:2026-12-09T17:49"
+  },
+  {
+   "ts": "2026-12-09T17:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147495 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147495 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Wazuh API from 4.9.0 before 4.14.10 contains a denial of service vulnerability in WazuhA",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147495",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147495:2026-12-09T17:49"
+  },
   {
    "ts": "2026-12-09T17:19:08+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144061",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144061:2026-12-09T14:19"
-  },
-  {
-   "ts": "2026-12-09T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144058 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144058 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144058",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144058:2026-12-09T14:19"
-  },
-  {
-   "ts": "2026-12-09T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138448 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-138448 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in VillaTheme Email Template Customizer",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138448",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138448:2026-12-09T14:19"
-  },
-  {
-   "ts": "2026-12-09T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138132 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-138132 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138132",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138132:2026-12-09T14:19"
-  },
-  {
-   "ts": "2026-12-09T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2025-40835 (CVSS 7.1)",
-   "body": "🚨 CVE-2025-40835 📢 Source: ERIC 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Ericsson RAN Compute prior to 25.Q4 contains an Improper Input Validation vulnerability. When",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2025-40835",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-40835:2026-12-09T14:19"
-  },
-  {
-   "ts": "2026-12-09T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107184 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-107184 📢 Source: EEF 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in priestjim gen_rpc allows an unauthenticated",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107184:2026-12-09T14:19"
   }
  ]
 }
