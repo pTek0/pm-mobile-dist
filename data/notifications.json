@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-09T13:19:08+00:00",
+ "generated_at": "2026-12-09T13:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-148717 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-148717 📢 Source: XWiki 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. The Extension Repository Application is not b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148717",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148717:2026-12-09T13:49"
+  },
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-116963 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-116963 📢 Source: EEF 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True UNIX Symbolic Link (Symlink) Following vulnerability in Erlang OTP ssh (ssh_sftpd module) allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116963",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116963:2026-12-09T13:49"
+  },
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148718 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-148718 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148718",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148718:2026-12-09T13:49"
+  },
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138620 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-138620 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in grub2. Negative width or height values from an unsigned theme file can",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138620",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138620:2026-12-09T13:49"
+  },
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136678 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-136678 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS direct",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136678",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136678:2026-12-09T13:49"
+  },
+  {
+   "ts": "2026-12-09T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136524 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-136524 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in GRUB2. Incomplete repair of the doubly linked command list when removi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136524",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136524:2026-12-09T13:49"
+  },
   {
    "ts": "2026-12-09T13:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147425",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147425:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147423 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147423 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True `HpackDecoder` in `netty-codec-http2` builds a stream error for failed HPACK header validat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147423",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147423:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147420 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147420 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True When `HttpObjectAggregator` rejects a request that carries an `Expect` header, `HttpObjectD",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147420",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147420:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147419 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147419 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeSta",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147419",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147419:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147411 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147411 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessiv",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147411",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147411:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147406 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-147406 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Netty's kqueue native transport does not detect a TCP connection reset (RST) that arrives a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147406",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147406:2026-12-09T08:19"
-  },
-  {
-   "ts": "2026-12-09T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147024 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-147024 📢 Source: redhat 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the OpenShift Console. WebSocket upgrade requests bypass Origin validatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147024",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147024:2026-12-09T08:19"
   }
  ]
 }
