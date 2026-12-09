@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-09T10:19:08+00:00",
+ "generated_at": "2026-12-09T10:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-09T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148666 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-148666 📢 Source: CIRCL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In the Ninja Forms plugin for WordPress up to and including 3.15.5, the favorite-fields impo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148666",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148666:2026-12-09T10:49"
+  },
   {
    "ts": "2026-12-09T10:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137757",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137757:2026-12-09T01:49"
-  },
-  {
-   "ts": "2026-12-09T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137752 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-137752 📢 Source: huawei 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Type confusion vulnerability in the key management module. Impact: Successful exploitation",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137752",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137752:2026-12-09T01:49"
   }
  ]
 }
