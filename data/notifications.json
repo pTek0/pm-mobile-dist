@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-10T22:19:07+00:00",
+ "generated_at": "2026-12-10T22:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T22:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-96779 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-96779 📢 Source: GitHub_M 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True NewClaw is a local-first cognitive assistant with persistent semantic memory, native t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-96779",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96779:2026-12-10T22:49"
+  },
+  {
+   "ts": "2026-12-10T22:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-86010 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-86010 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Move Examples Gallery is a web application for browsing and rendering Move language exampl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86010",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86010:2026-12-10T22:49"
+  },
+  {
+   "ts": "2026-12-10T22:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85729 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-85729 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True TinyWeb is a web server for Windows written in Delphi. Prior to 2.05, TinyWeb's TSocket.De",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85729",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85729:2026-12-10T22:49"
+  },
+  {
+   "ts": "2026-12-10T22:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-149921 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-149921 📢 Source: mongodb 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True The MongoDB Python Driver's GridFS file API does not validate the type of a caller-sup",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149921",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149921:2026-12-10T22:49"
+  },
   {
    "ts": "2026-12-10T22:19:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-96785",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96785:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84988 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-84988 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True mqvpn is a multipath VPN using MASQUE and Multipath QUIC. Prior to 0.12.1, an unauthentica",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84988",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84988:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-57482 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-57482 📢 Source: GitHub_M 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-57482",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-57482:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-55757 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-55757 📢 Source: GitHub_M 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55757",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55757:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-55756 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-55756 📢 Source: GitHub_M 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55756",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55756:2026-12-10T18:19"
   }
  ]
 }
