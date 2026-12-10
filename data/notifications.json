@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T08:19:07+00:00",
+ "generated_at": "2026-12-10T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129842 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-129842 📢 Source: TR-CERT 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an SQL command ('SQL injection') v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129842",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129842:2026-12-10T08:49"
+  },
+  {
+   "ts": "2026-12-10T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146709 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-146709 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in librelp. An attacker on the network can bypass peer authentication to i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146709",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146709:2026-12-10T08:49"
+  },
   {
    "ts": "2026-12-10T07:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman",
    "source": "Lemmy · technology",
    "id": "community:https://futurism.com/artificial-intelligence/openai-replacement-sam-altman:2026-12-10T00:49"
-  },
-  {
-   "ts": "2026-12-10T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] U.S. finalizes 401(k) rule allowing crypto in retirement pla",
-   "body": "Lemmy · technology · 점수 106",
-   "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides:2026-12-10T00:49"
-  },
-  {
-   "ts": "2026-12-10T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] MIT Paper Finds That Yes, AI Is Destroying the Job Market, i",
-   "body": "Lemmy · technology · 점수 90",
-   "link": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring:2026-12-10T00:49"
   }
  ]
 }
