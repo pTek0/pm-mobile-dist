@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-10T19:19:07+00:00",
+ "generated_at": "2026-12-10T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85276 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-85276 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Braintrust is a platform and SDK for tracing, evaluating, and improving AI applications. F",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85276",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85276:2026-12-10T19:49"
+  },
+  {
+   "ts": "2026-12-10T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149841 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-149841 📢 Source: postiz 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Postiz accepted a mobile sign-in credential on web pages outside the handoff it was meant f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149841",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149841:2026-12-10T19:49"
+  },
+  {
+   "ts": "2026-12-10T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149819 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-149819 📢 Source: OpenNMS 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True An authentication bypass vulnerability exists in multiple versions of OpenNMS Meridian and",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149819:2026-12-10T19:49"
+  },
+  {
+   "ts": "2026-12-10T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-105519 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-105519 📢 Source: microsoft 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True None 📅 Published Date: 2026-12-10T19:17:29.320Z https://cvefeed.io/vuln/detail/CVE-2026-",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105519",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105519:2026-12-10T19:49"
+  },
   {
    "ts": "2026-12-10T19:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-100284",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100284:2026-12-10T17:19"
-  },
-  {
-   "ts": "2026-12-10T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-92201 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-92201 📢 Source: zdi 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability. This vulnerabi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-92201",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-92201:2026-12-10T17:19"
-  },
-  {
-   "ts": "2026-12-10T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140264 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-140264 📢 Source: icscert 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True A path traversal vulnerability exists in Malcolm’s docker-uid-gid-setup.sh startup script.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140264",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140264:2026-12-10T17:19"
-  },
-  {
-   "ts": "2026-12-10T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140180 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-140180 📢 Source: icscert 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsisten",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140180",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140180:2026-12-10T17:19"
-  },
-  {
-   "ts": "2026-12-10T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127269 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-127269 📢 Source: ProgressSoftware 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True In Progress ® Kendo ® UI for jQuery versions prior to 2026.4.1111, the Form compo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127269",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127269:2026-12-10T17:19"
   }
  ]
 }
