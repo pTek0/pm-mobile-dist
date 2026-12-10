@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-10T23:19:07+00:00",
+ "generated_at": "2026-12-10T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T23:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-18407 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-18407 📢 Source: Fluid Attacks 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names fr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18407",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18407:2026-12-10T23:49"
+  },
+  {
+   "ts": "2026-12-10T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] GitLab pushes a prompt injection to every instance",
+   "body": "Hacker News · 점수 264",
+   "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "source": "Hacker News",
+   "id": "community:https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/:2026-12-10T23:49"
+  },
+  {
+   "ts": "2026-12-10T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "body": "Hacker News · 점수 249",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Hacker News",
+   "id": "community:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/:2026-12-10T23:49"
+  },
+  {
+   "ts": "2026-12-10T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Raspberry Pi 5 sees suspend to RAM support",
+   "body": "Hacker News · 점수 232",
+   "link": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+   "source": "Hacker News",
+   "id": "community:https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/:2026-12-10T23:49"
+  },
+  {
+   "ts": "2026-12-10T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Wonder where generic drug names come from? Two women in Chic",
+   "body": "Hacker News · 점수 219",
+   "link": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+   "source": "Hacker News",
+   "id": "community:https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html:2026-12-10T23:49"
+  },
+  {
+   "ts": "2026-12-10T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Remote job with client site visits",
+   "body": "Lemmy · programming.dev · 점수 141",
+   "link": "https://media.piefed.social/posts/Hp/VR/HpVRm4HMIs5IAPF.jpg",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://media.piefed.social/posts/Hp/VR/HpVRm4HMIs5IAPF.jpg:2026-12-10T23:49"
+  },
   {
    "ts": "2026-12-10T23:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-86048",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86048:2026-12-10T19:19"
-  },
-  {
-   "ts": "2026-12-10T19:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-63631 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-63631 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Kubeflow Model Registry provides a central interface for indexing and managing machine",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63631",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-63631:2026-12-10T19:19"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84467 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-84467 📢 Source: GitHub_M 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Sync-in Desktop is a full-featured application for file synchronization and server access",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84467",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84467:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84466 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-84466 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Sync-in Desktop is a full-featured application for file synchronization and server access.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84466",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84466:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-67532 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-67532 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67532",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-67532:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149800 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-149800 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False wpa_supplicant 2.9 before 2.12.1 built with CONFIG_DPP2 contains a NULL pointer derefer",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149800",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149800:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149798 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-149798 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that allows a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149798",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149798:2026-12-10T18:49"
   }
  ]
 }
