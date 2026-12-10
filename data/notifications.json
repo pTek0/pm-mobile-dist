@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-10T01:19:07+00:00",
+ "generated_at": "2026-12-10T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147812 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147812 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OpenJPEG through 2.5.4 contains an infinite loop vulnerability in the OpenJPIP server's ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147812",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147812:2026-12-10T01:49"
+  },
   {
    "ts": "2026-12-10T01:19:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147385",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147385:2026-12-09T21:19"
-  },
-  {
-   "ts": "2026-12-09T21:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-62358 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-62358 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True secon-tool is a library and command-line tool for secure data exchange in the German healt",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-62358",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-62358:2026-12-09T21:19"
   }
  ]
 }
