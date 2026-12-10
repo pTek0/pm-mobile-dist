@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-10T22:49:07+00:00",
+ "generated_at": "2026-12-10T23:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149994 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-149994 📢 Source: postiz 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Postiz notifications name the channel a post failed on, and the notification list rendered ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149994",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149994:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149993 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-149993 📢 Source: postiz 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Postiz has a public endpoint that streams a video from a URL, used when picking a frame of ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149993",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149993:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-79612 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-79612 📢 Source: postiz 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Postiz limited only the invoice list of an organization's billing to its administrators. The",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-79612",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-79612:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] GitHub Sponsors took a $1k fee on a $1k donation",
+   "body": "Hacker News · 점수 2804",
+   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "source": "Hacker News",
+   "id": "community:https://hyperknot.com/blog/github-sponsors-fee-bug/:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Qwen-SVG",
+   "body": "Hacker News · 점수 593",
+   "link": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "Hacker News",
+   "id": "community:https://github.com/QwenLM/Qwen-SVG:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Worst Car Rental Ever",
+   "body": "Hacker News · 점수 471",
+   "link": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "source": "Hacker News",
+   "id": "community:http://blog.rongarret.info/2026/12/worst-car-rental-ever.html:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Gemini Transcribe 1",
+   "body": "Hacker News · 점수 345",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source": "Hacker News",
+   "id": "community:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/:2026-12-10T23:19"
+  },
+  {
+   "ts": "2026-12-10T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] DeepSeek reportedly seeks a $250B valuation in a Shanghai IP",
+   "body": "Hacker News · 점수 313",
+   "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "source": "Hacker News",
+   "id": "community:https://maccus.fr/en/deepseek-ipo-250-billion/:2026-12-10T23:19"
+  },
   {
    "ts": "2026-12-10T22:49:06+00:00",
    "level": "important",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149798",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149798:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144709 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144709 📢 Source: mitre 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True OpenStack Mistral before 23.0.1 mishandles request context. When a request carries an X-Targ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144709",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144709:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-131921 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-131921 📢 Source: mitre 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In OpenStack skyline-apiserver before 9.0.1, the Prometheus query API performs its project i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-131921",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-131921:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-85710 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-85710 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True middleware-if-unless invokes Connect-style middleware when if or unless routing criteria m",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85710",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85710:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84300 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-84300 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True FreeUnit is a community LTS fork of the Unit application server. Prior to 1.36.0, WebSocke",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84300",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84300:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-63009 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-63009 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Uyuni is an open-source systems management and configuration platform. Prior to 4.3.92-0, ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63009",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-63009:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-63007 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-63007 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Uyuni is an open-source systems management and configuration platform. Prior to 4.3.92-0, ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63007",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-63007:2026-12-10T18:49"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-97393 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-97393 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Horilla is an HR and CRM software. From 1.3.1 until 1.6.0, the media-serving view in base/",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-97393",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-97393:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-96785 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-96785 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True MaxKey is a single sign-on and identity and access management (IAM) product that suppor",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-96785",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96785:2026-12-10T18:19"
   }
  ]
 }
