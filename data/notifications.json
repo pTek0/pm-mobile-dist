@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T13:49:07+00:00",
+ "generated_at": "2026-12-10T14:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T14:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142340 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-142340 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an O",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142340",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142340:2026-12-10T14:19"
+  },
+  {
+   "ts": "2026-12-10T14:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-141126 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-141126 📢 Source: eclipse 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True In Eclipse Hono versions 2.0.0 through 2.7.0, the JDBC based Device Registry does not ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141126",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141126:2026-12-10T14:19"
+  },
   {
    "ts": "2026-12-10T13:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141960",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141960:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T10:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141213 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-141213 📢 Source: Joomla 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomunited.com - Arbitrary file read and deletion via file save task in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141213",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141213:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T10:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-141957 (CVSS 9.5)",
-   "body": "🚨 CVE-2026-141957 📢 Source: Joomla 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141957",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141957:2026-12-10T10:19"
   }
  ]
 }
