@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-10T21:19:07+00:00",
+ "generated_at": "2026-12-10T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-139933 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-139933 📢 Source: microsoft 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True None 📅 Published Date: 2026-12-10T21:24:38.385Z https://cvefeed.io/vuln/detail/CVE-2",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139933",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139933:2026-12-10T21:49"
+  },
   {
    "ts": "2026-12-10T20:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149763",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149763:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-96796 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-96796 📢 Source: GitHub_M 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Horilla is an HR and CRM software. From 1.2.1 until 1.6.1, a payroll-capable user can stor",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-96796",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96796:2026-12-10T18:19"
   }
  ]
 }
