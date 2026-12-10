@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T20:19:08+00:00",
+ "generated_at": "2026-12-10T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137352 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-137352 📢 Source: Fluid Attacks 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True LimeSurvey Community Edition versions 7.12.1 through 7.13.1 contain a stored cross-s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137352",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137352:2026-12-10T20:49"
+  },
+  {
+   "ts": "2026-12-10T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149870 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-149870 📢 Source: postiz 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Postiz did not invalidate earlier reset links after a successful password reset. The fix gi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149870",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149870:2026-12-10T20:49"
+  },
   {
    "ts": "2026-12-10T20:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-96796",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96796:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-86007 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-86007 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ILDIS is an Indonesian Law Documentation Information System for managing legal documents. ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86007",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86007:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-86004 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-86004 📢 Source: GitHub_M 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True ILDIS is an Indonesian Law Documentation Information System for managing legal documen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86004",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86004:2026-12-10T18:19"
   }
  ]
 }
