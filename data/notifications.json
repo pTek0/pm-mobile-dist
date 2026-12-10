@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T08:49:07+00:00",
+ "generated_at": "2026-12-10T09:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T09:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141196 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-141196 📢 Source: ENISA 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True The viewer sends the user's standing PulseAudio cookie to the server, also with sound disabl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141196",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141196:2026-12-10T09:19"
+  },
+  {
+   "ts": "2026-12-10T09:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141195 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-141195 📢 Source: ENISA 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The viewer inserts the file name from server file-transfer packets into a local path without",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141195",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141195:2026-12-10T09:19"
+  },
   {
    "ts": "2026-12-10T08:49:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138609",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138609:2026-12-10T00:49"
-  },
-  {
-   "ts": "2026-12-10T00:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138608 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-138608 📢 Source: MON-CSIRT 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Missing authorization in the RemoteUserService.getReadOnlyPluginConfig method in openEQU",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138608",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138608:2026-12-10T00:49"
-  },
-  {
-   "ts": "2026-12-10T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] OpenAI Is Shopping Around a Replacement for Sam Altman: \"If ",
-   "body": "Lemmy · technology · 점수 115",
-   "link": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/openai-replacement-sam-altman:2026-12-10T00:49"
   }
  ]
 }
