@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T02:19:07+00:00",
+ "generated_at": "2026-12-10T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147817 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-147817 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True JetBackup plugin for WordPress before 3.1.25.1.5 contains a path traversal vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147817",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147817:2026-12-10T02:49"
+  },
+  {
+   "ts": "2026-12-10T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147814 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-147814 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True JetBackup plugin for WordPress before 3.1.25.1.5 contains a path traversal vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147814",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147814:2026-12-10T02:49"
+  },
   {
    "ts": "2026-12-10T02:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-95855",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-95855:2026-12-09T22:19"
-  },
-  {
-   "ts": "2026-12-09T22:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-149138 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-149138 📢 Source: fortinet 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A weak password recovery mechanism for forgotten password vulnerability in Fortinet F",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149138",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149138:2026-12-09T22:19"
-  },
-  {
-   "ts": "2026-12-09T22:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-149137 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-149137 📢 Source: fortinet 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True An improper limitation of a pathname to a restricted directory ('path traversal') vul",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149137",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149137:2026-12-09T22:19"
   }
  ]
 }
