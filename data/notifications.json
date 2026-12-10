@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-10T12:49:07+00:00",
+ "generated_at": "2026-12-10T13:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T13:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-25666 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-25666 📢 Source: ERIC 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Ericsson PCG (versions prior to 1.33) and PCC (versions prior to 1.42) contains a vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-25666",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-25666:2026-12-10T13:19"
+  },
+  {
+   "ts": "2026-12-10T13:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-144879 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-144879 📢 Source: Payara 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True A critical Remote Code Execution (RCE) vulnerability was identified in the server-side ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144879",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144879:2026-12-10T13:19"
+  },
+  {
+   "ts": "2026-12-10T13:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-144878 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-144878 📢 Source: Payara 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True An authenticated Remote Code Execution (RCE) vulnerability was identified in Administra",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144878",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144878:2026-12-10T13:19"
+  },
   {
    "ts": "2026-12-10T12:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141215",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141215:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T10:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137392 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-137392 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Authenticated SQL injection in administrator screens in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137392",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137392:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T10:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-136772 (CVSS 9.5)",
-   "body": "🚨 CVE-2026-136772 📢 Source: Joomla 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unrestricted file upload via grabbed files in JoomGr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136772",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136772:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T09:49:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-94303 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-94303 📢 Source: CERTVDE 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The firmware update process checks a device-model identifier and an unkeyed MD5 checksu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-94303",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-94303:2026-12-10T09:49"
   }
  ]
 }
