@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-10T13:19:07+00:00",
+ "generated_at": "2026-12-10T13:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T13:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-143855 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-143855 📢 Source: EEF 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Inefficient Algorithmic Complexity vulnerability in dashbitco nimble_csv allows an attacker to",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143855",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143855:2026-12-10T13:49"
+  },
   {
    "ts": "2026-12-10T13:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141957",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141957:2026-12-10T10:19"
-  },
-  {
-   "ts": "2026-12-10T10:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-141215 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-141215 📢 Source: Joomla 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomunited.com - Unrestricted file upload in chunked upload handler in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141215",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141215:2026-12-10T10:19"
   }
  ]
 }
