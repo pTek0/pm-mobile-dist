@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-10T21:49:07+00:00",
+ "generated_at": "2026-12-10T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137676 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-137676 📢 Source: Fluid Attacks 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True LimeSurvey Community Edition versions 7.12.1 through 7.14.0 contain a stored cross-s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137676",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137676:2026-12-10T22:19"
+  },
+  {
+   "ts": "2026-12-10T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147819 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-147819 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Zerogic SMS Forwarder for Android prior to 10.09.24 contains a missing authentication v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147819:2026-12-10T22:19"
+  },
+  {
+   "ts": "2026-12-10T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-149920 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-149920 📢 Source: Hackrate 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True If you have a Craft site with a public GraphQL endpoint that allows anonymous queries",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149920",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149920:2026-12-10T22:19"
+  },
   {
    "ts": "2026-12-10T21:49:06+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-55756",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55756:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-55702 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-55702 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55702",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55702:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149782 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-149782 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True APScheduler 3.0.0 through 3.11.3 contains an unsafe deserialization vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149782",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149782:2026-12-10T18:19"
-  },
-  {
-   "ts": "2026-12-10T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149763 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-149763 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_lo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149763",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149763:2026-12-10T18:19"
   }
  ]
 }
