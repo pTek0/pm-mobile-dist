@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-10T00:49:07+00:00",
+ "generated_at": "2026-12-10T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-10T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142369 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-142369 📢 Source: EEF 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in ChromicPDF.Plug in bitcrowd chromic_pdf",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142369",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142369:2026-12-10T01:19"
+  },
+  {
+   "ts": "2026-12-10T01:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Proofs for free",
+   "body": "Lobsters · 점수 53",
+   "link": "https://elm-lang.org/news/proofs-for-free",
+   "source": "Lobsters",
+   "id": "community:https://elm-lang.org/news/proofs-for-free:2026-12-10T01:19"
+  },
   {
    "ts": "2026-12-10T00:49:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-62358",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-62358:2026-12-09T21:19"
-  },
-  {
-   "ts": "2026-12-09T21:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-122258 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-122258 📢 Source: GitHub_M 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True PicPeak is an open-source, self-hosted photo and video gallery platform for photographers",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122258",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122258:2026-12-09T21:19"
-  },
-  {
-   "ts": "2026-12-09T20:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-122256 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-122256 📢 Source: GitHub_M 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True PicPeak is an open-source, self-hosted photo and video gallery platform for photographers",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122256",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-122256:2026-12-09T20:49"
   }
  ]
 }
