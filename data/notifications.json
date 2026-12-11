@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-11T16:49:08+00:00",
+ "generated_at": "2026-12-11T17:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125935 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-125935 📢 Source: icscert 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False In Sungrow Logger1000A, an attacker with access to affected management interfaces may be ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125935",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125935:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-96517 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-96517 📢 Source: redhat 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-96517",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-96517:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150266 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-150266 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150266",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150266:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150265 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150265 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OpenSpout 3.4.0 before 5.15.5 contains an excessive iteration vulnerability in the ODS r",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150265",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150265:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150264 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150264 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OpenSpout 3.4.0 before 5.15.5 contains a memory allocation with excessive size value vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150264",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150264:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-119676 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-119676 📢 Source: icscert 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True An attacker can execute arbitrary commands as root by placing a malicious configuration fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119676",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119676:2026-12-11T17:19"
+  },
+  {
+   "ts": "2026-12-11T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-105819 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-105819 📢 Source: icscert 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Sunhillo Sureline devices ship with a hard-coded secret used to compute the expected respo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105819:2026-12-11T17:19"
+  },
   {
    "ts": "2026-12-11T16:49:07+00:00",
    "level": "important",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135218",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135218:2026-12-11T12:49"
-  },
-  {
-   "ts": "2026-12-11T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133326 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-133326 📢 Source: openjs 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133326",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133326:2026-12-11T12:49"
-  },
-  {
-   "ts": "2026-12-11T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126983 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-126983 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126983",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126983:2026-12-11T12:19"
-  },
-  {
-   "ts": "2026-12-11T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium f",
-   "body": "Lemmy · technology · 점수 70",
-   "link": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization:2026-12-11T12:19"
-  },
-  {
-   "ts": "2026-12-11T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Horrific New App Infuses Doomscrolling With AI-Generated Bra",
-   "body": "Lemmy · technology · 점수 57",
-   "link": "https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time:2026-12-11T12:19"
-  },
-  {
-   "ts": "2026-12-11T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The x86-64 levels do not match the hardware",
-   "body": "Lobsters · 점수 50",
-   "link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-   "source": "Lobsters",
-   "id": "community:https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/:2026-12-11T12:19"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-129325 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-129325 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Essential Real Estate plugin for WordPress is vulnerable to Stored Cross-Site Script",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129325",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129325:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127338 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-127338 📢 Source: Wordfence 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The Tutor LMS Pro plugin for WordPress is vulnerable to PHP Object Injection in all vers",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127338",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127338:2026-12-11T11:49"
   }
  ]
 }
