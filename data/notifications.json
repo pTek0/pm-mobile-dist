@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-11T19:49:08+00:00",
+ "generated_at": "2026-12-11T20:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150313 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150313 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Incus before 7.7.0 contains an authorization flaw in the guest API that allows a caller ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150313",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150313:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150312 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150312 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pypdf before 7.2.0 contains an uncontrolled resource consumption vulnerability that allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150312",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150312:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150311 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150311 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pypdf before 7.2.0 contains an uncontrolled resource consumption vulnerability that allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150311",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150311:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150310 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150310 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pypdf before 7.2.0 does not limit the size of lookup tables built for images using the /",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150310",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150310:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150304 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150304 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True AzuraCast through 0.24.1 contains a command injection vulnerability where a media file n",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150304",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150304:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150301 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-150301 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contai",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150301",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150301:2026-12-11T20:19"
+  },
+  {
+   "ts": "2026-12-11T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150297 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-150297 📢 Source: VulnCheck 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False SiYuan before 3.9.0 contains a cross-site scripting vulnerability that allows attackers",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150297",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150297:2026-12-11T20:19"
+  },
   {
    "ts": "2026-12-11T19:49:08+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150005",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150005:2026-12-11T15:49"
-  },
-  {
-   "ts": "2026-12-11T15:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150002 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150002 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Tinyhttp @tinyhttp /send before 2.2.13 contains an uncaught exception vulnerability in s",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150002",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150002:2026-12-11T15:49"
-  },
-  {
-   "ts": "2026-12-11T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147820 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-147820 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True chibisafe from 6.3.0 prior to 7.0.0 contains a missing authorization vulnerability in th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147820",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147820:2026-12-11T15:19"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-56107 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-56107 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Iocharger firmware before 20261027 contains a missing authentication vulnerability that ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-56107",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-56107:2026-12-11T14:49"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-56106 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-56106 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Iocharger firmware before 20261027 contains a missing authentication vulnerability in th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-56106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-56106:2026-12-11T14:49"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-56105 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-56105 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Iocharger firmware before 20261027 contains an OS command injection vulnerability tha",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-56105",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-56105:2026-12-11T14:49"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-35017 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-35017 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Iocharger firmware before 20261027 contains an OS command injection vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-35017",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-35017:2026-12-11T14:49"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-22671 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-22671 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Iocharger firmware before 20261027 contains a path traversal vulnerability that allows a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-22671",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-22671:2026-12-11T14:49"
   }
  ]
 }
