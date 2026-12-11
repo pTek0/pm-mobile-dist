@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-11T19:19:08+00:00",
+ "generated_at": "2026-12-11T19:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149519 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-149519 📢 Source: CERT-In 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the UNext Labs due to the coding-lab preview functionality ex",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149519",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149519:2026-12-11T19:49"
+  },
   {
    "ts": "2026-12-11T18:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-22671",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-22671:2026-12-11T14:49"
-  },
-  {
-   "ts": "2026-12-11T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-22670 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-22670 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Iocharger firmware before 20261027 contains a remote code execution vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-22670",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-22670:2026-12-11T14:49"
   }
  ]
 }
