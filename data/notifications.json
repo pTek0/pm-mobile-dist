@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-11T07:49:08+00:00",
+ "generated_at": "2026-12-11T08:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-110538 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-110538 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A **missing authorization check** flaw has been found in the extended_base_callback() funct",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110538",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110538:2026-12-11T08:19"
+  },
+  {
+   "ts": "2026-12-11T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145550 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-145550 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Fancy Product Designer plugin for WordPress is vulnerable to Stored Cross-Site Scrip",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145550",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145550:2026-12-11T08:19"
+  },
+  {
+   "ts": "2026-12-11T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-143798 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-143798 📢 Source: jpcert 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False KV STUDIO and KV REPLAY VIEWER contain a use-after-free vulnerability. Opening a specially",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143798",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143798:2026-12-11T08:19"
+  },
   {
    "ts": "2026-12-11T07:19:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149994",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149994:2026-12-10T23:19"
-  },
-  {
-   "ts": "2026-12-10T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149993 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-149993 📢 Source: postiz 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Postiz has a public endpoint that streams a video from a URL, used when picking a frame of ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149993",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149993:2026-12-10T23:19"
-  },
-  {
-   "ts": "2026-12-10T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-79612 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-79612 📢 Source: postiz 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Postiz limited only the invoice list of an organization's billing to its administrators. The",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-79612",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-79612:2026-12-10T23:19"
-  },
-  {
-   "ts": "2026-12-10T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GitHub Sponsors took a $1k fee on a $1k donation",
-   "body": "Hacker News · 점수 2804",
-   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "source": "Hacker News",
-   "id": "community:https://hyperknot.com/blog/github-sponsors-fee-bug/:2026-12-10T23:19"
   }
  ]
 }
