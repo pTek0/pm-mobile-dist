@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-11T01:19:07+00:00",
+ "generated_at": "2026-12-11T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-123004 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-123004 📢 Source: icscert 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A path traversal vulnerability exists in the profile import functionality that could a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123004",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123004:2026-12-11T01:49"
+  },
+  {
+   "ts": "2026-12-11T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-120992 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-120992 📢 Source: icscert 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True An unrestricted file upload vulnerability exists that could allow an authenticated user to",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120992",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120992:2026-12-11T01:49"
+  },
   {
    "ts": "2026-12-11T01:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149835",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149835:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149834 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149834 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False LibreYOLO through 1.8.0 contains an unsafe deserialization vulnerability in per-family ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149834",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149834:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149833 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-149833 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool's au",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149833",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149833:2026-12-10T20:19"
   }
  ]
 }
