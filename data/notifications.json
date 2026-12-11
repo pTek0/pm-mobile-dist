@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-11T11:49:07+00:00",
+ "generated_at": "2026-12-11T12:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126983 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-126983 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126983",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126983:2026-12-11T12:19"
+  },
+  {
+   "ts": "2026-12-11T12:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium f",
+   "body": "Lemmy · technology · 점수 70",
+   "link": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization:2026-12-11T12:19"
+  },
+  {
+   "ts": "2026-12-11T12:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Horrific New App Infuses Doomscrolling With AI-Generated Bra",
+   "body": "Lemmy · technology · 점수 57",
+   "link": "https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time",
+   "source": "Lemmy · technology",
+   "id": "community:https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time:2026-12-11T12:19"
+  },
+  {
+   "ts": "2026-12-11T12:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] The x86-64 levels do not match the hardware",
+   "body": "Lobsters · 점수 50",
+   "link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+   "source": "Lobsters",
+   "id": "community:https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/:2026-12-11T12:19"
+  },
   {
    "ts": "2026-12-11T11:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144221",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144221:2026-12-11T07:19"
-  },
-  {
-   "ts": "2026-12-11T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137005 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-137005 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS)",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137005",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137005:2026-12-11T07:19"
-  },
-  {
-   "ts": "2026-12-11T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136997 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-136997 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scriptin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136997",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136997:2026-12-11T07:19"
-  },
-  {
-   "ts": "2026-12-11T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136525 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-136525 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing Sy",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136525",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136525:2026-12-11T07:19"
-  },
-  {
-   "ts": "2026-12-11T07:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132197 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-132197 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The WF Magnific Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripti",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132197",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132197:2026-12-11T07:19"
   }
  ]
 }
