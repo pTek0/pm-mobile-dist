@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-11T00:49:07+00:00",
+ "generated_at": "2026-12-11T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150026 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150026 📢 Source: AISLE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150026",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150026:2026-12-11T01:19"
+  },
+  {
+   "ts": "2026-12-11T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150025 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150025 📢 Source: AISLE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Teleport 15.0.0 and later, including 19.0.2 and 18.11.14, does not bound the size of Telepor",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150025",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150025:2026-12-11T01:19"
+  },
   {
    "ts": "2026-12-11T00:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149833",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149833:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149832 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149832 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False RouteE-Powertrain 1.2.0 before 2.1.0 contains an unsafe deserialization vulnerability i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149832",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149832:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149831 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149831 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMeasure 0.8.0 through 0.16.0 contains an eval injection vulnerability in SequenceHand",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149831",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149831:2026-12-10T20:19"
   }
  ]
 }
