@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-11T03:49:08+00:00",
+ "generated_at": "2026-12-11T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T04:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115945 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-115945 📢 Source: TPLink 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False An OS command injection vulnerability in the Archer AX73 speed-test functionality allows a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115945",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115945:2026-12-11T04:19"
+  },
   {
    "ts": "2026-12-11T03:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149920",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149920:2026-12-10T22:19"
-  },
-  {
-   "ts": "2026-12-10T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-139933 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-139933 📢 Source: microsoft 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True None 📅 Published Date: 2026-12-10T21:24:38.385Z https://cvefeed.io/vuln/detail/CVE-2",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139933",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139933:2026-12-10T21:49"
   }
  ]
 }
