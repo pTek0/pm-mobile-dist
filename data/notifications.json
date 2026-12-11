@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-11T01:49:07+00:00",
+ "generated_at": "2026-12-11T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-57593 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-57593 📢 Source: hikvision 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True There is a Command Injection Vulnerability in the backup function of some HikCentral Pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-57593",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-57593:2026-12-11T02:19"
+  },
+  {
+   "ts": "2026-12-11T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-57592 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-57592 📢 Source: hikvision 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True There is an Access Control Vulnerability in some HikCentral Professional versions. An",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-57592",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-57592:2026-12-11T02:19"
+  },
+  {
+   "ts": "2026-12-11T02:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-57591 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-57591 📢 Source: hikvision 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral P",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-57591",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-57591:2026-12-11T02:19"
+  },
+  {
+   "ts": "2026-12-11T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150030 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-150030 📢 Source: postiz 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Postiz lets members approve OAuth applications, such as automation tools and MCP clients, w",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150030",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150030:2026-12-11T02:19"
+  },
   {
    "ts": "2026-12-11T01:49:06+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137352",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137352:2026-12-10T20:49"
-  },
-  {
-   "ts": "2026-12-10T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149870 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-149870 📢 Source: postiz 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Postiz did not invalidate earlier reset links after a successful password reset. The fix gi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149870",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149870:2026-12-10T20:49"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149837 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149837 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False pynapple 0.3.5 through 0.11.4 contains an unsafe deserialization vulnerability in its N",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149837",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149837:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149836 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149836 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False DSI through 1.2.8 contains an eval injection vulnerability in Sqlite.find_cell() that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149836",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149836:2026-12-10T20:19"
-  },
-  {
-   "ts": "2026-12-10T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149835 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-149835 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False ScopeFoundry through 2.4.0 contains a code injection vulnerability in generate_loaders(",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149835",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149835:2026-12-10T20:19"
   }
  ]
 }
