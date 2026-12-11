@@ -1,7 +1,117 @@
 {
- "generated_at": "2026-12-11T16:19:07+00:00",
+ "generated_at": "2026-12-11T16:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-91031 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-91031 📢 Source: icscert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The affected product is vulnerable to command injection as root through a vulnerable Co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-91031",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-91031:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-121844 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-121844 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in the Quarkus HTTP security component, which is used to protect web a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121844",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121844:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-121840 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-121840 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in the Quarkus HTTP security component, which is used to manage access",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121840",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121840:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-73521 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-73521 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True gopcua opcua before 0.9.4 contains an uncontrolled recursion vulnerability in ReadStruct ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-73521",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-73521:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-24424 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-24424 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False sane-airscan through 0.99.38 contains an out-of-bounds write vulnerability in wsdd_findi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-24424",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-24424:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150208 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150208 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True NASA-AMMOS BSL main-branch commits 40d6ee6 before 8fab038 contain a heap out-of-bounds w",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150208",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150208:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150207 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150207 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Strawberry GraphQL 0.78.0 before 0.343.3 contains an inefficient algorithmic complexity ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150207",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150207:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150206 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150206 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Seafile Seafevents through 13.0.32 and 14.0.0 through 14.0.12 contains an SQL injection ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150206",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150206:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150205 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150205 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Tinyhttp @tinyhttp /res before 2.3.3 and @tinyhttp /app before 3.0.19 contain a path tra",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150205",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150205:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150204 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150204 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Cyberduck through 9.6.0 contains an XML external entity injection vulnerability in SaxPr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150204",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150204:2026-12-11T16:49"
+  },
+  {
+   "ts": "2026-12-11T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150203 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150203 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Avo before 3.35.7 and 4.0.0.beta.1 before 4.5.11 contains an uncontrolled resource consu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150203",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150203:2026-12-11T16:49"
+  },
   {
    "ts": "2026-12-11T15:49:07+00:00",
    "level": "general",
@@ -391,116 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-127338",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127338:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-118236 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-118236 📢 Source: Wordfence 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True The Rencontre – Dating Site plugin for WordPress is vulnerable to Authentication Bypass ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118236",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118236:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Bring back netbooks please",
-   "body": "Hacker News · 점수 425",
-   "link": "https://jetgirl.art/bring-back-netbooks-please/",
-   "source": "Hacker News",
-   "id": "community:https://jetgirl.art/bring-back-netbooks-please/:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The vulnerability flood is 40 years of technical debt [pdf]",
-   "body": "Hacker News · 점수 347",
-   "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-   "source": "Hacker News",
-   "id": "community:https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Character.AI wants to sell chat histories from more than 21 ",
-   "body": "Lemmy · technology · 점수 333",
-   "link": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Real transcript anonymized",
-   "body": "Lemmy · programming.dev · 점수 126",
-   "link": "https://lemmy.zip/pictrs/image/b39168aa-31d1-43aa-a217-f4d4a385b3d6.avif",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.zip/pictrs/image/b39168aa-31d1-43aa-a217-f4d4a385b3d6.avif:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Legal Personhood For \"AI\"s: Coming Soon to a State Near You",
-   "body": "Lemmy · technology · 점수 77",
-   "link": "https://www.thenewatlantis.com/publications/legal-personhood-for-ais",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.thenewatlantis.com/publications/legal-personhood-for-ais:2026-12-11T11:49"
-  },
-  {
-   "ts": "2026-12-11T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148133 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-148133 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148133",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148133:2026-12-11T11:19"
-  },
-  {
-   "ts": "2026-12-11T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-144041 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-144041 📢 Source: Patchstack 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in QuantumCloud Conversational Form",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144041",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144041:2026-12-11T11:19"
-  },
-  {
-   "ts": "2026-12-11T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-143984 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-143984 📢 Source: Patchstack 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in add-ons.org PDF for WPForms pdf-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143984",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143984:2026-12-11T11:19"
-  },
-  {
-   "ts": "2026-12-11T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141081 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-141081 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in PluginEver Serial Numbers for WooCom",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141081",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141081:2026-12-11T11:19"
-  },
-  {
-   "ts": "2026-12-11T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-132226 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-132226 📢 Source: CERT-PL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True CAPEv2 contains a path traversal vulnerability in the third-party download services su",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132226",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132226:2026-12-11T11:19"
   }
  ]
 }
