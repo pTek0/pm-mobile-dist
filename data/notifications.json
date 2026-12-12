@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-12T00:49:07+00:00",
+ "generated_at": "2026-12-12T01:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150139 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-150139 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150139",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150139:2026-12-12T01:19"
+  },
   {
    "ts": "2026-12-12T00:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-86021",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86021:2026-12-11T21:49"
-  },
-  {
-   "ts": "2026-12-11T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149038 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-149038 📢 Source: GitHub_M 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True django CMS is an easy-to-use and developer-friendly enterprise content management system ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149038",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149038:2026-12-11T21:49"
   }
  ]
 }
