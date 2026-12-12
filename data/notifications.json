@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-12T17:49:07+00:00",
+ "generated_at": "2026-12-12T18:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-144982 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-144982 📢 Source: EEF 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Improper certificate validation vulnerability in elixir-mint mint allows a network attacke",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144982",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144982:2026-12-12T18:19"
+  },
+  {
+   "ts": "2026-12-12T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-140329 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-140329 📢 Source: EEF 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Allocation of resources without limits vulnerability in elixir-mint mint allows a malicious HT",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140329",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140329:2026-12-12T18:19"
+  },
+  {
+   "ts": "2026-12-12T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150432 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150432 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in OutSystems Ultimate PDF and UltimatePDF_ExternalLogic 3.0.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150432",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150432:2026-12-12T18:19"
+  },
   {
    "ts": "2026-12-12T17:49:06+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150608",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150608:2026-12-12T07:49"
-  },
-  {
-   "ts": "2026-12-12T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150603 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150603 📢 Source: harborist 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple nod",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150603",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150603:2026-12-12T07:49"
-  },
-  {
-   "ts": "2026-12-12T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150602 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-150602 📢 Source: harborist 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple no",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150602",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150602:2026-12-12T07:49"
-  },
-  {
-   "ts": "2026-12-12T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150287 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150287 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this issu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150287",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150287:2026-12-12T07:19"
   }
  ]
 }
