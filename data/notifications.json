@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-12T14:19:08+00:00",
+ "generated_at": "2026-12-12T14:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150666 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-150666 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True OpenEMR from 7.0.1 before 8.4.0 contains a token replay vulnerability in OneTimeAuth.php",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150666",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150666:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150665 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-150665 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 cont",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150665",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150665:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150664 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-150664 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 cont",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150664",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150664:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150663 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-150663 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 cont",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150663",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150663:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150654 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-150654 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo through 29.14.0 contains a missing authorization vulnerability in its shippe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150654",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150654:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150653 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150653 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True League CommonMark from 2.6.0 before 2.9.1 contains a denial of service vulnerability in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150653",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150653:2026-12-12T14:49"
+  },
+  {
+   "ts": "2026-12-12T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150652 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150652 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True league/commonmark from 0.6.0 before 2.9.1 contains a regular expression denial of servic",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150652",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150652:2026-12-12T14:49"
+  },
   {
    "ts": "2026-12-12T14:19:08+00:00",
    "level": "important",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149866",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149866:2026-12-12T03:49"
-  },
-  {
-   "ts": "2026-12-12T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148824 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-148824 📢 Source: Wordfence 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vul",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148824",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148824:2026-12-12T03:49"
-  },
-  {
-   "ts": "2026-12-12T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147720 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-147720 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Error Log Viewer by BestWebSoft plugin for WordPress is vulnerable to Stored Cross-S",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147720",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147720:2026-12-12T03:49"
-  },
-  {
-   "ts": "2026-12-12T01:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150139 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-150139 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good b",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150139",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150139:2026-12-12T01:19"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150516 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-150516 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150516",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150516:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150515 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-150515 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Hacdias WebDAV before 5.14.2 contains an authorization bypass vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150515",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150515:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-150514 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-150514 📢 Source: VulnCheck 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: False Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vul",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150514",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150514:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150513 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-150513 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150513",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150513:2026-12-12T00:49"
   }
  ]
 }
