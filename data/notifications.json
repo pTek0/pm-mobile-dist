@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-12T21:49:07+00:00",
+ "generated_at": "2026-12-12T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150454 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-150454 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150454",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150454:2026-12-12T22:19"
+  },
   {
    "ts": "2026-12-12T21:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-148658",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148658:2026-12-12T10:19"
-  },
-  {
-   "ts": "2026-12-12T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148655 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-148655 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148655",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148655:2026-12-12T10:19"
   }
  ]
 }
