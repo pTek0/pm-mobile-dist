@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-12T17:19:11+00:00",
+ "generated_at": "2026-12-12T17:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T17:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150428 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-150428 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150428",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150428:2026-12-12T17:49"
+  },
+  {
+   "ts": "2026-12-12T17:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150730 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150730 📢 Source: postiz 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The Postiz support bot includes a billing dashboard for staff, with an administrator role a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150730",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150730:2026-12-12T17:49"
+  },
+  {
+   "ts": "2026-12-12T17:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150703 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-150703 📢 Source: postiz 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True The Postiz support bot serves the Postiz community server on Discord. Its administrator",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150703",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150703:2026-12-12T17:49"
+  },
   {
    "ts": "2026-12-12T14:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150287",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150287:2026-12-12T07:19"
-  },
-  {
-   "ts": "2026-12-12T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149593 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-149593 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149593",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149593:2026-12-12T05:49"
-  },
-  {
-   "ts": "2026-12-12T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144398 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-144398 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The 워드프레스 결제 심플페이 – 우커머스 결제 플러그인 plugin for WordPress is vulnerable to Stored Cross-Site",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144398",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144398:2026-12-12T05:49"
-  },
-  {
-   "ts": "2026-12-12T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149866 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-149866 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Custom Checkout Fields for WooCommerce plugin for WordPress is vulnerable to Stored ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149866",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149866:2026-12-12T03:49"
   }
  ]
 }
