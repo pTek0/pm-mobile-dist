@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-12T13:49:08+00:00",
+ "generated_at": "2026-12-12T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T14:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150421 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-150421 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impact",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150421",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150421:2026-12-12T14:19"
+  },
+  {
+   "ts": "2026-12-12T14:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148730 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-148730 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create mediavi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148730",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148730:2026-12-12T14:19"
+  },
   {
    "ts": "2026-12-12T13:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150513",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150513:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150511 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-150511 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Wiki.js 3.0.0 before 3.3.1 contains a link following vulnerability in the Git storage mo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150511",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150511:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150507 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-150507 📢 Source: VulnCheck 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Leafmap 0.17.1 before 0.64.8 contains an insecure deserialization vulnerability in maxa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150507",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150507:2026-12-12T00:49"
   }
  ]
 }
