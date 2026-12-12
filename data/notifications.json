@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-12T18:19:08+00:00",
+ "generated_at": "2026-12-12T18:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150712 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-150712 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False GNU a2ps through 4.15.8 contains an OS command injection vulnerability that allows atta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150712",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150712:2026-12-12T18:49"
+  },
+  {
+   "ts": "2026-12-12T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150711 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-150711 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True D-Link DIR-865L rev A1 firmware 1.08B01 through 1.20B01 beta01 contains an OS command in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150711",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150711:2026-12-12T18:49"
+  },
+  {
+   "ts": "2026-12-12T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150705 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150705 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True goshs 2.1.1 through 2.1.9 contains an authorization bypass vulnerability in the bulkDown",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150705",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150705:2026-12-12T18:49"
+  },
+  {
+   "ts": "2026-12-12T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130877 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-130877 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in external-secrets-operator. This issue allows privilege escalation when ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130877",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130877:2026-12-12T18:49"
+  },
   {
    "ts": "2026-12-12T18:19:07+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144121",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144121:2026-12-12T10:19"
-  },
-  {
-   "ts": "2026-12-12T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150288 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150288 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in Imou LC-TA4D 3.010.0000000.1.R.250704. This affects an unknown part",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150288",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150288:2026-12-12T10:19"
-  },
-  {
-   "ts": "2026-12-12T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150561 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-150561 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in E-goi Smart Marketing SMS and Newsle",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150561",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150561:2026-12-12T08:49"
-  },
-  {
-   "ts": "2026-12-12T08:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2025-8387 (CVSS 9.8)",
-   "body": "🚨 CVE-2025-8387 📢 Source: Wordfence 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missin",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2025-8387",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-8387:2026-12-12T08:49"
-  },
-  {
-   "ts": "2026-12-12T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150608 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-150608 📢 Source: harborist 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple no",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150608",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150608:2026-12-12T07:49"
   }
  ]
 }
