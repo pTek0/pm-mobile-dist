@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-12T13:19:08+00:00",
+ "generated_at": "2026-12-12T13:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150648 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150648 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing auth",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150648",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150648:2026-12-12T13:49"
+  },
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150644 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-150644 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Hanko before 3.2.2 contains a use of default cryptographic key vulnerability that allows",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150644",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150644:2026-12-12T13:49"
+  },
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150642 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150642 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Soul before 0.14.3 contains an allocation of resources without limits vulnerability that",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150642",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150642:2026-12-12T13:49"
+  },
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150641 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150641 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Soul before 0.14.3 contains an allocation of resources without limits vulnerability in i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150641",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150641:2026-12-12T13:49"
+  },
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150640 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-150640 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Soul before 0.14.3 contains an uncaught exception vulnerability that allows unauthentica",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150640",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150640:2026-12-12T13:49"
+  },
+  {
+   "ts": "2026-12-12T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150638 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150638 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability bec",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150638",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150638:2026-12-12T13:49"
+  },
   {
    "ts": "2026-12-12T13:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150507",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150507:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150505 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-150505 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cockpit CMS before 2.14.2 contains an unrestricted file upload vulnerability in modules/",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150505",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150505:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-150504 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-150504 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability tha",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150504",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150504:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] jank is being renamed to ClojureNative",
-   "body": "Lobsters · 점수 57",
-   "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-   "source": "Lobsters",
-   "id": "community:https://jank-lang.org/blog/2026-12-11-clojurenative/:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] A 10x faster Hebrew Date algorithm",
-   "body": "Lobsters · 점수 53",
-   "link": "https://www.benjoffe.com/fast-hebrew-date",
-   "source": "Lobsters",
-   "id": "community:https://www.benjoffe.com/fast-hebrew-date:2026-12-12T00:49"
-  },
-  {
-   "ts": "2026-12-12T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The EU wants to ban foreign countries from remotely taking o",
-   "body": "Lemmy · technology · 점수 123",
-   "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720",
-   "source": "Lemmy · technology",
-   "id": "community:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720:2026-12-12T00:19"
-  },
-  {
-   "ts": "2026-12-12T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] US Cyber Command, Air Force Hit with Cyberattacks, Military ",
-   "body": "Lemmy · technology · 점수 96",
-   "link": "https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537:2026-12-12T00:19"
   }
  ]
 }
