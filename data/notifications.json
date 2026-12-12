@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-12T05:19:08+00:00",
+ "generated_at": "2026-12-12T05:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-12T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149593 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-149593 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149593",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149593:2026-12-12T05:49"
+  },
+  {
+   "ts": "2026-12-12T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144398 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-144398 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The 워드프레스 결제 심플페이 – 우커머스 결제 플러그인 plugin for WordPress is vulnerable to Stored Cross-Site",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144398",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144398:2026-12-12T05:49"
+  },
   {
    "ts": "2026-12-12T03:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-97386",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-97386:2026-12-11T21:49"
-  },
-  {
-   "ts": "2026-12-11T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150127 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150127 📢 Source: AMZN 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Missing limit on tracked data fragments in the frame reassembler in AWS s2n-quic before v1.93",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150127",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150127:2026-12-11T21:49"
-  },
-  {
-   "ts": "2026-12-11T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149916 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-149916 📢 Source: AMZN 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A remote, unauthenticated peer can cause an s2n-quic server built with the FIPS TLS provider ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149916",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149916:2026-12-11T21:49"
   }
  ]
 }
