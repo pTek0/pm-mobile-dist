@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-13T04:19:07+00:00",
+ "generated_at": "2026-12-13T04:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-13T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150618 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150618 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in Jinher OA 1.0. This issue affects some unknown processing of the fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150618",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150618:2026-12-13T04:49"
+  },
   {
    "ts": "2026-12-13T04:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150703",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150703:2026-12-12T17:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150666 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-150666 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True OpenEMR from 7.0.1 before 8.4.0 contains a token replay vulnerability in OneTimeAuth.php",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150666",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150666:2026-12-12T14:49"
   }
  ]
 }
