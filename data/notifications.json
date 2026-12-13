@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-13T01:49:07+00:00",
+ "generated_at": "2026-12-13T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151036 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151036 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in graticule_row() and",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151036",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151036:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151035 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151035 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains an access of uninitialized pointer vulnerability in load_mask()",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151035",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151035:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151034 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151034 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in drawtext() in libav",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151034",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151034:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151029 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151029 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in plot_freq() in liba",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151029",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151029:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151025 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151025 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 3.0 through 9.1 contains a heap out-of-bounds access vulnerability in filter_frame()",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151025",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151025:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151021 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151021 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in the remap slice fun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151021",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151021:2026-12-13T02:19"
+  },
+  {
+   "ts": "2026-12-13T02:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151019 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-151019 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in filter_frame() in l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151019",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151019:2026-12-13T02:19"
+  },
   {
    "ts": "2026-12-13T00:49:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150665",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150665:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150664 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-150664 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150664",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150664:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150663 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-150663 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150663",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150663:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150654 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-150654 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo through 29.14.0 contains a missing authorization vulnerability in its shippe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150654",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150654:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150653 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150653 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True League CommonMark from 2.6.0 before 2.9.1 contains a denial of service vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150653",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150653:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150652 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150652 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True league/commonmark from 0.6.0 before 2.9.1 contains a regular expression denial of servic",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150652",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150652:2026-12-12T14:49"
-  },
-  {
-   "ts": "2026-12-12T14:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-150421 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-150421 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impact",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150421",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150421:2026-12-12T14:19"
-  },
-  {
-   "ts": "2026-12-12T14:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148730 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-148730 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create mediavi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148730",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148730:2026-12-12T14:19"
   }
  ]
 }
