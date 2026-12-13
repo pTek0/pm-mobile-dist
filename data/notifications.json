@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-13T21:49:08+00:00",
+ "generated_at": "2026-12-13T22:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-13T22:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150767 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150767 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unkno",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150767",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150767:2026-12-13T22:19"
+  },
   {
    "ts": "2026-12-13T19:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-148777",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148777:2026-12-13T10:19"
-  },
-  {
-   "ts": "2026-12-13T10:19:12+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148775 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-148775 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148775",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148775:2026-12-13T10:19"
   }
  ]
 }
