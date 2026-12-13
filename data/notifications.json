@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-13T04:49:07+00:00",
+ "generated_at": "2026-12-13T05:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-13T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111176 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-111176 📢 Source: zephyr 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111176",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111176:2026-12-13T05:19"
+  },
   {
    "ts": "2026-12-13T04:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150730",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150730:2026-12-12T17:49"
-  },
-  {
-   "ts": "2026-12-12T17:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-150703 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-150703 📢 Source: postiz 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True The Postiz support bot serves the Postiz community server on Discord. Its administrator",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150703",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150703:2026-12-12T17:49"
   }
  ]
 }
