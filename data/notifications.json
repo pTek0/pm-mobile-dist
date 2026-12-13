@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-13T17:19:08+00:00",
+ "generated_at": "2026-12-13T17:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-13T17:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150737 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-150737 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150737",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150737:2026-12-13T17:49"
+  },
   {
    "ts": "2026-12-13T17:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150636",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150636:2026-12-13T09:19"
-  },
-  {
-   "ts": "2026-12-13T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150635 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150635 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in ngzxing IntellectKindergarten_Managamenet_System up to e01",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150635",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150635:2026-12-13T09:19"
   }
  ]
 }
