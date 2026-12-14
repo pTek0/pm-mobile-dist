@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-14T15:19:08+00:00",
+ "generated_at": "2026-12-14T15:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151163 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151163 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in 37954679 cak-filemanagement-system up to 5e6433246475",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151163",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151163:2026-12-14T15:49"
+  },
+  {
+   "ts": "2026-12-14T15:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-115487 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-115487 📢 Source: Google 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) vers",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115487",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115487:2026-12-14T15:49"
+  },
+  {
+   "ts": "2026-12-14T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151626 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151626 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151626",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151626:2026-12-14T15:49"
+  },
+  {
+   "ts": "2026-12-14T15:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151162 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151162 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in lelong182 FileManager up to a7497307d444f795d4f4186b9704c1",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151162",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151162:2026-12-14T15:49"
+  },
   {
    "ts": "2026-12-14T15:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
    "source": "Lemmy · technology",
    "id": "community:https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI is about to bestow income inequality we’ve never seen bef",
-   "body": "Lemmy · technology · 점수 182",
-   "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old ",
-   "body": "Lemmy · technology · 점수 129",
-   "link": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/future-society/google-lawsuit-ai-abuse-girl:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Raging against the machines: London protesters call to put A",
-   "body": "Lemmy · technology · 점수 125",
-   "link": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151105 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-151105 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1 . This vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151105",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151105:2026-12-14T11:19"
   }
  ]
 }
