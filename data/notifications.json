@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-14T15:49:07+00:00",
+ "generated_at": "2026-12-14T16:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151165 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151165 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in 37954679 cak-filemanagement-system up to 5e643",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151165",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151165:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-133833 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-133833 📢 Source: ProgressSoftware 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insuffi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133833",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133833:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130607 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-130607 📢 Source: ProgressSoftware 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True In Progress ShareFile Storage Zones Controller v5.12.7 and below, insufficient va",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130607",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130607:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130606 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-130606 📢 Source: ProgressSoftware 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False In Progress ShareFile Storage Zones Controller v5.12.7 and below, the file copy ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130606",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130606:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130605 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-130605 📢 Source: ProgressSoftware 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False In Progress ShareFile Storage Zones Controller v5.12.7 and below, the internal q",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130605",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130605:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151164 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151164 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in 37954679 cak-filemanagement-system up to 5e6433246475e6646",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151164",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151164:2026-12-14T16:19"
+  },
+  {
+   "ts": "2026-12-14T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150220 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-150220 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Pathway versions 0.17.0 through 0.34.0 contain an insecure deserialization vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150220",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150220:2026-12-14T16:19"
+  },
   {
    "ts": "2026-12-14T15:49:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-103318",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103318:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148997 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-148997 📢 Source: apache 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 throug",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148997",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148997:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151237 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-151237 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in Evince. The incomplete fix for CVE-2026-46529 quoted attacker-influenc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151237",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151237:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151106 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-151106 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151106:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140019 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-140019 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A path traversal vulnerability was found in oc-mirror's v1 engine. When importing a mirror",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140019",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140019:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-101124 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-101124 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in StackRox (Red Hat Advanced Cluster Security). The Central Clusters and",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-101124",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-101124:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction ",
-   "body": "Hacker News · 점수 299",
-   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "source": "Hacker News",
-   "id": "community:https://nvd.nist.gov/vuln/detail/cve-2026-146431:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI agent cracks HDMI's HDCP 2.x encryption with keys from 30",
-   "body": "Lemmy · technology · 점수 257",
-   "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html:2026-12-14T11:49"
   }
  ]
 }
