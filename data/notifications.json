@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-14T17:49:07+00:00",
+ "generated_at": "2026-12-14T18:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151172 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151172 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in oretnom23 php-travel-agency-system up to 4e28b8f84d72",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151172",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151172:2026-12-14T18:19"
+  },
   {
    "ts": "2026-12-14T17:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145521",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145521:2026-12-14T13:19"
-  },
-  {
-   "ts": "2026-12-14T12:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-145515 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-145515 📢 Source: Joomla 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Privilege escalation via Juser plugin in Fabrik 1.0.0",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145515",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145515:2026-12-14T12:49"
   }
  ]
 }
