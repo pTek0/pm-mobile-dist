@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-14T09:19:07+00:00",
+ "generated_at": "2026-12-14T09:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150558 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150558 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150558",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150558:2026-12-14T09:49"
+  },
+  {
+   "ts": "2026-12-14T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148642 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-148642 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148642",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148642:2026-12-14T09:49"
+  },
+  {
+   "ts": "2026-12-14T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141187 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-141187 📢 Source: INCIBE 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging interface of Blac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141187",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141187:2026-12-14T09:49"
+  },
+  {
+   "ts": "2026-12-14T09:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-121015 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-121015 📢 Source: Patchstack 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121015",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121015:2026-12-14T09:49"
+  },
   {
    "ts": "2026-12-14T08:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://www.yahoo.com/entertainment/articles/coca-cola-desperately-trying-avoid-120935383.html",
    "source": "Lemmy · technology",
    "id": "community:https://www.yahoo.com/entertainment/articles/coca-cola-desperately-trying-avoid-120935383.html:2026-12-14T00:19"
-  },
-  {
-   "ts": "2026-12-14T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Wikipedia as a 3D dark fantasy library you can walk through",
-   "body": "Lemmy · programming.dev · 점수 147",
-   "link": "http://thewikilib.com/",
-   "source": "Lemmy · programming.dev",
-   "id": "community:http://thewikilib.com/:2026-12-14T00:19"
-  },
-  {
-   "ts": "2026-12-14T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The Darth Vader MBA enshittified Windows Solitaire",
-   "body": "Lemmy · technology · 점수 93",
-   "link": "https://pluralistic.net/2026/12/12/vaderism/",
-   "source": "Lemmy · technology",
-   "id": "community:https://pluralistic.net/2026/12/12/vaderism/:2026-12-14T00:19"
-  },
-  {
-   "ts": "2026-12-14T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] JXL Art Gallery – JPEG XL",
-   "body": "Lobsters · 점수 76",
-   "link": "https://jpegxl.info/art/",
-   "source": "Lobsters",
-   "id": "community:https://jpegxl.info/art/:2026-12-14T00:19"
-  },
-  {
-   "ts": "2026-12-13T23:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150773 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150773 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in oomol-lab open-connector up to 1.9.9. This impacts the funct",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150773",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150773:2026-12-13T23:49"
   }
  ]
 }
