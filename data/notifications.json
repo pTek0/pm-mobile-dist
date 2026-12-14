@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-14T21:49:07+00:00",
+ "generated_at": "2026-12-14T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151308 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-151308 📢 Source: VulDB 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted el",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151308",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151308:2026-12-14T22:19"
+  },
   {
    "ts": "2026-12-14T21:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-115487",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115487:2026-12-14T15:49"
-  },
-  {
-   "ts": "2026-12-14T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151626 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151626 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151626",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151626:2026-12-14T15:49"
   }
  ]
 }
