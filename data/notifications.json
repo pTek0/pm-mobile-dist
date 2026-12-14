@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-14T02:49:08+00:00",
+ "generated_at": "2026-12-14T03:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T03:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150786 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150786 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in LyricTian gin-admin 10.0.0/10.0.1/10.0.2. Affected is an unknow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150786",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150786:2026-12-14T03:19"
+  },
   {
    "ts": "2026-12-14T02:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151097",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151097:2026-12-13T19:19"
-  },
-  {
-   "ts": "2026-12-13T19:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151096 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151096 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 contains a CRLF injection vulnera",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151096",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151096:2026-12-13T19:19"
   }
  ]
 }
