@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-14T23:19:07+00:00",
+ "generated_at": "2026-12-14T23:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138572 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-138572 📢 Source: jpcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138572",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138572:2026-12-14T23:49"
+  },
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB ",
+   "body": "Hacker News · 점수 458",
+   "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "source": "Hacker News",
+   "id": "community:https://github.com/google-antigravity/antigravity-cli/issues/1641:2026-12-14T23:49"
+  },
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Tell Congress: No ID Checks for Open Models",
+   "body": "Hacker News · 점수 359",
+   "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "source": "Hacker News",
+   "id": "community:https://osaidefense.org/campaigns/stop-the-trace-act/:2026-12-14T23:49"
+  },
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Gemini Agent",
+   "body": "Hacker News · 점수 337",
+   "link": "https://gemini.google/overview/agent/",
+   "source": "Hacker News",
+   "id": "community:https://gemini.google/overview/agent/:2026-12-14T23:49"
+  },
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] They should use it to power datacenters!",
+   "body": "Lemmy · programming.dev · 점수 325",
+   "link": "https://lemmy.world/pictrs/image/35b83e74-e0b4-4ec6-a4d1-ee339463873a.png",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://lemmy.world/pictrs/image/35b83e74-e0b4-4ec6-a4d1-ee339463873a.png:2026-12-14T23:49"
+  },
+  {
+   "ts": "2026-12-14T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Service Degradation on Microsoft 365",
+   "body": "Hacker News · 점수 237",
+   "link": "https://status.cloud.microsoft/#2026-12-14",
+   "source": "Hacker News",
+   "id": "community:https://status.cloud.microsoft/#2026-12-14:2026-12-14T23:49"
+  },
   {
    "ts": "2026-12-14T23:19:06+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151783",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151783:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151781 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-151781 📢 Source: JetBrains 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False In JetBrains Bazel plugin before 2026.3.2 arbitrary file creation outside the project was",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151781",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151781:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150226 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-150226 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150226",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150226:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150225 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-150225 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True image-size prior to 2.1.0 contains a denial of service vulnerability in the JPG parser, ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150225",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150225:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151772 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-151772 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True RomM before 5.5.0-beta.2 contains an improper authentication vulnerability in get_curren",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151772",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151772:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151771 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151771 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False D-Link DIR-816L firmware through 2.06b09_beta contains an OS command injection vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151771",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151771:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151770 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151770 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Dolibarr ERP CRM before 24.0.3 contains an incorrect authorization vulnerability in the ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151770",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151770:2026-12-14T19:19"
   }
  ]
 }
