@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-14T22:49:07+00:00",
+ "generated_at": "2026-12-14T23:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T23:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112931 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-112931 📢 Source: zephyr 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False In the Zephyr IPv6 stack, net_ipv6_input() passes every unicast packet not addressed to th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112931",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112931:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112930 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112930 📢 Source: zephyr 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True websocket_recv_msg() in subsys/net/lib/websocket/websocket.c called websocket_internal_disc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112930",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112930:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112929 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112929 📢 Source: zephyr 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The PTP stack in subsys/net/lib/ptp allocates one TLV container from the fixed-size tlv_sla",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112929",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112929:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112928 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112928 📢 Source: zephyr 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ptp_msg_alloc() in subsys/net/lib/ptp/msg.c allocates every PTP message from a fixed k_mem_",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112928",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112928:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112927 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-112927 📢 Source: zephyr 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next ancillary-",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112927",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112927:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] DeepSeek-v4.1-Flash-1214",
+   "body": "Hacker News · 점수 1739",
+   "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "source": "Hacker News",
+   "id": "community:https://api-docs.deepseek.com/zh-cn/updates/:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] GitHub Sponsors is still not paying thousands of dollars to ",
+   "body": "Hacker News · 점수 1611",
+   "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "source": "Hacker News",
+   "id": "community:https://tadhglewis.dev/github-sponsors-not-paid/:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Skydive",
+   "body": "Hacker News · 점수 800",
+   "link": "https://openai.com/index/meet-skydive/",
+   "source": "Hacker News",
+   "id": "community:https://openai.com/index/meet-skydive/:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Permission received from Arm to keep running this site",
+   "body": "Hacker News · 점수 593",
+   "link": "https://arm.jonpalmisc.com/?date=20261214",
+   "source": "Hacker News",
+   "id": "community:https://arm.jonpalmisc.com/?date=20261214:2026-12-14T23:19"
+  },
+  {
+   "ts": "2026-12-14T23:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] HashiCorp HCP Terraform is still down after the weekend",
+   "body": "Hacker News · 점수 505",
+   "link": "https://status.hashicorp.com",
+   "source": "Hacker News",
+   "id": "community:https://status.hashicorp.com:2026-12-14T23:19"
+  },
   {
    "ts": "2026-12-14T22:49:06+00:00",
    "level": "general",
@@ -401,106 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151770",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151770:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151769 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-151769 📢 Source: VulnCheck 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True AsyncSSH 1.13.1 before 2.24.2 contains an authentication bypass vulnerability in SSHServ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151769",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151769:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151767 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151767 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ImageMagick before 6.9.13-63 and 7.1.2-38 contains an uncontrolled resource consumption ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151767",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151767:2026-12-14T19:19"
-  },
-  {
-   "ts": "2026-12-14T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149184 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-149184 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False The CodeQL CLI repo holds binaries for the CodeQL command line interface (CLI). Prior to",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149184:2026-12-14T18:49"
-  },
-  {
-   "ts": "2026-12-14T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151172 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151172 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in oretnom23 php-travel-agency-system up to 4e28b8f84d72",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151172",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151172:2026-12-14T18:19"
-  },
-  {
-   "ts": "2026-12-14T17:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150272 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-150272 📢 Source: AMZN 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Missing authentication for a critical function in the AWS-ApplyChefRecipes document in AWS S",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150272",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150272:2026-12-14T17:49"
-  },
-  {
-   "ts": "2026-12-14T17:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-147453 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-147453 📢 Source: eclipse 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147453",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147453:2026-12-14T17:49"
-  },
-  {
-   "ts": "2026-12-14T17:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151682 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-151682 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Source review identified potential custom-host authorization bypass in Automation Orche",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151682",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151682:2026-12-14T17:49"
-  },
-  {
-   "ts": "2026-12-14T17:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151681 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-151681 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Source review identified potential unauthorized operator installation in Automation Por",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151681",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151681:2026-12-14T17:49"
-  },
-  {
-   "ts": "2026-12-14T17:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150223 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-150223 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Invoice Ninja 5.12.52 through 5.14.1 contains a password reset poisoning vulnerability t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150223",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150223:2026-12-14T17:19"
-  },
-  {
-   "ts": "2026-12-14T17:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151168 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151168 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in 37954679 cak-filemanagement-system up to 5e6433246475e6646",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151168",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151168:2026-12-14T17:19"
   }
  ]
 }
