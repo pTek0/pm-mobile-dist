@@ -1,7 +1,137 @@
 {
- "generated_at": "2026-12-14T11:19:07+00:00",
+ "generated_at": "2026-12-14T11:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123729 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-123729 📢 Source: POSIT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper limitation of a pathname to a restricted directory ('path traversal') in the fileIn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123729",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123729:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107173 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-107173 📢 Source: Checkmk 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 be",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107173",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107173:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-103318 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-103318 📢 Source: Checkmk 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True Stored cross-site scripting in NagVis hover menus, labels and context menus in Checkmk ver",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103318",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103318:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148997 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-148997 📢 Source: apache 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 throug",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148997",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148997:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151237 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-151237 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in Evince. The incomplete fix for CVE-2026-46529 quoted attacker-influenc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151237",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151237:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151106 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-151106 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151106",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151106:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-140019 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-140019 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A path traversal vulnerability was found in oc-mirror's v1 engine. When importing a mirror",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140019",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140019:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-101124 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-101124 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in StackRox (Red Hat Advanced Cluster Security). The Central Clusters and",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-101124",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-101124:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction ",
+   "body": "Hacker News · 점수 299",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "source": "Hacker News",
+   "id": "community:https://nvd.nist.gov/vuln/detail/cve-2026-146431:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] AI agent cracks HDMI's HDCP 2.x encryption with keys from 30",
+   "body": "Lemmy · technology · 점수 257",
+   "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+   "source": "Lemmy · technology",
+   "id": "community:https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] AI is about to bestow income inequality we’ve never seen bef",
+   "body": "Lemmy · technology · 점수 182",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old ",
+   "body": "Lemmy · technology · 점수 129",
+   "link": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
+   "source": "Lemmy · technology",
+   "id": "community:https://futurism.com/future-society/google-lawsuit-ai-abuse-girl:2026-12-14T11:49"
+  },
+  {
+   "ts": "2026-12-14T11:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Raging against the machines: London protesters call to put A",
+   "body": "Lemmy · technology · 점수 125",
+   "link": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands:2026-12-14T11:49"
+  },
   {
    "ts": "2026-12-14T11:19:06+00:00",
    "level": "important",
@@ -371,136 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151185",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151185:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151184 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-151184 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True YurunHttp before 5.1.1 contains an improper certificate validation vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151184:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151181 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-151181 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True YurunHttp before 5.2.0 contains an improper certificate validation vulnerability bec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151181",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151181:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151180 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151180 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True YurunHttp before 5.1.1 contains a server-side request forgery vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151180",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151180:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151179 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-151179 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True YurunHttp before 5.1.1 contains a cookie leakage vulnerability in CookieManager that sen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151179",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151179:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151178 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-151178 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True YurunHttp before 5.1.1 contains an insufficiently protected credentials vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151178",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151178:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151176 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151176 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True fontkit through 3.0.0 contains an uncontrolled recursion vulnerability in CFFGlyph._getP",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151176",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151176:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151175 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151175 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True fontkit through 3.0.0 contains an uncontrolled recursion vulnerability in OTProcessor.ap",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151175",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151175:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151174 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151174 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Fontkit through 3.0.0 contains an uncontrolled resource allocation vulnerability that al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151174",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151174:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150784 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150784 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in itsourcecode Laundry Management System 1.0. This affects an unknown",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150784",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150784:2026-12-14T02:49"
-  },
-  {
-   "ts": "2026-12-14T02:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151155 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-151155 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True NASA SBN-Client through v1.0_cfe_6.7 contains a stack-based buffer overflow vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151155",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151155:2026-12-14T02:19"
-  },
-  {
-   "ts": "2026-12-14T02:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151154 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-151154 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inboun",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151154",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151154:2026-12-14T02:19"
-  },
-  {
-   "ts": "2026-12-14T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151153 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151153 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ImageMagick before 6.9.13-63 and 7.x before 7.1.2-38 contains an infinite loop vulnerabi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151153",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151153:2026-12-14T02:19"
-  },
-  {
-   "ts": "2026-12-14T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151152 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-151152 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pypiserver through 2.4.3 contains a cross-site request forgery vulnerability in the upda",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151152",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151152:2026-12-14T02:19"
   }
  ]
 }
