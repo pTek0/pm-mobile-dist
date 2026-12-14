@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-14T21:19:07+00:00",
+ "generated_at": "2026-12-14T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151900 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-151900 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX from 0.6.0 before 0.7.2 contains a sandbox bypass vulnerability in the pane",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151900",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151900:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151898 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151898 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote att",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151898",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151898:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151894 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151894 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains an information disclosure vulnerability in chatbridge",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151894",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151894:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151890 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151890 📢 Source: VulnCheck 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False BaaRai ARTEX before 0.7.2 contains a time-of-check/time-of-use symlink vulnerability in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151890",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151890:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151885 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-151885 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 creates the traffic/_index directory with mode 0755 and the in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151885",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151885:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151884 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151884 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains a path traversal vulnerability that allows attackers ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151884",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151884:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151883 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-151883 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151883",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151883:2026-12-14T21:49"
+  },
+  {
+   "ts": "2026-12-14T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-129920 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-129920 📢 Source: NI 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True There is a heap-based buffer overflow vulnerability in NI grpc-sideband due to a missing le",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129920",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129920:2026-12-14T21:49"
+  },
   {
    "ts": "2026-12-14T20:49:06+00:00",
    "level": "important",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151626",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151626:2026-12-14T15:49"
-  },
-  {
-   "ts": "2026-12-14T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151162 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151162 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in lelong182 FileManager up to a7497307d444f795d4f4186b9704c1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151162",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151162:2026-12-14T15:49"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151161 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151161 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in lelong182 FileManager up to a7497307d444f795d4f4186b9704c1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151161",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151161:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151648 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-151648 📢 Source: VulnCheck 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Game Music Emu (libgme) before 0.6.6 contains an out-of-bounds write vulnerability beca",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151648",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151648:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151647 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151647 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Game Music Emu (libgme) before 0.6.6 contains a heap-based buffer overflow vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151647",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151647:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151646 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-151646 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True RMQTT through 0.24.0 contains an authorization bypass vulnerability in the rmqtt-acl plu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151646",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151646:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151645 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-151645 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Memcached 1.6.40 before 1.6.47 contains an out-of-bounds read vulnerability in process_m",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151645",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151645:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151643 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151643 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ToolJet before 4.0.11-lts contains an information disclosure vulnerability that allows u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151643",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151643:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151642 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151642 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ToolJet before 4.0.11-lts contains an information disclosure vulnerability in runQuery()",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151642",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151642:2026-12-14T15:19"
   }
  ]
 }
