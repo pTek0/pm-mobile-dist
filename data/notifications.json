@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-14T20:19:07+00:00",
+ "generated_at": "2026-12-14T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T20:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150291 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-150291 📢 Source: AMZN 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Reliance on a user-modifiable identity attribute in a security decision in the Edge CV Po",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150291",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150291:2026-12-14T20:49"
+  },
+  {
+   "ts": "2026-12-14T20:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150126 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-150126 📢 Source: AMZN 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True Authorization bypass through a user-controlled bucket name in the Edge CV Portal in AWS D",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150126",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150126:2026-12-14T20:49"
+  },
+  {
+   "ts": "2026-12-14T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147688 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-147688 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True ARTEX 0.7.1 contains a server-side request forgery vulnerability in the custom HTTP tool",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147688",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147688:2026-12-14T20:49"
+  },
   {
    "ts": "2026-12-14T19:49:06+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151642",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151642:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151641 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-151641 📢 Source: VulnCheck 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True ToolJet before 4.0.11-lts contains an sql injection vulnerability that allows builde",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151641",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151641:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2021-48029 (CVSS 7.7)",
-   "body": "🚨 CVE-2021-48029 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True libcddb through 1.3.2 contains a stack-based buffer overflow in cddb_write_data() where t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2021-48029",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2021-48029:2026-12-14T15:19"
-  },
-  {
-   "ts": "2026-12-14T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151515 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151515 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Axios 0.28.0 before 0.35.0 and 1.0.0 before 1.21.0 contains a denial of service vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151515",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151515:2026-12-14T14:49"
   }
  ]
 }
