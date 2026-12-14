@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-14T12:19:07+00:00",
+ "generated_at": "2026-12-14T12:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145515 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-145515 📢 Source: Joomla 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Privilege escalation via Juser plugin in Fabrik 1.0.0",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145515",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145515:2026-12-14T12:49"
+  },
+  {
+   "ts": "2026-12-14T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145514 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-145514 📢 Source: Joomla 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated SQL injection in form and list proces",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145514",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145514:2026-12-14T12:49"
+  },
+  {
+   "ts": "2026-12-14T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142142 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-142142 📢 Source: Joomla 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluate",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142142",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142142:2026-12-14T12:49"
+  },
   {
    "ts": "2026-12-14T12:19:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150796",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150796:2026-12-14T05:49"
-  },
-  {
-   "ts": "2026-12-14T05:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-150795 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-150795 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B2022110",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150795",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150795:2026-12-14T05:19"
-  },
-  {
-   "ts": "2026-12-14T05:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-145195 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-145195 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in GStreamer's RTSP authentication credential parsing. When an RTSP Digest",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145195",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145195:2026-12-14T05:19"
-  },
-  {
-   "ts": "2026-12-14T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150792 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150792 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daea",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150792",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150792:2026-12-14T04:49"
   }
  ]
 }
