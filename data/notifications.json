@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-14T19:19:08+00:00",
+ "generated_at": "2026-12-14T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T19:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-107101 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-107101 📢 Source: trellix 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True An authentication bypass via host header injection vulnerability, exists in HX version",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107101",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107101:2026-12-14T19:49"
+  },
+  {
+   "ts": "2026-12-14T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150227 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150227 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True OpenClaw before 2026.10.1 contains an arbitrary code execution vulnerability in skill in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150227",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150227:2026-12-14T19:49"
+  },
+  {
+   "ts": "2026-12-14T19:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-13403 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-13403 📢 Source: trellix 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13403",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13403:2026-12-14T19:49"
+  },
+  {
+   "ts": "2026-12-14T19:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-107105 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-107105 📢 Source: trellix 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True An unauthenticated remote attacker with access to an HX Console 10.0.5, may send speci",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107105",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107105:2026-12-14T19:49"
+  },
   {
    "ts": "2026-12-14T19:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151515",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151515:2026-12-14T14:49"
-  },
-  {
-   "ts": "2026-12-14T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151513 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-151513 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorizatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151513",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151513:2026-12-14T14:49"
-  },
-  {
-   "ts": "2026-12-14T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151509 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151509 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True NocoDB before 2026.10.2 contains an information disclosure vulnerability in the shared v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151509",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151509:2026-12-14T14:49"
-  },
-  {
-   "ts": "2026-12-14T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151508 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151508 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151508",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151508:2026-12-14T14:49"
-  },
-  {
-   "ts": "2026-12-14T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151500 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151500 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True SiYuan before 3.9.0 contains a code execution vulnerability that allows attackers to run",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151500",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151500:2026-12-14T14:49"
   }
  ]
 }
