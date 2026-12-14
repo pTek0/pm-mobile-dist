@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-14T01:19:08+00:00",
+ "generated_at": "2026-12-14T01:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150781 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150781 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in Sakar1601 College-management-system up to 5137e943442677ee",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150781",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150781:2026-12-14T01:49"
+  },
+  {
+   "ts": "2026-12-14T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150780 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150780 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in yuzutech kroki up to 0.34.0. This issue affects some ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150780",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150780:2026-12-14T01:49"
+  },
   {
    "ts": "2026-12-14T00:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151064",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151064:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151063 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151063 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151063",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151063:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151062 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-151062 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Warpgate 0.24.0 before 0.31.1 contains an insufficient session expiration vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151062",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151062:2026-12-13T15:49"
   }
  ]
 }
