@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-14T01:49:08+00:00",
+ "generated_at": "2026-12-14T02:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151155 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-151155 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True NASA SBN-Client through v1.0_cfe_6.7 contains a stack-based buffer overflow vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151155",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151155:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151154 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-151154 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inboun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151154",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151154:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151153 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151153 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ImageMagick before 6.9.13-63 and 7.x before 7.1.2-38 contains an infinite loop vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151153",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151153:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151152 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-151152 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pypiserver through 2.4.3 contains a cross-site request forgery vulnerability in the upda",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151152",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151152:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151151 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151151 📢 Source: VulnCheck 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Dropbear 2026.90 before 2026.95 contains an incorrect permission assignment vulnerabilit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151151",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151151:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151147 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-151147 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151147",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151147:2026-12-14T02:19"
+  },
+  {
+   "ts": "2026-12-14T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150783 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150783 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in itsourcecode Laundry Management System 1.0. The impacted ele",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150783",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150783:2026-12-14T02:19"
+  },
   {
    "ts": "2026-12-14T01:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144105",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144105:2026-12-13T16:19"
-  },
-  {
-   "ts": "2026-12-13T16:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150723 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-150723 📢 Source: VulDB 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in Kinode Sovereign OS up to 0.2.6. This affects the function lan_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150723",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150723:2026-12-13T16:19"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150722 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150722 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in Kinode Sovereign OS up to 0.2.6. Affected by this issue is",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150722",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150722:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151073 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-151073 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151073",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151073:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151068 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-151068 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Celery through 5.7.0 contains a cleartext transmission vulnerability in CouchBackend.__i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151068",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151068:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151067 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151067 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pypiserver through 2.4.3 contains an allocation of resources without limits vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151067",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151067:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151066 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-151066 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151066",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151066:2026-12-13T15:49"
-  },
-  {
-   "ts": "2026-12-13T15:49:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151064 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-151064 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Question2Answer through 1.8.8 contains a weak password recovery vulnerability that a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151064",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151064:2026-12-13T15:49"
   }
  ]
 }
