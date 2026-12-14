@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-14T13:49:07+00:00",
+ "generated_at": "2026-12-14T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135412 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-135412 📢 Source: OpenVPN 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Inefficient algorithmic complexity in the certificate verification error path in OpenVPN v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135412",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135412:2026-12-14T14:19"
+  },
+  {
+   "ts": "2026-12-14T14:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151156 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-151156 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151156",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151156:2026-12-14T14:19"
+  },
   {
    "ts": "2026-12-14T13:49:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150811",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150811:2026-12-14T08:19"
-  },
-  {
-   "ts": "2026-12-14T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150810 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150810 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Naccl NBlog up to b8e537cb27bb6635a0e0ecea0b51fcc327e2e32c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150810",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150810:2026-12-14T08:19"
-  },
-  {
-   "ts": "2026-12-14T07:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150809 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150809 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Buuntu fastapi-react 1.0.0/1.1.0/1.2.0. Impacted is an unk",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150809",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150809:2026-12-14T07:49"
   }
  ]
 }
