@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-14T04:49:08+00:00",
+ "generated_at": "2026-12-14T05:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T05:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-150795 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-150795 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B2022110",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150795",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150795:2026-12-14T05:19"
+  },
+  {
+   "ts": "2026-12-14T05:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145195 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-145195 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in GStreamer's RTSP authentication credential parsing. When an RTSP Digest",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145195",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145195:2026-12-14T05:19"
+  },
   {
    "ts": "2026-12-14T04:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150769",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150769:2026-12-13T22:49"
-  },
-  {
-   "ts": "2026-12-13T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150768 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150768 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150768",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150768:2026-12-13T22:49"
-  },
-  {
-   "ts": "2026-12-13T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150767 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150767 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unkno",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150767",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150767:2026-12-13T22:19"
   }
  ]
 }
