@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-14T16:19:08+00:00",
+ "generated_at": "2026-12-14T16:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-14T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151688 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-151688 📢 Source: GitLab 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Type confusion between a scalar string and an array in S2OPC index range write service allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151688",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151688:2026-12-14T16:49"
+  },
+  {
+   "ts": "2026-12-14T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151166 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151166 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in 37954679 cak-filemanagement-system up to 5e6433246475e66462e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151166",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151166:2026-12-14T16:49"
+  },
+  {
+   "ts": "2026-12-14T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150221 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-150221 📢 Source: VulnCheck 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Shinobi before commit 4cca04c contains a path traversal vulnerability in the child node ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150221",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150221:2026-12-14T16:49"
+  },
+  {
+   "ts": "2026-12-14T16:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148625 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-148625 📢 Source: eclipse 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148625",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148625:2026-12-14T16:49"
+  },
   {
    "ts": "2026-12-14T16:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459",
    "source": "Lemmy · technology",
    "id": "community:https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459:2026-12-14T12:19"
-  },
-  {
-   "ts": "2026-12-14T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI tripled our hardware bills in a year, wails Wikimedia Fou",
-   "body": "Lemmy · technology · 점수 55",
-   "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307:2026-12-14T12:19"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-123729 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-123729 📢 Source: POSIT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper limitation of a pathname to a restricted directory ('path traversal') in the fileIn",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123729",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123729:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107173 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-107173 📢 Source: Checkmk 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 be",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107173",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107173:2026-12-14T11:49"
-  },
-  {
-   "ts": "2026-12-14T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-103318 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-103318 📢 Source: Checkmk 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True Stored cross-site scripting in NagVis hover menus, labels and context menus in Checkmk ver",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103318",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103318:2026-12-14T11:49"
   }
  ]
 }
