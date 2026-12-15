@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-15T19:49:08+00:00",
+ "generated_at": "2026-12-15T20:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-136597 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-136597 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True SuiteCRM 7.15.2 contains a broken access control vulnerability in the SecurityGroups mod",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136597",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136597:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-143980 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-143980 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True MistServer before 3.13.1 contains a server-side request forgery vulnerability in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143980",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143980:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150484 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-150484 📢 Source: AMZN 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Missing authentication exists in the agent invoke WebSocket in Loom for AWS before 1.8.4. Thi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150484",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150484:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150482 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150482 📢 Source: AMZN 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Authorization bypass exists in the resource group assignment and stored secret handling in Lo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150482",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150482:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150480 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-150480 📢 Source: AMZN 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Authorization bypass exists in the agent configuration, invocation, and registry handling in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150480",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150480:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150479 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-150479 📢 Source: AMZN 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150479",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150479:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150478 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150478 📢 Source: AMZN 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Authorization bypass exists in the conversation, log, and trace retrieval in Loom for AWS bef",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150478",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150478:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150476 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-150476 📢 Source: AMZN 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Incorrect authorization exists in the deployment settings management in Loom for AWS before 1.7",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150476",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150476:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150232 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-150232 📢 Source: VulnCheck 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False context-mode before 2.0.0 contains an incorrect authorization vulnerability in the comm",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150232",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150232:2026-12-15T20:19"
+  },
+  {
+   "ts": "2026-12-15T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150231 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150231 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False context-mode before 2.0.0 contains an untrusted search path vulnerability in its code e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150231",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150231:2026-12-15T20:19"
+  },
   {
    "ts": "2026-12-15T19:49:07+00:00",
    "level": "important",
@@ -401,106 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152751",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152751:2026-12-15T15:49"
-  },
-  {
-   "ts": "2026-12-15T15:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152162 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-152162 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in Trendnet TEW-635BRM 1.00.1C. This vulnerability affect",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152162",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152162:2026-12-15T15:49"
-  },
-  {
-   "ts": "2026-12-15T15:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146958 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-146958 📢 Source: TV 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False A heap-based buffer overflow vulnerability in the TeamViewer Audio kernel driver, included in Te",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146958",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146958:2026-12-15T15:49"
-  },
-  {
-   "ts": "2026-12-15T15:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146956 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-146956 📢 Source: TV 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146956",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146956:2026-12-15T15:49"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152161 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-152161 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in Netis NC63 3.0.0.3327. This affects the function tools_set o",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152161",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152161:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152160 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-152160 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152160",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152160:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152684 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-152684 📢 Source: XWiki 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. A vulnerability exists in the XWiki.DeletedDocume",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152684",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152684:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152159 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-152159 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in Netis NC63 up to 3.0.0.3327. Affected by this vulnerability is t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152159",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152159:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115818 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-115818 📢 Source: OpenText 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Missing Authorization vulnerability in the Permission Access Requests API in OpenText Ide",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115818",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115818:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-112932 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-112932 📢 Source: zephyr 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False The led_write_channels() system call verifier z_vrfy_led_write_channels() in drivers/led/l",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112932",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112932:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135220 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-135220 📢 Source: eclipse 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False In Eclipse Theia versions 1.70.0 up to but not including 1.78.0, the terminal (` @theia /",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135220",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135220:2026-12-15T15:19"
   }
  ]
 }
