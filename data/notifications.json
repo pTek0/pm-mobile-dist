@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-15T22:19:07+00:00",
+ "generated_at": "2026-12-15T22:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150269 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-150269 📢 Source: chainguard 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True PgCat releases through 1.2.1 allocate memory based on a client-declared PostgreSQL mess",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150269",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150269:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153083 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-153083 📢 Source: Cyberwatch 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper privilege management in the role mapping of SAML and OpenID Connect identity p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153083",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153083:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153082 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-153082 📢 Source: Cyberwatch 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153082",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153082:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153081 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-153081 📢 Source: Cyberwatch 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Uncontrolled search path element in the optional Linux applicative packages scan of Cy",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153081",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153081:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153080 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-153080 📢 Source: Cyberwatch 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Uncontrolled search path element in the fr.cyberwatch.agent.pkg LaunchDaemon of the Cy",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153080",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153080:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153078 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-153078 📢 Source: Cyberwatch 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Incorrect authorization in the exports endpoints of the REST API of Cyberwatch Vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153078",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153078:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153073 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-153073 📢 Source: Cyberwatch 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Improper neutralization of special elements in the Windows patch deployment script gene",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153073",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153073:2026-12-15T22:49"
+  },
+  {
+   "ts": "2026-12-15T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153072 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-153072 📢 Source: Cyberwatch 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Missing verification of SSH host keys in the agentless connections of Cyberwatch Vulne",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153072",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153072:2026-12-15T22:49"
+  },
   {
    "ts": "2026-12-15T22:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152869",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152869:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152868 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-152868 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MJML through 5.4.1 contains a regular expression denial of service vulnerability in buil",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152868",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152868:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152867 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-152867 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Dompdf through 3.1.6 contains a path traversal vulnerability in Dompdf::loadHtmlFile() t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152867",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152867:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152866 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-152866 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True basic-ftp through 6.2.6 contains an FTP command injection vulnerability in FTPContext.se",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152866",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152866:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152864 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-152864 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pdfminer.six through 20260107 contains a denial of service vulnerability in LZWDecoder.r",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152864",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152864:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152863 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-152863 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pdfminer.six through 20260107 contains an inefficient regular expression vulnerability i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152863",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152863:2026-12-15T19:49"
-  },
-  {
-   "ts": "2026-12-15T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151562 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151562 📢 Source: AMZN 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Improperly controlled modification of user attributes in the Cognito user pool configuration ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151562",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151562:2026-12-15T19:19"
-  },
-  {
-   "ts": "2026-12-15T19:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152697 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-152697 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A privilege escalation flaw was found in the Compliance Operator. A user with permissio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152697",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152697:2026-12-15T19:19"
-  },
-  {
-   "ts": "2026-12-15T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152760 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-152760 📢 Source: redhat 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a share",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152760",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152760:2026-12-15T19:19"
   }
  ]
 }
