@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-15T11:49:08+00:00",
+ "generated_at": "2026-12-15T12:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138660 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-138660 📢 Source: Zenitel 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 checks access limits against th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138660",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138660:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-138659 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-138659 📢 Source: Zenitel 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentica",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138659",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138659:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-138658 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-138658 📢 Source: Zenitel 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True The access-limit lookup in the web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138658",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138658:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148591 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-148591 📢 Source: eclipse 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True In Eclipse Serializer versions 1.0.0 through 4.3.0, TypedSerializer and, since 1.1.0, the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148591",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148591:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-123728 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-123728 📢 Source: POSIT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper limitation of a pathname to a restricted directory ('path traversal') in the ui.inp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-123728",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-123728:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151718 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-151718 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in Evince. The DVI backend’s TFM/OFM, GF, VF, and PK font parsers mishand",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151718",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151718:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147451 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-147451 📢 Source: CERT-PL 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True LMS (Lan Management System) is vulnerable to Authentication Bypass caused by improper hand",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147451",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147451:2026-12-15T12:19"
+  },
+  {
+   "ts": "2026-12-15T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147450 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147450 📢 Source: CERT-PL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True LMS (Lan Management System) is vulnerable to SQL Injection via \"flags\" prameter in the \"ta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147450",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147450:2026-12-15T12:19"
+  },
   {
    "ts": "2026-12-15T11:49:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149352",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149352:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-119789 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-119789 📢 Source: redhat 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Vir",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119789",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119789:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151619 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-151619 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151619",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151619:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149355 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-149355 📢 Source: ENISA 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Shopware 6 contained an SQL injection vulnerability in the Store API. An unauthenticated rem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149355",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149355:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-116521 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-116521 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Shutter Reloaded plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site S",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116521",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116521:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-111743 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-111743 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Hotel Booking Lite theme for WordPress is vulnerable to arbitrary file upload in ver",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111743",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111743:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-111742 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-111742 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Mobile Repair Zone theme for WordPress is vulnerable to arbitrary file upload due to",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111742",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111742:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-110006 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-110006 📢 Source: Wordfence 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Kids Online Store theme for WordPress is vulnerable to Arbitrary File Upload in all ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110006",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110006:2026-12-15T09:49"
-  },
-  {
-   "ts": "2026-12-15T09:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-102440 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-102440 📢 Source: bosch 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True An out-of-bounds write vulnerability (CWE-787) in the Matter bridge service of the Bosch",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102440",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102440:2026-12-15T09:49"
   }
  ]
 }
