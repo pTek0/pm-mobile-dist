@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-15T06:19:07+00:00",
+ "generated_at": "2026-12-15T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152117 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-152117 📢 Source: zephyr 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In the Zephyr TCP stack, tcp_queue_recv_data() trims overlapping data from the out-of-order",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152117",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152117:2026-12-15T06:49"
+  },
+  {
+   "ts": "2026-12-15T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152115 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-152115 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152115",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152115:2026-12-15T06:49"
+  },
+  {
+   "ts": "2026-12-15T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151564 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151564 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Tencent RapidJSON 1.1.0. The affected element is the funct",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151564",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151564:2026-12-15T06:49"
+  },
+  {
+   "ts": "2026-12-15T06:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-128787 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-128787 📢 Source: Mitsubishi 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False Authentication Bypass Using an Alternate Path or Channel vulnerability in Mitsubis",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128787",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128787:2026-12-15T06:49"
+  },
   {
    "ts": "2026-12-15T06:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-112929",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112929:2026-12-14T23:19"
-  },
-  {
-   "ts": "2026-12-14T23:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-112928 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-112928 📢 Source: zephyr 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ptp_msg_alloc() in subsys/net/lib/ptp/msg.c allocates every PTP message from a fixed k_mem_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112928",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112928:2026-12-14T23:19"
-  },
-  {
-   "ts": "2026-12-14T23:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-112927 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-112927 📢 Source: zephyr 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: False The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next ancillary-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112927",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112927:2026-12-14T23:19"
-  },
-  {
-   "ts": "2026-12-14T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] DeepSeek-v4.1-Flash-1214",
-   "body": "Hacker News · 점수 1739",
-   "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "source": "Hacker News",
-   "id": "community:https://api-docs.deepseek.com/zh-cn/updates/:2026-12-14T23:19"
-  },
-  {
-   "ts": "2026-12-14T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GitHub Sponsors is still not paying thousands of dollars to ",
-   "body": "Hacker News · 점수 1611",
-   "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "source": "Hacker News",
-   "id": "community:https://tadhglewis.dev/github-sponsors-not-paid/:2026-12-14T23:19"
   }
  ]
 }
