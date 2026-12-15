@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-15T02:49:07+00:00",
+ "generated_at": "2026-12-15T03:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T03:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151470 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151470 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d7242037",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151470",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151470:2026-12-15T03:19"
+  },
+  {
+   "ts": "2026-12-15T03:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127230 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-127230 📢 Source: icscert 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False The device accepts control commands without any authentication or integrity protection. A",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127230",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127230:2026-12-15T03:19"
+  },
+  {
+   "ts": "2026-12-15T03:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127229 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-127229 📢 Source: icscert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The firmware update mechanism uses the standard WCH ISP protocol, which has no field for ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127229",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127229:2026-12-15T03:19"
+  },
+  {
+   "ts": "2026-12-15T03:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127228 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-127228 📢 Source: icscert 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False The control interface of the device requires no pairing, bonding, or encryption when rece",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127228",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127228:2026-12-15T03:19"
+  },
   {
    "ts": "2026-12-15T02:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151890",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151890:2026-12-14T21:49"
-  },
-  {
-   "ts": "2026-12-14T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151885 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-151885 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 creates the traffic/_index directory with mode 0755 and the in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151885",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151885:2026-12-14T21:49"
-  },
-  {
-   "ts": "2026-12-14T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151884 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151884 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains a path traversal vulnerability that allows attackers ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151884",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151884:2026-12-14T21:49"
-  },
-  {
-   "ts": "2026-12-14T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151883 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-151883 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151883",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151883:2026-12-14T21:49"
-  },
-  {
-   "ts": "2026-12-14T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-129920 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-129920 📢 Source: NI 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True There is a heap-based buffer overflow vulnerability in NI grpc-sideband due to a missing le",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-129920",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-129920:2026-12-14T21:49"
   }
  ]
 }
