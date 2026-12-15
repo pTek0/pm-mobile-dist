@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-15T13:19:09+00:00",
+ "generated_at": "2026-12-15T13:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-67464 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-67464 📢 Source: nvidia 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NVIDIA Isaac Sim contains a vulnerability where an attacker could cause unsafe deserializati",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67464",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-67464:2026-12-15T13:49"
+  },
+  {
+   "ts": "2026-12-15T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-24256 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-24256 📢 Source: nvidia 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False NVIDIA Isaac Sim contains a vulnerability in how it processes user-controlled input. A succes",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-24256",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-24256:2026-12-15T13:49"
+  },
+  {
+   "ts": "2026-12-15T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147768 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-147768 📢 Source: nvidia 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False NVIDIA NeMo Automodel contains a vulnerability where an attacker could cause deserializati",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147768",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147768:2026-12-15T13:49"
+  },
+  {
+   "ts": "2026-12-15T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147147 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147147 📢 Source: eclipse 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In Eclipse Serializer versions 1.0.0 through 4.3.0, deserializing data with Serializer or ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147147",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147147:2026-12-15T13:49"
+  },
   {
    "ts": "2026-12-15T13:19:08+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149917",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149917:2026-12-15T10:49"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151621 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-151621 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151621",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151621:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-149353 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-149353 📢 Source: ENISA 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True The alternative login for the factory reset accepts a fixed response outside the reset wi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149353",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149353:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141968 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-141968 📢 Source: Joomla 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - astroidframe.work - Privileged stored XSS in article type fields in Astr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141968",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141968:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-139814 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-139814 📢 Source: redhat 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Migration Toolkit for Virtualization (MTV) in the forklift-api componen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-139814",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139814:2026-12-15T10:19"
   }
  ]
 }
