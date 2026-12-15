@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-15T05:19:08+00:00",
+ "generated_at": "2026-12-15T05:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-83529 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-83529 📢 Source: Wordfence 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Front End Users plugin for WordPress is vulnerable to privilege escalation via ac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-83529",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-83529:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151557 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151557 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01. Affected by this issu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151557",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151557:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146736 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-146736 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146736",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146736:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146632 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-146632 📢 Source: Wordfence 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146632",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146632:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144258 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-144258 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The WowAddons – Product Addons and Product Options With Custom Fields plugin for WordPre",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144258",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144258:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-131910 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-131910 📢 Source: EEF 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection) vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-131910",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-131910:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-135702 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-135702 📢 Source: EEF 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberaut",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135702",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135702:2026-12-15T05:49"
+  },
+  {
+   "ts": "2026-12-15T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133564 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-133564 📢 Source: EEF 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Authorization Bypass Through User-Controlled Key vulnerability in ash-project ash_admin allows",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133564",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133564:2026-12-15T05:49"
+  },
   {
    "ts": "2026-12-15T05:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://status.hashicorp.com",
    "source": "Hacker News",
    "id": "community:https://status.hashicorp.com:2026-12-14T23:19"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151970 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151970 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in handleFileDataPd",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151970",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151970:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151969 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151969 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ION-DTN through 4.2.1-a.2 contains an improper validation of specified quantity vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151969",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151969:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151968 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151968 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True ION-DTN through 4.2.1-a.2 contains a reachable assertion vulnerability in BPv7 bundle ac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151968",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151968:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151965 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151965 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False pm4py before 2.7.23.17 contains a code injection vulnerability in evaluate_guard() that",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151965",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151965:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151964 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151964 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False NegMAS before 0.19.0 contains an unsafe deserialization vulnerability in negmas.seriali",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151964",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151964:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151933 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151933 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False pycel through 1.0b30 contains a code injection vulnerability in OperandNode.emit() in e",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151933",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151933:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151932 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151932 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False LF Tools (QGIS plugin) before 2.18.7 contains an eval injection vulnerability in the Im",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151932",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151932:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151931 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151931 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False osxphotos through 0.78.3 contains an argument injection vulnerability in ExifTool.run_c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151931",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151931:2026-12-14T22:49"
   }
  ]
 }
