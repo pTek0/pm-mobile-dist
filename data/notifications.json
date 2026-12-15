@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T12:49:08+00:00",
+ "generated_at": "2026-12-15T13:19:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T13:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-115228 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-115228 📢 Source: TR-CERT 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False Time-of-check time-of-use (TOCTOU) race condition vulnerability in TÜBİTAK BİLGEM Yazılım",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115228",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115228:2026-12-15T13:19"
+  },
   {
    "ts": "2026-12-15T12:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-139814",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-139814:2026-12-15T10:19"
-  },
-  {
-   "ts": "2026-12-15T10:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-149352 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-149352 📢 Source: ENISA 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True An enrolled client system passes an XPath filter that the connector evaluates with docum",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149352",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149352:2026-12-15T10:19"
   }
  ]
 }
