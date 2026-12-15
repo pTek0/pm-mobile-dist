@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-15T10:19:07+00:00",
+ "generated_at": "2026-12-15T10:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127144 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-127144 📢 Source: CERT-PL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True djangorestframework-datatables by default does not allowlist the model fields usable for f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127144",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127144:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151623 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-151623 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unkn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151623",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151623:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148487 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-148487 📢 Source: eclipse 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True In Eclipse Serializer versions 1.0.0 through 4.3.0, the binary loader used by Serializer, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148487",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148487:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146565 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-146565 📢 Source: eclipse 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146565",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146565:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151622 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-151622 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unk",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151622",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151622:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150589 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-150589 📢 Source: TYPO3 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True The extension fails to properly escape values of the \"in\" and \"notIn\" list filters, resultin",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150589",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150589:2026-12-15T10:49"
+  },
+  {
+   "ts": "2026-12-15T10:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-149917 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-149917 📢 Source: TYPO3 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True The PHP file generator of the extension writes the request URI, response header values a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149917",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149917:2026-12-15T10:49"
+  },
   {
    "ts": "2026-12-15T10:19:07+00:00",
    "level": "important",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-128787",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128787:2026-12-15T06:49"
-  },
-  {
-   "ts": "2026-12-15T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151559 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151559 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in AllskyTeam Allsky up to 2026.10.01_01. This vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151559",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151559:2026-12-15T06:19"
-  },
-  {
-   "ts": "2026-12-15T06:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151668 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-151668 📢 Source: XWiki 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Stan",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151668",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151668:2026-12-15T06:19"
-  },
-  {
-   "ts": "2026-12-15T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151558 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151558 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in AllskyTeam Allsky up to 2026.10.01_01. This affects the function in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151558",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151558:2026-12-15T06:19"
-  },
-  {
-   "ts": "2026-12-15T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-83529 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-83529 📢 Source: Wordfence 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Front End Users plugin for WordPress is vulnerable to privilege escalation via ac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-83529",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-83529:2026-12-15T05:49"
-  },
-  {
-   "ts": "2026-12-15T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151557 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151557 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01. Affected by this issu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151557",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151557:2026-12-15T05:49"
-  },
-  {
-   "ts": "2026-12-15T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146736 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-146736 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146736",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146736:2026-12-15T05:49"
-  },
-  {
-   "ts": "2026-12-15T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146632 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-146632 📢 Source: Wordfence 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146632",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146632:2026-12-15T05:49"
   }
  ]
 }
