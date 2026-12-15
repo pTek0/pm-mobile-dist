@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-15T20:49:08+00:00",
+ "generated_at": "2026-12-15T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-3127 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-3127 📢 Source: redhat 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in realmd. A network attacker can exploit this vulnerability by impersonating",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-3127",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-3127:2026-12-15T21:19"
+  },
+  {
+   "ts": "2026-12-15T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-142554 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-142554 📢 Source: redhat 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in pulpcore. Azure Domain storage settings for sas_token, connection_strin",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142554",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142554:2026-12-15T21:19"
+  },
+  {
+   "ts": "2026-12-15T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-119380 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-119380 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in pulpcore. GroupUserViewSet.create() expands the full request body into ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119380",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119380:2026-12-15T21:19"
+  },
   {
    "ts": "2026-12-15T20:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-19850",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-19850:2026-12-15T16:19"
-  },
-  {
-   "ts": "2026-12-15T16:19:10+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-18475 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-18475 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Uncontrolled Resource Consumption, Allocation of Resources Without Limits or Throttling vulnera",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18475",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18475:2026-12-15T16:19"
-  },
-  {
-   "ts": "2026-12-15T16:19:10+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-18456 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-18456 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Free of Memory not on the Heap vulnerability in RTI Connext Professional (Distributed Logger) a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18456",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18456:2026-12-15T16:19"
-  },
-  {
-   "ts": "2026-12-15T16:19:10+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-18455 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-18455 📢 Source: RTI 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Security Plugins) allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18455",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18455:2026-12-15T16:19"
   }
  ]
 }
