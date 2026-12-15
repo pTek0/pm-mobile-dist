@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T04:49:07+00:00",
+ "generated_at": "2026-12-15T05:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151540 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-151540 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in D-Link R15 1.22.01. This affects an unknown function of th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151540",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151540:2026-12-15T05:19"
+  },
   {
    "ts": "2026-12-15T04:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151931",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151931:2026-12-14T22:49"
-  },
-  {
-   "ts": "2026-12-14T22:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151930 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-151930 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Phonopy through 4.14.0 contains an insecure deserialization vulnerability in load_yaml(",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151930",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151930:2026-12-14T22:49"
   }
  ]
 }
