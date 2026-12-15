@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T21:19:07+00:00",
+ "generated_at": "2026-12-15T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-71516 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-71516 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False minizip-ng 4.2.2 contains a heap-based buffer overflow in mz_path_is_symlink_target_safe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71516",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71516:2026-12-15T21:49"
+  },
   {
    "ts": "2026-12-15T21:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-112349",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112349:2026-12-15T16:49"
-  },
-  {
-   "ts": "2026-12-15T16:19:10+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-19850 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-19850 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in RTI Connext Professiona",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-19850",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-19850:2026-12-15T16:19"
   }
  ]
 }
