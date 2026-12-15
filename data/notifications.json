@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-15T19:19:08+00:00",
+ "generated_at": "2026-12-15T19:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-152871 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-152871 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True python3-saml through 1.16.0 contains a metadata signature wrapping vulnerability in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152871",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152871:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152870 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-152870 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True gosaml2 through 0.12.0 contains padding oracle and Bleichenbacher oracle vulnerabilities",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152870",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152870:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152869 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-152869 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Logseq through 2.0.4 contains an OS command injection vulnerability in its CLI on Windo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152869",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152869:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152868 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-152868 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MJML through 5.4.1 contains a regular expression denial of service vulnerability in buil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152868",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152868:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152867 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-152867 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Dompdf through 3.1.6 contains a path traversal vulnerability in Dompdf::loadHtmlFile() t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152867",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152867:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152866 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-152866 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True basic-ftp through 6.2.6 contains an FTP command injection vulnerability in FTPContext.se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152866",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152866:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152864 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-152864 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pdfminer.six through 20260107 contains a denial of service vulnerability in LZWDecoder.r",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152864",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152864:2026-12-15T19:49"
+  },
+  {
+   "ts": "2026-12-15T19:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152863 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-152863 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pdfminer.six through 20260107 contains an inefficient regular expression vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152863",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152863:2026-12-15T19:49"
+  },
   {
    "ts": "2026-12-15T19:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135220",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135220:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152679 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-152679 📢 Source: XWiki 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. Three pages of WikiManager (JoinWiki, LeaveWi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152679",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152679:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146477 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-146477 📢 Source: checkpoint 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An authentication bypass vulnerability in Security Management Servers and Multi-Domain ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146477",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146477:2026-12-15T15:19"
-  },
-  {
-   "ts": "2026-12-15T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152158 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-152158 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Netis NC63 3.0.0.3327. Affected is the function FUN_0040e",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152158",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152158:2026-12-15T14:19"
-  },
-  {
-   "ts": "2026-12-15T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135219 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-135219 📢 Source: eclipse 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False In Eclipse Theia versions 1.65.0 up to but not including 1.78.0, the preference service d",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135219",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135219:2026-12-15T14:19"
-  },
-  {
-   "ts": "2026-12-15T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-133315 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-133315 📢 Source: nvidia 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True NVIDIA Cosmos for Linux contains a vulnerability where an attacker could cause a deseri",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133315",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133315:2026-12-15T14:19"
-  },
-  {
-   "ts": "2026-12-15T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133314 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-133314 📢 Source: nvidia 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False NVIDIA Cosmos for Linux contains a vulnerability where an attacker could cause a deseriali",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133314",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133314:2026-12-15T14:19"
-  },
-  {
-   "ts": "2026-12-15T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133313 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-133313 📢 Source: nvidia 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True NVIDIA Isaac GR00T for Linux contains a vulnerability where an attacker could cause an untr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133313",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133313:2026-12-15T14:19"
-  },
-  {
-   "ts": "2026-12-15T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-67464 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-67464 📢 Source: nvidia 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NVIDIA Isaac Sim contains a vulnerability where an attacker could cause unsafe deserializati",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67464",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-67464:2026-12-15T13:49"
   }
  ]
 }
