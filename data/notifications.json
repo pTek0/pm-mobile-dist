@@ -1,7 +1,157 @@
 {
- "generated_at": "2026-12-15T15:49:08+00:00",
+ "generated_at": "2026-12-15T16:19:11+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-19850 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-19850 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in RTI Connext Professiona",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-19850",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-19850:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-18475 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-18475 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Uncontrolled Resource Consumption, Allocation of Resources Without Limits or Throttling vulnera",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18475",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18475:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-18456 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-18456 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Free of Memory not on the Heap vulnerability in RTI Connext Professional (Distributed Logger) a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18456",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18456:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-18455 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-18455 📢 Source: RTI 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Security Plugins) allows ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18455",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18455:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152213 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-152213 📢 Source: redhat 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Source review identified potential event interception in Kogito Serverless Operator. Tenant",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152213",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152213:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135100 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-135100 📢 Source: redhat 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the client registration endpoint of Keycloak, an identity and access ma",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135100",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135100:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133434 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-133434 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Keycloak. Its client registration endpoints rely on a separate verifica",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133434",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133434:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133431 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-133431 📢 Source: redhat 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Keycloak. An authenticated user in the master realm with impersonation ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133431",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133431:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133227 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-133227 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Keycloak. When default email delivery settings are used, Keycloak conve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133227",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133227:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-133222 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-133222 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Keycloak. When an external identity provider is configured as link-only",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133222",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133222:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-128848 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-128848 📢 Source: RTI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Uncontrolled Resource Consumption vulnerability in RTI Connext Professional (Routing Service) ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128848",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128848:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-127227 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-127227 📢 Source: redhat 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in Keycloak. When completing an identity provider broker login flow, K",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127227",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127227:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127137 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-127137 📢 Source: RTI 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows O",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127137",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127137:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-114461 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-114461 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the WebAuthn Passwordless Authenticator component of Keycloak, which pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-114461",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-114461:2026-12-15T16:19"
+  },
+  {
+   "ts": "2026-12-15T16:19:10+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-112206 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-112206 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the Pushed Authorization Request (PAR) endpoint of the Keycloak identit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112206",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112206:2026-12-15T16:19"
+  },
   {
    "ts": "2026-12-15T15:49:07+00:00",
    "level": "general",
@@ -351,156 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-58221",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-58221:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-10541 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-10541 📢 Source: Hitachi Energy 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A SQL vulnerability exists in the MACH SCM server that may allow an attacker to subm",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-10541",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-10541:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150197 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150197 📢 Source: JetBrains 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In JetBrains Exposed before 1.6.2 an SQL injection was possible via query comment conten",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150197",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150197:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150196 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-150196 📢 Source: JetBrains 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In JetBrains Exposed before 1.6.2 an SQL injection via string literals was possible on M",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150196",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150196:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136892 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-136892 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored C",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136892",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136892:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133727 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-133727 📢 Source: INCIBE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper authorization in the API of Quantico Web Clibo Manager 1.25.8.13 . An authenticate",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133727",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133727:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133726 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-133726 📢 Source: INCIBE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Insecure direct object reference (IDOR) in the membership wallet PDF endpoint of Quantico W",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133726",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133726:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133725 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-133725 📢 Source: INCIBE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Insecure direct object reference (IDOR) in the member documents functionality of Quantico W",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133725",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133725:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126700 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-126700 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored C",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126700",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126700:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120742 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-120742 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored C",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120742",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120742:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133724 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-133724 📢 Source: INCIBE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Exposure of sensitive information in the 'lastConversations' endpoint of Quantico Web Clibo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133724",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133724:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133723 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-133723 📢 Source: INCIBE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Insecure direct object reference (IDOR) in the single-member endpoint of Quantico Web Clibo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133723",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133723:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-133722 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-133722 📢 Source: INCIBE 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Exposure of sensitive information in Quantico Web Clibo Manager 1.25.8.13 . The member list",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133722",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133722:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-151994 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-151994 📢 Source: VulDB 💣 CVSS Score: 10 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151994",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151994:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151699 (CVSS 8.9)",
-   "body": "🚨 CVE-2026-151699 📢 Source: N-able 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True A vulnerability in N-central that could allow an attacker to remotely execute commands on m",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151699",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151699:2026-12-15T11:49"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Dario Amodei Admits Top AI Labs Have No Idea How Frontier Mo",
-   "body": "Lemmy · technology · 점수 70",
-   "link": "https://futurism.com/artificial-intelligence/dario-amodei-admits-dont-understand-ai",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/dario-amodei-admits-dont-understand-ai:2026-12-15T11:49"
   }
  ]
 }
