@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-15T16:19:11+00:00",
+ "generated_at": "2026-12-15T16:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-152762 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-152762 📢 Source: XWiki 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152762",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152762:2026-12-15T16:49"
+  },
+  {
+   "ts": "2026-12-15T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-112349 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-112349 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Imperial College London WACC Reference Compiler, as deployed prior to the December 2",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112349",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112349:2026-12-15T16:49"
+  },
   {
    "ts": "2026-12-15T16:19:10+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-147451",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147451:2026-12-15T12:19"
-  },
-  {
-   "ts": "2026-12-15T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147450 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-147450 📢 Source: CERT-PL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True LMS (Lan Management System) is vulnerable to SQL Injection via \"flags\" prameter in the \"ta",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147450",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147450:2026-12-15T12:19"
-  },
-  {
-   "ts": "2026-12-15T11:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-58221 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-58221 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-58221",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-58221:2026-12-15T11:49"
   }
  ]
 }
