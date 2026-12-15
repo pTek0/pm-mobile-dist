@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-15T08:49:07+00:00",
+ "generated_at": "2026-12-15T09:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-75787 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-75787 📢 Source: PandoraFMS 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Unescaped incident macros in command execution workflows allow authenticated remote code",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75787",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75787:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-132146 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-132146 📢 Source: INCIBE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Disclosure of confidential information in the Kubysoft API ( api.kubysoft.com ). The /app e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132146",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132146:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151616 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-151616 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function ca",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151616",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151616:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149849 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-149849 📢 Source: TYPO3 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True TYPO3 determined the application context from the environment variable HTTP_TYPO3_CONTEXT as",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149849",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149849:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149825 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-149825 📢 Source: TYPO3 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Extbase merged all FlexForm values below settings, view and persistence of a plugin content ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149825",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149825:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149821 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-149821 📢 Source: TYPO3 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Placeholders in finisher options of the form framework are resolved without restricting the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149821",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149821:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141189 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-141189 📢 Source: ENISA 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True During validation, SiVa retrieves URLs taken from the submitted document, the Authority Info",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141189",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141189:2026-12-15T09:19"
+  },
+  {
+   "ts": "2026-12-15T09:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-138254 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-138254 📢 Source: TYPO3 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Finisher options in the form framework resolve placeholders a second time, after the sub",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138254",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138254:2026-12-15T09:19"
+  },
   {
    "ts": "2026-12-15T08:49:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-127230",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127230:2026-12-15T03:19"
-  },
-  {
-   "ts": "2026-12-15T03:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127229 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-127229 📢 Source: icscert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The firmware update mechanism uses the standard WCH ISP protocol, which has no field for ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127229",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127229:2026-12-15T03:19"
-  },
-  {
-   "ts": "2026-12-15T03:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127228 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-127228 📢 Source: icscert 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False The control interface of the device requires no pairing, bonding, or encryption when rece",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127228",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127228:2026-12-15T03:19"
-  },
-  {
-   "ts": "2026-12-15T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151463 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151463 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in rhysmorgan134 react-carplay up to 4.0.5. Affected by this vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151463",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151463:2026-12-15T02:49"
-  },
-  {
-   "ts": "2026-12-15T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-124634 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-124634 📢 Source: Zyxel 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-124634",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124634:2026-12-15T02:49"
-  },
-  {
-   "ts": "2026-12-15T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151457 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151457 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in Venipa ytmdesktop2 up to 1.9.1. Affected is th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151457",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151457:2026-12-15T02:49"
-  },
-  {
-   "ts": "2026-12-15T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151456 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-151456 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in Venipa ytmdesktop2 up to 1.9.1. This impacts the function ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151456",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151456:2026-12-15T02:49"
-  },
-  {
-   "ts": "2026-12-15T00:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152067 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-152067 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opente",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152067",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152067:2026-12-15T00:49"
-  },
-  {
-   "ts": "2026-12-15T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Let's Code Like It's 1995",
-   "body": "Lobsters · 점수 54",
-   "link": "https://www.htmhell.dev/adventcalendar/2026/11/",
-   "source": "Lobsters",
-   "id": "community:https://www.htmhell.dev/adventcalendar/2026/11/:2026-12-15T00:49"
   }
  ]
 }
