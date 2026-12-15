@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-15T07:19:08+00:00",
+ "generated_at": "2026-12-15T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-15T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152130 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-152130 📢 Source: CIRCL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Directorist plugin for WordPress is vulnerable to PHP Object Injection in all versions u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152130",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152130:2026-12-15T07:49"
+  },
+  {
+   "ts": "2026-12-15T07:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-151568 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-151568 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151568",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151568:2026-12-15T07:49"
+  },
   {
    "ts": "2026-12-15T07:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://ethanmarcotte.com/wrote/no-home/",
    "source": "Lobsters",
    "id": "community:https://ethanmarcotte.com/wrote/no-home/:2026-12-15T00:19"
-  },
-  {
-   "ts": "2026-12-15T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI vultures devour remains of bankrupt companies and feast o",
-   "body": "Lemmy · technology · 점수 66",
-   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "source": "Lemmy · technology",
-   "id": "community:https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/:2026-12-15T00:19"
-  },
-  {
-   "ts": "2026-12-14T23:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138572 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-138572 📢 Source: jpcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138572",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138572:2026-12-14T23:49"
   }
  ]
 }
