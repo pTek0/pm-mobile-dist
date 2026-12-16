@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-16T04:49:07+00:00",
+ "generated_at": "2026-12-16T05:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-16T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141914 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-141914 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds read vulnerability exists in VT STUDIO Ver.8.56 and earlier",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141914",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141914:2026-12-16T05:19"
+  },
+  {
+   "ts": "2026-12-16T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151749 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-151749 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The rtMedia for WordPress, BuddyPress and bbPress plugin for WordPress is vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151749",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151749:2026-12-16T05:19"
+  },
+  {
+   "ts": "2026-12-16T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151959 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-151959 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The VikAppointments Services Booking Calendar plugin for WordPress is vulnera",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151959",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151959:2026-12-16T05:19"
+  },
   {
    "ts": "2026-12-16T04:19:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138264",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138264:2026-12-15T22:19"
-  },
-  {
-   "ts": "2026-12-15T22:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152952 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-152952 📢 Source: VulnCheck 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152952",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152952:2026-12-15T22:19"
-  },
-  {
-   "ts": "2026-12-15T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152949 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-152949 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True mcp-atlassian before 0.24.5 contains a path traversal vulnerability because several tool",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152949",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152949:2026-12-15T22:19"
-  },
-  {
-   "ts": "2026-12-15T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152948 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-152948 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True mcp-atlassian before 0.24.5 does not consistently enforce the JIRA_PROJECTS_FILTER, CONF",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152948",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152948:2026-12-15T22:19"
   }
  ]
 }
