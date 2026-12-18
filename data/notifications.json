@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-18T20:19:07+00:00",
+ "generated_at": "2026-12-18T20:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-18T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144838 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-144838 📢 Source: meissner@suse.de 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In SUSE Rancher Fleet, in versions 0.13 before 0.13.19, 0.14 before 0.14.14, 0.15",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144838",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144838:2026-12-18T20:49"
+  },
   {
    "ts": "2026-12-18T20:19:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-153052",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153052:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155660 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-155660 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Robusta before 0.55.0 contains a missing authentication vulnerability th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155660",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155660:2026-12-18T14:49"
   }
  ]
 }
