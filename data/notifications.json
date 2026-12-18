@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-18T20:49:08+00:00",
+ "generated_at": "2026-12-18T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-128888 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-128888 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7 , NPS 11.3.0.2-IF2 - 11.3.1",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128888",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128888:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-128891 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-128891 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7 , NPS 11.3.0.2-IF2 - 11.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128891",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128891:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144287 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-144287 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Use after free in the TCP listen handler in Amazon FreeRTOS-Plus-TCP from V4.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144287",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144287:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155490 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-155490 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True A privilege escalation flaw was found in Migration Toolkit for Virtualization",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155490",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155490:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155687 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-155687 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Improper link resolution before file access exists in the code artifact packa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155687",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155687:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155706 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-155706 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155706",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155706:2026-12-18T21:19"
+  },
+  {
+   "ts": "2026-12-18T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155707 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-155707 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Multiple ASN.1 parsing vulnerabilities in HPE Integrated Lights-Out 7 (iLO 7",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155707",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155707:2026-12-18T21:19"
+  },
   {
    "ts": "2026-12-18T20:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135364",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135364:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135362 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135362 📢 Source: canonical 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OS command injection in the Fish shell completion of the LXC command-line client in LXD ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135362",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135362:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-127165 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-127165 📢 Source: canonical 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In LXD, an argument injection vulnerability allows an authenticated attacker with backup",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127165",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127165:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155121 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-155121 📢 Source: cve@mitre.org 💣 CVSS Score: 10.0 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) compon",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155121",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155121:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155120 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-155120 📢 Source: mitre 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155120",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155120:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155119 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-155119 📢 Source: cve@mitre.org 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) compone",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155119",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155119:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155117 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-155117 📢 Source: mitre 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155117",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155117:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-153052 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-153052 📢 Source: security@ubuntu.com 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Allocation of resources without limits or throttling in pre-authentication API",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153052",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153052:2026-12-18T16:49"
   }
  ]
 }
