@@ -1,7 +1,177 @@
 {
- "generated_at": "2026-12-18T16:19:08+00:00",
+ "generated_at": "2026-12-18T16:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153040 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-153040 📢 Source: canonical 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Cross-site request forgery (CSRF) in API Sec-Fetch-Site header validation in LXD allows ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153040",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153040:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153039 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-153039 📢 Source: canonical 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Authentication bypass by spoofing in bridge MAC filtering in LXD allows an instance on ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153039",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153039:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146859 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-146859 📢 Source: cve@mitre.org 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146859",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146859:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153038 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-153038 📢 Source: canonical 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in PKI client certificate verification in LXD allows a r",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153038",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153038:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146857 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-146857 📢 Source: cve@mitre.org 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel Mi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146857",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146857:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153031 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-153031 📢 Source: canonical 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Authorization bypass through user-controlled key in instance snapshot deletion in LXD al",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153031",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153031:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135371 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-135371 📢 Source: security@ubuntu.com 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in the lxd-convert import tool in LXD allows a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135371",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135371:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135366 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-135366 📢 Source: canonical 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OS command injection in the PowerShell completion of the LXC command-line client in LXD ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135366",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135366:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-127164 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-127164 📢 Source: security@ubuntu.com 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True In LXD, a missing authorization vulnerability allows an authenticated atta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127164",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127164:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135364 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-135364 📢 Source: canonical 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in the LXC client in LXD allows a remote attacker to cap",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135364",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135364:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-135362 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-135362 📢 Source: canonical 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OS command injection in the Fish shell completion of the LXC command-line client in LXD ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135362",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135362:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-127165 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-127165 📢 Source: canonical 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In LXD, an argument injection vulnerability allows an authenticated attacker with backup",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127165",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127165:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155121 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155121 📢 Source: cve@mitre.org 💣 CVSS Score: 10.0 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) compon",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155121",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155121:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155120 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155120 📢 Source: mitre 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155120",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155120:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155119 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155119 📢 Source: cve@mitre.org 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A command injection vulnerability in the NuPoint Unified Messaging (NPM) compone",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155119",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155119:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155117 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-155117 📢 Source: mitre 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155117",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155117:2026-12-18T16:49"
+  },
+  {
+   "ts": "2026-12-18T16:49:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153052 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-153052 📢 Source: security@ubuntu.com 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Allocation of resources without limits or throttling in pre-authentication API",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153052",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153052:2026-12-18T16:49"
+  },
   {
    "ts": "2026-12-18T14:49:07+00:00",
    "level": "general",
@@ -331,176 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-133408",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133408:2026-12-16T03:19"
-  },
-  {
-   "ts": "2026-12-16T03:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-136595 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-136595 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-136595",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-136595:2026-12-16T03:19"
-  },
-  {
-   "ts": "2026-12-16T03:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-142484 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-142484 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142484",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142484:2026-12-16T03:19"
-  },
-  {
-   "ts": "2026-12-16T03:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146672 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-146672 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146672",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146672:2026-12-16T03:19"
-  },
-  {
-   "ts": "2026-12-16T03:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151961 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-151961 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scrip",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151961",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151961:2026-12-16T03:19"
-  },
-  {
-   "ts": "2026-12-16T01:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84996 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-84996 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Across is a system that quickly moves tokens across chains, and @across -protocol/sdk cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84996",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84996:2026-12-16T01:19"
-  },
-  {
-   "ts": "2026-12-16T01:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-84459 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-84459 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Sync-in Desktop is a full-featured application for file synchronization and server access.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-84459",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-84459:2026-12-16T01:19"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152982 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-152982 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True libEtPan through 2.0.1 contains an improper certificate validation vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152982",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152982:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-152981 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-152981 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True libEtPan through 2.0.1 contains an improper certificate validation vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152981",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152981:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152980 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-152980 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Internxt drive-server-wip before commit cdc7271 contains an improper authentication vuln",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152980",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152980:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Go Contributions in the LLM Era",
-   "body": "Lobsters · 점수 106",
-   "link": "https://go.dev/blog/llm-era",
-   "source": "Lobsters",
-   "id": "community:https://go.dev/blog/llm-era:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The Apparent End Of The Road For Oracle VirtualBox",
-   "body": "Lobsters · 점수 91",
-   "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-   "source": "Lobsters",
-   "id": "community:https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] MNT Research: AI Policy",
-   "body": "Lobsters · 점수 83",
-   "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-   "source": "Lobsters",
-   "id": "community:https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Google’s Palestine Blindspot: Untold story of doomed bid to ",
-   "body": "Lemmy · technology · 점수 52",
-   "link": "https://www.lighthousereports.com/investigation/googles-palestine-blindspot/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.lighthousereports.com/investigation/googles-palestine-blindspot/:2026-12-16T00:49"
-  },
-  {
-   "ts": "2026-12-16T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Wisdom, believed to be the oldest wild bird, spotted on Hawa",
-   "body": "Hacker News · 점수 163",
-   "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-   "source": "Hacker News",
-   "id": "community:https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4:2026-12-16T00:19"
-  },
-  {
-   "ts": "2026-12-16T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] CVS's Mandatory Prescription App Trains AI/sells ads based o",
-   "body": "Hacker News · 점수 160",
-   "link": "https://www.health100.com/phr_privacy_policy",
-   "source": "Hacker News",
-   "id": "community:https://www.health100.com/phr_privacy_policy:2026-12-16T00:19"
-  },
-  {
-   "ts": "2026-12-16T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI-Powered Hackers Breach NASA and US Government Agencies Th",
-   "body": "Lemmy · technology · 점수 151",
-   "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/amp/",
-   "source": "Lemmy · technology",
-   "id": "community:https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/amp/:2026-12-16T00:19"
-  },
-  {
-   "ts": "2026-12-16T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The Anthropic and OpenAI SDKs blew up my Go binary size by 7",
-   "body": "Hacker News · 점수 136",
-   "link": "https://jo3-l.dev/posts/chonky-sdk/",
-   "source": "Hacker News",
-   "id": "community:https://jo3-l.dev/posts/chonky-sdk/:2026-12-16T00:19"
   }
  ]
 }
