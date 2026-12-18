@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-12-18T21:49:07+00:00",
+ "generated_at": "2026-12-18T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-128977 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-128977 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Use-after-free in the NXP Vivante/Galcore GPU kernel driver's DRM/Galcore br",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-128977",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-128977:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-13085 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-13085 📢 Source: secalert@redhat.com 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in PackageKit when used with the classic DNF backend. Upgrade",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13085",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-13085:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155903 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-155903 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True venomous-maker Grav before 1.21.0 contains an algorithmic complexity vuln",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155903",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155903:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155904 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-155904 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True venomous-maker Grav before 1.21.0 contains a permissive CORS policy in th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155904",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155904:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155906 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-155906 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Potato (potato-annotation) before 2.16.0 contains an incorrect authorizat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155906",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155906:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155908 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155908 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Agenta before 0.133.2 contains a use of default credentials vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155908",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155908:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155909 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-155909 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True TastyIgniter ti-ext-api before 4.6.1 contains an authorization bypass vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155909",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155909:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155911 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155911 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True LinkPi ENC1 builds 20231130 through 20260930 contain a missing authen",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155911",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155911:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155912 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155912 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unau",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155912",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155912:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155914 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-155914 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False GPy 1.8.1 before 1.16.1 contains an eval injection vulnerability in Mode",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155914",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155914:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155915 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-155915 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False yq 4.35.1 through 4.55.1 contains a code injection vulnerability in the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155915",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155915:2026-12-18T22:19"
+  },
+  {
+   "ts": "2026-12-18T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155917 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-155917 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155917",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155917:2026-12-18T22:19"
+  },
   {
    "ts": "2026-12-18T21:19:06+00:00",
    "level": "general",
@@ -381,126 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152686",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152686:2026-12-18T17:19"
-  },
-  {
-   "ts": "2026-12-18T17:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152683 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-152683 📢 Source: JetBrains 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152683",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152683:2026-12-18T17:19"
-  },
-  {
-   "ts": "2026-12-18T17:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152680 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-152680 📢 Source: JetBrains 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152680",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152680:2026-12-18T17:19"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-153040 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-153040 📢 Source: canonical 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Cross-site request forgery (CSRF) in API Sec-Fetch-Site header validation in LXD allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153040",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153040:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-153039 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-153039 📢 Source: canonical 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False Authentication bypass by spoofing in bridge MAC filtering in LXD allows an instance on ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153039",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153039:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146859 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-146859 📢 Source: cve@mitre.org 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146859",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146859:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-153038 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-153038 📢 Source: canonical 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in PKI client certificate verification in LXD allows a r",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153038",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153038:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146857 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-146857 📢 Source: cve@mitre.org 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel Mi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146857",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146857:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-153031 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-153031 📢 Source: canonical 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Authorization bypass through user-controlled key in instance snapshot deletion in LXD al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153031",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153031:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135371 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-135371 📢 Source: security@ubuntu.com 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in the lxd-convert import tool in LXD allows a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135371",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135371:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135366 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-135366 📢 Source: canonical 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OS command injection in the PowerShell completion of the LXC command-line client in LXD ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135366",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135366:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-127164 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-127164 📢 Source: security@ubuntu.com 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True In LXD, a missing authorization vulnerability allows an authenticated atta",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-127164",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-127164:2026-12-18T16:49"
-  },
-  {
-   "ts": "2026-12-18T16:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135364 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-135364 📢 Source: canonical 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Improper certificate validation in the LXC client in LXD allows a remote attacker to cap",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135364",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135364:2026-12-18T16:49"
   }
  ]
 }
