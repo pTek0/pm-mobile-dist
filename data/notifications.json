@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-19T15:19:08+00:00",
+ "generated_at": "2026-12-19T15:49:12+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156059 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156059 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorith",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156059",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156059:2026-12-19T15:49"
+  },
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156054 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-156054 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156054:2026-12-19T15:49"
+  },
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156048 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-156048 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 contains an information disclosure vulnerability that allows ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156048",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156048:2026-12-19T15:49"
+  },
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156045 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-156045 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 exposes logged-in users' full page URLs including _user_hash_",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156045",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156045:2026-12-19T15:49"
+  },
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156044 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-156044 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156044",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156044:2026-12-19T15:49"
+  },
+  {
+   "ts": "2026-12-19T15:49:11+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156043 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-156043 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-cal",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156043",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156043:2026-12-19T15:49"
+  },
   {
    "ts": "2026-12-19T14:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-118130",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118130:2026-12-19T08:49"
-  },
-  {
-   "ts": "2026-12-19T08:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152498 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-152498 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152498",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152498:2026-12-19T08:19"
-  },
-  {
-   "ts": "2026-12-19T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155513 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-155513 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Local privilege escalation due to missing authorization. The following produ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155513",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155513:2026-12-19T02:19"
-  },
-  {
-   "ts": "2026-12-19T02:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155756 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-155756 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A condition in the R1Soft Server Backup and Continuity Backup Manager age",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155756",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155756:2026-12-19T02:19"
-  },
-  {
-   "ts": "2026-12-19T01:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-116024 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-116024 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True StorageGRID (formerly StorageGRID Webscale) versions 11.9 and higher are susc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116024",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116024:2026-12-19T01:19"
-  },
-  {
-   "ts": "2026-12-19T01:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150378 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-150378 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True WsgiDAV is a generic and extendable WebDAV server based on WSGI. In versions ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150378",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150378:2026-12-19T01:19"
-  },
-  {
-   "ts": "2026-12-19T01:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155384 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-155384 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Tapflow is a self-hosted platform for streaming iOS and Android simulators. I",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155384",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155384:2026-12-19T01:19"
   }
  ]
 }
