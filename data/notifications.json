@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T20:49:08+00:00",
+ "generated_at": "2026-12-19T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T21:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146651 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-146651 📢 Source: Fluid Attacks 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True LimeSurvey Community Edition versions 7.11.0 through 7.15.0 contain a stored cross-s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146651",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146651:2026-12-19T21:19"
+  },
   {
    "ts": "2026-12-19T18:49:09+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144639",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144639:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144636 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-144636 📢 Source: SamsungMobile 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Improper access control in Samsung Search prior to Chinese version 4.2.01.11 in Andro",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144636",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144636:2026-12-19T11:19"
   }
  ]
 }
