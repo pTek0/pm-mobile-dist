@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-19T01:49:07+00:00",
+ "generated_at": "2026-12-19T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155513 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-155513 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Local privilege escalation due to missing authorization. The following produ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155513",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155513:2026-12-19T02:19"
+  },
+  {
+   "ts": "2026-12-19T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155756 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155756 📢 Source: vulncheck-cvelist-v5 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A condition in the R1Soft Server Backup and Continuity Backup Manager age",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155756",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155756:2026-12-19T02:19"
+  },
   {
    "ts": "2026-12-19T01:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155908",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155908:2026-12-18T22:19"
-  },
-  {
-   "ts": "2026-12-18T22:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155909 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-155909 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True TastyIgniter ti-ext-api before 4.6.1 contains an authorization bypass vul",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155909",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155909:2026-12-18T22:19"
-  },
-  {
-   "ts": "2026-12-18T22:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155911 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-155911 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True LinkPi ENC1 builds 20231130 through 20260930 contain a missing authen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155911",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155911:2026-12-18T22:19"
   }
  ]
 }
