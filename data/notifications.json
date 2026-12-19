@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T07:49:07+00:00",
+ "generated_at": "2026-12-19T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152498 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-152498 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152498",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152498:2026-12-19T08:19"
+  },
   {
    "ts": "2026-12-19T02:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155906",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155906:2026-12-18T22:19"
-  },
-  {
-   "ts": "2026-12-18T22:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155908 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-155908 📢 Source: disclosure@vulncheck.com 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Agenta before 0.133.2 contains a use of default credentials vulnerabi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155908",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155908:2026-12-18T22:19"
   }
  ]
 }
