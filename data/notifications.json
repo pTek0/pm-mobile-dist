@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-19T16:19:08+00:00",
+ "generated_at": "2026-12-19T16:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85472 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-85472 📢 Source: redhat 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85472",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85472:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125962 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-125962 📢 Source: redhat 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the OAuth consent page of Red Hat Quay. Application names are rendered ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125962",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125962:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125931 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-125931 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not com",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125931",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125931:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125930 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-125930 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125930",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125930:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85470 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-85470 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85470",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85470:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85462 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-85462 📢 Source: redhat 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85462",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85462:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85461 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-85461 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authent",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85461",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85461:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125929 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-125929 📢 Source: redhat 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the upstream proxy of Red Hat Quay. When proxy cache is enabled, the pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125929",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125929:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-125928 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-125928 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the legacy v1 API of Red Hat Quay. Image identifiers supplied in a requ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125928",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125928:2026-12-19T16:49"
+  },
+  {
+   "ts": "2026-12-19T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85463 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-85463 📢 Source: redhat 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, ca",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85463",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85463:2026-12-19T16:49"
+  },
   {
    "ts": "2026-12-19T16:19:07+00:00",
    "level": "general",
@@ -401,106 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144629",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144629:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Muse Glimmer 1.5",
-   "body": "Hacker News · 점수 556",
-   "link": "https://dev.meta.ai/models/muse-glimmer",
-   "source": "Hacker News",
-   "id": "community:https://dev.meta.ai/models/muse-glimmer:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Expanding our safeguards on AI research",
-   "body": "Hacker News · 점수 535",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Hacker News",
-   "id": "community:https://www.anthropic.com/news/expanding-safeguards-ai-research:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GTA VI Now Playable at 30 FPS on Linux",
-   "body": "Hacker News · 점수 448",
-   "link": "https://portwatch-vi.xyz/",
-   "source": "Hacker News",
-   "id": "community:https://portwatch-vi.xyz/:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] New versions of CockroachDB are going to be closed source",
-   "body": "Hacker News · 점수 361",
-   "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-   "source": "Hacker News",
-   "id": "community:https://www.cockroachlabs.com/blog/source-code-protection/:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Application",
-   "body": "Lemmy · programming.dev · 점수 332",
-   "link": "https://feddit.uk/pictrs/image/fc375c28-aef1-4617-88ac-34d40d480885.webp",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://feddit.uk/pictrs/image/fc375c28-aef1-4617-88ac-34d40d480885.webp:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152363 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-152363 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152363",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152363:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150628 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-150628 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150628",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150628:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148735 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-148735 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148735",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148735:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147316 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-147316 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147316",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147316:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144120 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144120 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144120",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144120:2026-12-19T09:19"
   }
  ]
 }
