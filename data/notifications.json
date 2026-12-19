@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-19T15:49:12+00:00",
+ "generated_at": "2026-12-19T16:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156210 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-156210 📢 Source: N-able 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably ve",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156210:2026-12-19T16:19"
+  },
+  {
+   "ts": "2026-12-19T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156209 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-156209 📢 Source: N-able 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156209:2026-12-19T16:19"
+  },
   {
    "ts": "2026-12-19T15:49:11+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144120",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144120:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144019 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-144019 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144019",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144019:2026-12-19T09:19"
-  },
-  {
-   "ts": "2026-12-19T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-118130 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-118130 📢 Source: Wordfence 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all ver",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118130",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-118130:2026-12-19T08:49"
   }
  ]
 }
