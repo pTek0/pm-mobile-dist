@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T21:19:07+00:00",
+ "generated_at": "2026-12-19T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149685 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-149685 📢 Source: Fluid Attacks 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True LimeSurvey Community Edition 7.11.0 through 7.15.0 contains a stored cross-site scri",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149685",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149685:2026-12-19T21:49"
+  },
   {
    "ts": "2026-12-19T21:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150926",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150926:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144639 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-144639 📢 Source: SamsungMobile 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False Unquoted search path or element in Second Screen Service prior to version 1.16.7.0 ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144639",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144639:2026-12-19T11:19"
   }
  ]
 }
