@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T16:49:09+00:00",
+ "generated_at": "2026-12-19T17:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-19T17:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155441 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-155441 📢 Source: mitre 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155441",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155441:2026-12-19T17:19"
+  },
   {
    "ts": "2026-12-19T16:49:08+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144631",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144631:2026-12-19T11:19"
-  },
-  {
-   "ts": "2026-12-19T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144629 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-144629 📢 Source: SamsungMobile 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Path traversal in Smart Switch prior to version 3.7.75.0 allows local attackers to ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144629",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144629:2026-12-19T11:19"
   }
  ]
 }
