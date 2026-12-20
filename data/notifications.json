@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-20T15:19:08+00:00",
+ "generated_at": "2026-12-20T15:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T15:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156212 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156212 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by thi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156212",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156212:2026-12-20T15:49"
+  },
+  {
+   "ts": "2026-12-20T15:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156211 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156211 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156211",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156211:2026-12-20T15:49"
+  },
   {
    "ts": "2026-12-20T14:49:08+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155980",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155980:2026-12-20T07:19"
-  },
-  {
-   "ts": "2026-12-20T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155979 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-155979 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in open-hand hzero up to 1.5.6. This impacts the function renderVi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155979",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155979:2026-12-20T06:49"
-  },
-  {
-   "ts": "2026-12-20T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155976 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-155976 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in ZeroTier One up to 1.16.2. The affected element is the funct",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155976",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155976:2026-12-20T05:49"
   }
  ]
 }
