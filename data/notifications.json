@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-20T02:19:07+00:00",
+ "generated_at": "2026-12-20T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T02:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155967 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-155967 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in DrayTek Vigor2960 1.5.1.6 . This affects the function de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155967",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155967:2026-12-20T02:49"
+  },
   {
    "ts": "2026-12-20T02:19:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156017",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156017:2026-12-19T13:49"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156016 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156016 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.6 contains a missing authorization vulnerability in the PA",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156016",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156016:2026-12-19T13:49"
   }
  ]
 }
