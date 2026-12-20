@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-20T07:49:08+00:00",
+ "generated_at": "2026-12-20T08:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155985 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-155985 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in Siping Jiuzhou Yitong Technology CmsEasy 7.7.7/7.7.8.0. This",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155985",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155985:2026-12-20T08:19"
+  },
+  {
+   "ts": "2026-12-20T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150906 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150906 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Vidish Category Discount Woocommerce",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150906",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150906:2026-12-20T08:19"
+  },
+  {
+   "ts": "2026-12-20T08:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155984 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155984 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155984",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155984:2026-12-20T08:19"
+  },
   {
    "ts": "2026-12-20T07:49:07+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156210:2026-12-19T16:19"
-  },
-  {
-   "ts": "2026-12-19T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156209 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-156209 📢 Source: N-able 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156209:2026-12-19T16:19"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156059 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156059 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorith",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156059",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156059:2026-12-19T15:49"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156054 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-156054 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156054:2026-12-19T15:49"
   }
  ]
 }
