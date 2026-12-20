@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-20T03:19:08+00:00",
+ "generated_at": "2026-12-20T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T03:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155970 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-155970 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by thi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155970",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155970:2026-12-20T03:49"
+  },
   {
    "ts": "2026-12-20T03:19:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156022",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156022:2026-12-19T13:49"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156020 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-156020 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Birkly CMS before 0.0.3 contains an incorrect authorization vulnerability in the MCP cms",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156020",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156020:2026-12-19T13:49"
   }
  ]
 }
