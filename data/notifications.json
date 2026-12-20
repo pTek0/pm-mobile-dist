@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-20T07:19:07+00:00",
+ "generated_at": "2026-12-20T07:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T07:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155983 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155983 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the fun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155983",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155983:2026-12-20T07:49"
+  },
+  {
+   "ts": "2026-12-20T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155982 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-155982 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected by this",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155982",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155982:2026-12-20T07:49"
+  },
   {
    "ts": "2026-12-20T07:19:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156054:2026-12-19T15:49"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156048 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-156048 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 contains an information disclosure vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156048",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156048:2026-12-19T15:49"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156045 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-156045 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True WWBN AVideo before 29.11.0 exposes logged-in users' full page URLs including _user_hash_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156045",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156045:2026-12-19T15:49"
   }
  ]
 }
