@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-20T01:49:09+00:00",
+ "generated_at": "2026-12-20T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T02:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155966 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-155966 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6 . The impa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155966",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155966:2026-12-20T02:19"
+  },
   {
    "ts": "2026-12-20T00:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156016",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156016:2026-12-19T13:49"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156015 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-156015 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Wallos before 5.11.3 contains an information disclosure vulnerability that allows un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156015",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156015:2026-12-19T13:49"
   }
  ]
 }
