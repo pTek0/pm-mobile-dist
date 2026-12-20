@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-20T03:49:07+00:00",
+ "generated_at": "2026-12-20T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T04:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155971 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-155971 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in EIPStackGroup OpENer 2.1.0/2.2.0/2.2.1/2.3. Affected by th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155971",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155971:2026-12-20T04:19"
+  },
   {
    "ts": "2026-12-20T03:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-151203",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151203:2026-12-19T14:19"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156022 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-156022 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Mission Control before 2.4.1 contains an authorization bypass vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156022",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156022:2026-12-19T13:49"
   }
  ]
 }
