@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-20T09:19:07+00:00",
+ "generated_at": "2026-12-20T09:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T09:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155991 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155991 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155991",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155991:2026-12-20T09:49"
+  },
+  {
+   "ts": "2026-12-20T09:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155990 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-155990 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the func",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155990",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155990:2026-12-20T09:49"
+  },
   {
    "ts": "2026-12-20T09:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-125931",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125931:2026-12-19T16:49"
-  },
-  {
-   "ts": "2026-12-19T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-125930 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-125930 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-125930",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-125930:2026-12-19T16:49"
-  },
-  {
-   "ts": "2026-12-19T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-85470 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-85470 📢 Source: redhat 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85470",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85470:2026-12-19T16:49"
   }
  ]
 }
