@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-20T02:49:07+00:00",
+ "generated_at": "2026-12-20T03:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T03:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155969 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-155969 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in DrayTek Vigor2960 1.5.1.6 . Affected is the function s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155969",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155969:2026-12-20T03:19"
+  },
+  {
+   "ts": "2026-12-20T03:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155968 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-155968 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in DrayTek Vigor2960 1.5.1.6 . This impacts the function delete_wl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155968",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155968:2026-12-20T03:19"
+  },
   {
    "ts": "2026-12-20T02:49:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156020",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156020:2026-12-19T13:49"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156018 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156018 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.6 and Pro 8.0.0 before 8.5.1 contain a password reset pois",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156018",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156018:2026-12-19T13:49"
-  },
-  {
-   "ts": "2026-12-19T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156017 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156017 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.2.4 before 8.3.6 contains a CRLF injection vulnerability in the PUT /api/",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156017",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156017:2026-12-19T13:49"
   }
  ]
 }
