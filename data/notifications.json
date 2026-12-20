@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-20T06:49:07+00:00",
+ "generated_at": "2026-12-20T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T07:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155981 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155981 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155981",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155981:2026-12-20T07:19"
+  },
+  {
+   "ts": "2026-12-20T07:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155980 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-155980 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the fu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155980",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155980:2026-12-20T07:19"
+  },
   {
    "ts": "2026-12-20T06:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156045",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156045:2026-12-19T15:49"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156044 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-156044 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156044:2026-12-19T15:49"
-  },
-  {
-   "ts": "2026-12-19T15:49:11+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156043 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-156043 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-cal",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156043",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156043:2026-12-19T15:49"
   }
  ]
 }
