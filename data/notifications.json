@@ -1,7 +1,157 @@
 {
- "generated_at": "2026-12-20T23:19:06+00:00",
+ "generated_at": "2026-12-20T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156245 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156245 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown par",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156245",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156245:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149145 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-149145 📢 Source: rapid7 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Velociraptor allows a child org's administrator to impersonate any user in their own org. T",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149145",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149145:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-144471 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-144471 📢 Source: AISLE 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144471",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144471:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156410 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156410 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 5.0 through 9.1 contains a heap buffer overflow vulnerability in filter_frame() in l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156410",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156410:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156408 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156408 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 4.1 through 9.1 contains a heap buffer overflow vulnerability in config_props() in l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156408",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156408:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156405 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156405 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg through 9.1 contains a heap buffer overflow vulnerability in init_segment() in libav",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156405",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156405:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156404 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156404 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in config_input() in l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156404",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156404:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156402 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156402 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in audio_frame() in li",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156402",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156402:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156401 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156401 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 5.1 through 9.1 contains a stack buffer overflow vulnerability in cudachromakey_proc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156401",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156401:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156398 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-156398 📢 Source: AISLE 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False FFmpeg 4.3 through 9.1 contains a free of an uninitialized pointer vulnerability in libavfi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156398",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156398:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] We Still Need to Memorise",
+   "body": "Hacker News · 점수 286",
+   "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "source": "Hacker News",
+   "id": "community:https://www.dcaulfield.com/memorisation-chatgpt:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Modelling agencies urge fashion brands to disclose use of AI",
+   "body": "Lemmy · technology · 점수 248",
+   "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] 3FS: High Performance Distributed Filesystem",
+   "body": "Hacker News · 점수 219",
+   "link": "https://github.com/deepseek-ai/3fs",
+   "source": "Hacker News",
+   "id": "community:https://github.com/deepseek-ai/3fs:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "body": "Hacker News · 점수 209",
+   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "Hacker News",
+   "id": "community:https://paul.koeck.dev/writeups/gemini-chat-titles:2026-12-20T23:49"
+  },
+  {
+   "ts": "2026-12-20T23:49:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] ‘Everyone is a target now’: AI-enabled hacks leave cybersecu",
+   "body": "Lemmy · technology · 점수 136",
+   "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out:2026-12-20T23:49"
+  },
   {
    "ts": "2026-12-20T23:19:06+00:00",
    "level": "general",
@@ -351,156 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156187",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156187:2026-12-20T16:49"
-  },
-  {
-   "ts": "2026-12-20T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156186 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-156186 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Kirby before 4.9.6 and 5.6.0 contains a missing authorization vulnerability in the files",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156186",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156186:2026-12-20T16:49"
-  },
-  {
-   "ts": "2026-12-20T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156184 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156184 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthentica",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156184",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156184:2026-12-20T16:49"
-  },
-  {
-   "ts": "2026-12-20T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156183 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156183 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pypdf through 7.4.2 contains an allocation without limits vulnerability that allows atta",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156183",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156183:2026-12-20T16:49"
-  },
-  {
-   "ts": "2026-12-20T16:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156142 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156142 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Laminar before 0.3.5 contains an incorrect authorization vulnerability that allows unaut",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156142",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156142:2026-12-20T16:49"
-  },
-  {
-   "ts": "2026-12-20T15:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156212 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156212 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by thi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156212",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156212:2026-12-20T15:49"
-  },
-  {
-   "ts": "2026-12-20T15:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156211 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156211 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156211",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156211:2026-12-20T15:49"
-  },
-  {
-   "ts": "2026-12-20T14:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156203 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156203 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in jorisvink kore up to 4.3.0. The affected element is the function wo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156203",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156203:2026-12-20T14:49"
-  },
-  {
-   "ts": "2026-12-20T13:19:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156197 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-156197 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted elem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156197",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156197:2026-12-20T13:19"
-  },
-  {
-   "ts": "2026-12-20T12:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156196 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156196 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156196",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156196:2026-12-20T12:49"
-  },
-  {
-   "ts": "2026-12-20T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156193 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156193 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in Symetrix Edge Audio DSP 1.79. Impacted is the function IsU",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156193",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156193:2026-12-20T12:49"
-  },
-  {
-   "ts": "2026-12-20T12:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156192 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156192 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156192",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156192:2026-12-20T12:19"
-  },
-  {
-   "ts": "2026-12-20T12:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156191 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156191 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affect",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156191",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156191:2026-12-20T12:19"
-  },
-  {
-   "ts": "2026-12-20T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Amazon’s Always-Listening New Smart Watch Is Assembling Ludi",
-   "body": "Lemmy · technology · 점수 97",
-   "link": "https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles:2026-12-20T12:19"
-  },
-  {
-   "ts": "2026-12-20T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Photoshop and Lightroom will let you disable generative AI",
-   "body": "Lemmy · technology · 점수 89",
-   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai:2026-12-20T12:19"
-  },
-  {
-   "ts": "2026-12-20T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] My old Android phone runs a full Linux desktop now, and it's",
-   "body": "Lemmy · programming.dev · 점수 88",
-   "link": "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/:2026-12-20T12:19"
   }
  ]
 }
