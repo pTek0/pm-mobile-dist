@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-21T11:57:03+09:00",
+ "generated_at": "2026-12-21T12:27:03+09:00",
  "plan": "Max 20x",
- "tokens_total": 6301857259,
- "msgs_total": 30637,
+ "tokens_total": 6302528970,
+ "msgs_total": 30642,
  "window_5h": {
-  "used": 3388100,
+  "used": 671711,
   "limit": 344138474,
-  "pct": 1.0,
-  "resets_at": "2026-12-21T12:00:00+09:00",
-  "msgs": 32,
+  "pct": 0.2,
+  "resets_at": "2026-12-21T17:00:00+09:00",
+  "msgs": 5,
   "basis": "measured",
   "limit_basis": "estimated"
  },
  "window_weekly": {
-  "used": 28898667,
+  "used": 29570378,
   "limit": null,
   "pct": null,
   "resets_at": null,
-  "msgs": 241,
+  "msgs": 246,
   "basis": "measured",
   "limit_basis": null,
   "window_basis": "rolling_7d"
  },
- "projects_tokens_total": 6301857259,
- "source_files": 1134,
+ "projects_tokens_total": 6302528970,
+ "source_files": 1135,
  "note": "tokens_total/window used = 로그 실측(input+output+cache). 5h limit=과거 최대 블록 기준 추정(estimated). 정확한 한도는 usage-limits.json 에 입력. weekly limit 미설정 -> used 만 발행(app 이 추정/숨김). weekly window=rolling_7d(최근 7일 롤링 근사) projects_tokens_total=metrics.json 합계(실측)."
 }
