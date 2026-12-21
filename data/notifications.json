@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-21T12:49:07+00:00",
+ "generated_at": "2026-12-21T13:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T13:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156535 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156535 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OpenPanel before 3.0.0 contains an authentication bypass in password-protected public sh",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156535",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156535:2026-12-21T13:19"
+  },
+  {
+   "ts": "2026-12-21T13:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156532 (CVSS 9.5)",
+   "body": "🚨 CVE-2026-156532 📢 Source: VulnCheck 💣 CVSS Score: 9.5 (CRITICAL) 📡 Remotely Exploitable: True OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unau",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156532",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156532:2026-12-21T13:19"
+  },
+  {
+   "ts": "2026-12-21T13:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156530 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-156530 📢 Source: VulnCheck 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaS",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156530",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156530:2026-12-21T13:19"
+  },
+  {
+   "ts": "2026-12-21T13:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156529 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-156529 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True OpenPanel before 3.38.1 contains an authorization bypass in the enforceAccess tRPC middl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156529",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156529:2026-12-21T13:19"
+  },
   {
    "ts": "2026-12-21T12:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156255",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156255:2026-12-21T01:49"
-  },
-  {
-   "ts": "2026-12-21T01:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156254 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-156254 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the fu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156254",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156254:2026-12-21T01:19"
-  },
-  {
-   "ts": "2026-12-21T01:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156252 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156252 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in EMQ Neuron up to 2.15.0. The affected element is the funct",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156252",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156252:2026-12-21T01:19"
-  },
-  {
-   "ts": "2026-12-21T00:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156250 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156250 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in LobeHub LobeChat up to 1.143.3. This issue affects the function",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156250",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156250:2026-12-21T00:49"
-  },
-  {
-   "ts": "2026-12-21T00:49:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI Attack Tools are Making Margin Calls on Tech Debt – Krebs",
-   "body": "Lemmy · technology · 점수 68",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Lemmy · technology",
-   "id": "community:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/:2026-12-21T00:49"
   }
  ]
 }
