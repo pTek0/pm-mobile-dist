@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-21T19:49:07+00:00",
+ "generated_at": "2026-12-21T20:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156908 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-156908 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False In NTFS-3G before 2026.11.23, there is an Integer Overflow associated with ntfs_mapping_pai",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156908",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156908:2026-12-21T20:19"
+  },
+  {
+   "ts": "2026-12-21T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156906 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-156906 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False In NTFS-3G before 2026.11.23, there is a Numeric Truncation Error associated with ntfs_bitm",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156906",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156906:2026-12-21T20:19"
+  },
   {
    "ts": "2026-12-21T19:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144860",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144860:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144859 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-144859 📢 Source: NCSC.ch 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False PDF24 Creator for Windows improperly renders PDF bookmark titles as HTML in the Toolbox f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144859",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144859:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T16:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154649 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-154649 📢 Source: Joomla 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - schefa.com - SQL injection in checkin task in Secretary extension 3.1.4-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154649",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154649:2026-12-21T16:49"
   }
  ]
 }
