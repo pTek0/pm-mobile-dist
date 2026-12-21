@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-21T19:19:08+00:00",
+ "generated_at": "2026-12-21T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-94552 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-94552 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and s",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-94552",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-94552:2026-12-21T19:49"
+  },
+  {
+   "ts": "2026-12-21T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155803 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-155803 📢 Source: AMZN 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of special elements used in a template engine in the web application",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155803",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155803:2026-12-21T19:49"
+  },
+  {
+   "ts": "2026-12-21T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146849 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-146849 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the ca",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146849",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146849:2026-12-21T19:49"
+  },
   {
    "ts": "2026-12-21T19:19:08+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-154649",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154649:2026-12-21T16:49"
-  },
-  {
-   "ts": "2026-12-21T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156671 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156671 📢 Source: AISLE 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cursor renders Git commit metadata (author name, author email and commit message) into Markd",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156671",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156671:2026-12-21T16:19"
-  },
-  {
-   "ts": "2026-12-21T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156670 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156670 📢 Source: AISLE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In Elysia instantiated with aot:false, request and response validation decides failure by co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156670",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156670:2026-12-21T16:19"
-  },
-  {
-   "ts": "2026-12-21T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156669 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156669 📢 Source: AISLE 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounte",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156669",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156669:2026-12-21T16:19"
   }
  ]
 }
