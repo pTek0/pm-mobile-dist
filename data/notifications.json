@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-21T14:49:08+00:00",
+ "generated_at": "2026-12-21T15:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148288 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-148288 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True iperf3 before the fix for JSON parameter parsing validates some peer-controlled numeric val",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148288",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148288:2026-12-21T15:19"
+  },
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134626 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-134626 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an Expression Language Statement ('Expr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134626",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134626:2026-12-21T15:19"
+  },
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134187 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-134187 📢 Source: apache 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Improper Authentication vulnerability in Apache Roller 5.1.2 through 6.1.7. For users who l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134187",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134187:2026-12-21T15:19"
+  },
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134186 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-134186 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Inefficient Regular Expression Complexity vulnerability in Apache Roller 5.1.2 through 6.1.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134186",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134186:2026-12-21T15:19"
+  },
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-134184 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-134184 📢 Source: apache 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Restriction of XML External Entity Reference vulnerability in Apache Roller 5.1.2 ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134184",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134184:2026-12-21T15:19"
+  },
+  {
+   "ts": "2026-12-21T15:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-134176 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-134176 📢 Source: apache 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an Expression Language Statement ('",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134176",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134176:2026-12-21T15:19"
+  },
   {
    "ts": "2026-12-21T14:49:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156354",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156354:2026-12-21T10:19"
-  },
-  {
-   "ts": "2026-12-21T10:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155421 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-155421 📢 Source: twcert 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Contro",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155421",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155421:2026-12-21T10:19"
-  },
-  {
-   "ts": "2026-12-21T10:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154848 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-154848 📢 Source: jpcert 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False mackerel-agent provided by Hatena Co., Ltd. contains an improper access restriction vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154848",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154848:2026-12-21T10:19"
-  },
-  {
-   "ts": "2026-12-21T09:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156489 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-156489 📢 Source: Pydantic 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True When an application instrumented with logfire.instrument_mcp() from the Logfire Pytho",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156489",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156489:2026-12-21T09:49"
-  },
-  {
-   "ts": "2026-12-21T09:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156488 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-156488 📢 Source: Pydantic 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True When an application logs a user-controlled mapping through the LogfireLoggingHandler ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156488",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156488:2026-12-21T09:49"
-  },
-  {
-   "ts": "2026-12-21T09:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155750 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-155750 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. The Live Data macro is bundled with XWiki Standar",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155750",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155750:2026-12-21T09:49"
-  },
-  {
-   "ts": "2026-12-21T09:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156350 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156350 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in TOTOLINK X6000R 9.4.0cu.1360_B20241207. The impacted eleme",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156350",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156350:2026-12-21T09:19"
   }
  ]
 }
