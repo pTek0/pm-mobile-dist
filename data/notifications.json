@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-21T06:49:07+00:00",
+ "generated_at": "2026-12-21T07:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T07:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156342 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-156342 📢 Source: VulDB 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in RT-Thread up to 5.3.0. Affected by this issue is the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156342",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156342:2026-12-21T07:19"
+  },
   {
    "ts": "2026-12-21T06:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156240",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156240:2026-12-20T22:49"
-  },
-  {
-   "ts": "2026-12-20T22:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156239 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-156239 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted elemen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156239",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156239:2026-12-20T22:19"
   }
  ]
 }
