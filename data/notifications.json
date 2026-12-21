@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-21T20:49:07+00:00",
+ "generated_at": "2026-12-21T21:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-76064 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-76064 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA CryptoLib 1.2.2 through 1.5.2 contains a heap-based buffer overflow vulnerability in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-76064",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-76064:2026-12-21T21:19"
+  },
+  {
+   "ts": "2026-12-21T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-75585 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-75585 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA CryptoLib 1.4.3 through 1.5.2 contains a heap-based buffer overflow vulnerability in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75585",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75585:2026-12-21T21:19"
+  },
+  {
+   "ts": "2026-12-21T21:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-70625 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-70625 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T1",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-70625",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-70625:2026-12-21T21:19"
+  },
+  {
+   "ts": "2026-12-21T21:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-97695 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-97695 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Scrumboy is self-hosted project management software for tracking work on boards, collabora",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-97695",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-97695:2026-12-21T21:19"
+  },
   {
    "ts": "2026-12-21T20:49:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-154648",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154648:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154645 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-154645 📢 Source: Joomla 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - astroidframe.work - Stored XSS in Open Graph meta tags, author box and a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154645",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154645:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154611 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-154611 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - astroidframe.work - Installation of arbitrary extensions through the tem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154611",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154611:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-154392 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-154392 📢 Source: Sonatype 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Nexus Repository 3 does not properly invalidate format-specific bearer tokens when a ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154392",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154392:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-154683 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-154683 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomcoder.com - Unauthenticated OS command injection in Audio field ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154683",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154683:2026-12-21T17:19"
   }
  ]
 }
