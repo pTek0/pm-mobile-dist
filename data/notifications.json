@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-21T00:49:07+00:00",
+ "generated_at": "2026-12-21T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156254 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-156254 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the fu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156254",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156254:2026-12-21T01:19"
+  },
+  {
+   "ts": "2026-12-21T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156252 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-156252 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in EMQ Neuron up to 2.15.0. The affected element is the funct",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156252",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156252:2026-12-21T01:19"
+  },
   {
    "ts": "2026-12-21T00:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152212",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152212:2026-12-20T18:19"
-  },
-  {
-   "ts": "2026-12-20T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151685 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-151685 📢 Source: eclipse 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inser",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151685",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151685:2026-12-20T18:19"
-  },
-  {
-   "ts": "2026-12-20T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-151683 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-151683 📢 Source: eclipse 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can auth",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151683",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151683:2026-12-20T18:19"
   }
  ]
 }
