@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-21T13:19:07+00:00",
+ "generated_at": "2026-12-21T13:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148632 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-148632 📢 Source: CERT-PL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True qcadoo MES is vulnerable to Path Traversal in its static resource handler. An unauthentica",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148632",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148632:2026-12-21T13:49"
+  },
+  {
+   "ts": "2026-12-21T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141176 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-141176 📢 Source: CERT-PL 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True qcadoo MES is vulnerable to SQL injection through the names of attribute filter parameters",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141176",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141176:2026-12-21T13:49"
+  },
+  {
+   "ts": "2026-12-21T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141174 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-141174 📢 Source: CERT-PL 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True qcadoo MES is vulnerable to SQL Injection via the sidx parameter in the documentPositions ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141174",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141174:2026-12-21T13:49"
+  },
   {
    "ts": "2026-12-21T13:19:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156442",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156442:2026-12-21T02:19"
-  },
-  {
-   "ts": "2026-12-21T02:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156441 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-156441 📢 Source: mitre 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156441",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156441:2026-12-21T02:19"
-  },
-  {
-   "ts": "2026-12-21T02:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156256 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156256 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.2160",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156256",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156256:2026-12-21T02:19"
-  },
-  {
-   "ts": "2026-12-21T01:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156255 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-156255 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This im",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156255",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156255:2026-12-21T01:49"
   }
  ]
 }
