@@ -1,7 +1,117 @@
 {
- "generated_at": "2026-12-21T14:19:08+00:00",
+ "generated_at": "2026-12-21T14:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156562 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-156562 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Redis 8.0.0 through 8.12.2 contains a use-after-free vulnerability in Vector Sets RDB de",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156562",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156562:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156561 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156561 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True EnvKit before 1.0.13 contains an untrusted control sphere vulnerability that allows atta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156561",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156561:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156560 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-156560 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Perlite before 1.6.5 contains an improper link resolution vulnerability in menu() in per",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156560",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156560:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156558 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-156558 📢 Source: VulnCheck 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False TailRemote 2.0.0 before 2.3.0 on Linux contains a missing authentication vulnerability ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156558",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156558:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156555 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-156555 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True WGDashboard before 4.3.5 contains a race condition in the auth_req hook that stores ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156555",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156555:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156554 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-156554 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Daptin before 0.13.85 contains an authentication bypass vulnerability that allows un",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156554",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156554:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156551 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156551 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Excelize 2.11.1 contains a NULL pointer dereference vulnerability in File.GetShapes that",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156551",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156551:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156548 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156548 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Nginx UI before 2.9.0 contains a missing authorization vulnerability in the cluster node",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156548",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156548:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156537 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-156537 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Guard Core before 3.13.0 contains an authentication bypass vulnerability in the requ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156537",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156537:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156534 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-156534 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Docling before 2.142.1 contains an improper handling of highly compressed data vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156534",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156534:2026-12-21T14:49"
+  },
+  {
+   "ts": "2026-12-21T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156533 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156533 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True FastAPI Guard (fastapi-guard) 8.1.0 before 8.1.2 contains an uncontrolled resource alloc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156533",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156533:2026-12-21T14:49"
+  },
   {
    "ts": "2026-12-21T14:19:07+00:00",
    "level": "general",
@@ -391,116 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156350",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156350:2026-12-21T09:19"
-  },
-  {
-   "ts": "2026-12-21T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156287 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-156287 📢 Source: Symfony 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The deprecated sandbox tag and the deprecated sandboxed argument of the include() function",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156287",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156287:2026-12-21T08:49"
-  },
-  {
-   "ts": "2026-12-21T08:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156347 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156347 📢 Source: VulDB 💣 CVSS Score: 10 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected elemen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156347",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156347:2026-12-21T08:19"
-  },
-  {
-   "ts": "2026-12-21T07:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156342 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-156342 📢 Source: VulDB 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in RT-Thread up to 5.3.0. Affected by this issue is the ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156342",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156342:2026-12-21T07:19"
-  },
-  {
-   "ts": "2026-12-21T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156341 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156341 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in woider ArticleCMS up to 2b548eecb82e7e902aea445e377c204a9a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156341",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156341:2026-12-21T06:49"
-  },
-  {
-   "ts": "2026-12-21T06:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156340 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-156340 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156340",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156340:2026-12-21T06:49"
-  },
-  {
-   "ts": "2026-12-21T05:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156337 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-156337 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156337",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156337:2026-12-21T05:49"
-  },
-  {
-   "ts": "2026-12-21T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156336 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156336 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in SourceCodester Basic Hotel Online Reservation System 1.0. Th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156336",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156336:2026-12-21T05:49"
-  },
-  {
-   "ts": "2026-12-21T05:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156281 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156281 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unkno",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156281",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156281:2026-12-21T05:19"
-  },
-  {
-   "ts": "2026-12-21T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140307 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-140307 📢 Source: Tanium 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Tanium addressed an improper access controls vulnerability in Patch. 📅 Published Date: 2026",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140307",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140307:2026-12-21T03:49"
-  },
-  {
-   "ts": "2026-12-21T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-140259 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-140259 📢 Source: Tanium 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Tanium addressed an improper input validation vulnerability in Automate. 📅 Published Date: ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140259",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140259:2026-12-21T03:49"
-  },
-  {
-   "ts": "2026-12-21T02:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156257 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156257 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156257",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156257:2026-12-21T02:19"
   }
  ]
 }
