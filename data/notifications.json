@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-12-21T15:49:07+00:00",
+ "generated_at": "2026-12-21T16:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156671 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156671 📢 Source: AISLE 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cursor renders Git commit metadata (author name, author email and commit message) into Markd",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156671",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156671:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156670 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156670 📢 Source: AISLE 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True In Elysia instantiated with aot:false, request and response validation decides failure by co",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156670",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156670:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156669 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156669 📢 Source: AISLE 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounte",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156669",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156669:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156667 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-156667 📢 Source: AISLE 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In composeHandler, the per-route cookie validator config was merged with itself (mergeCookie",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156667",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156667:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147596 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-147596 📢 Source: trendmicro 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False A default credential vulnerability in TrendAI Vision One Service Gateway could allow a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147596",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147596:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111790 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111790 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False An origin validation vulnerability in the Apex One agent could allow a local attacker ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111790",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111790:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111789 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111789 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False An origin validation vulnerability in the Apex One agent could allow a local attacker ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111789",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111789:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111788 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111788 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A server type confusion vulnerability in the Apex One/SEP agent could allow a local at",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111788",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111788:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111787 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111787 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A server type confusion vulnerability in the Apex One/SEP agent could allow a local at",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111787",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111787:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111786 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111786 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False An out-of-bounds read vulnerability in the Apex One/SEP agent could allow a local atta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111786",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111786:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111785 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111785 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A heap-based buffer overflow vulnerability in the Apex One/SEP agent could allow a loc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111785",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111785:2026-12-21T16:19"
+  },
+  {
+   "ts": "2026-12-21T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111784 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-111784 📢 Source: trendmicro 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A null pointer deference vulnerability in the Apex One/SEP agent could allow a local a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111784",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111784:2026-12-21T16:19"
+  },
   {
    "ts": "2026-12-21T15:49:07+00:00",
    "level": "general",
@@ -381,126 +501,6 @@
    "link": "https://programming.dev/pictrs/image/7d692a23-d822-43ba-96bb-0a70e538d149.webp",
    "source": "Lemmy · programming.dev",
    "id": "community:https://programming.dev/pictrs/image/7d692a23-d822-43ba-96bb-0a70e538d149.webp:2026-12-21T12:19"
-  },
-  {
-   "ts": "2026-12-21T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] GE-Proton Creator Unveils Native Battle.net Client for Linux",
-   "body": "Lemmy · programming.dev · 점수 73",
-   "link": "https://linuxiac.com/ge-proton-creator-unveils-native-battle-net-client-for-linux/",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://linuxiac.com/ge-proton-creator-unveils-native-battle-net-client-for-linux/:2026-12-21T12:19"
-  },
-  {
-   "ts": "2026-12-21T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-149371 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-149371 📢 Source: POSIT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Reachable assertion in the snapshot URL handling in Posit Software, PBC Posit Package Manage",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149371",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149371:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Rome: Rise and Fall – A new C64 strategy game",
-   "body": "Hacker News · 점수 221",
-   "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
-   "source": "Hacker News",
-   "id": "community:https://windigoproductions.itch.io/rome-rise-and-fall:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] In the workforce, AI is having the opposite effect it was su",
-   "body": "Lemmy · technology · 점수 216",
-   "link": "https://fortune.com/2026/02/10/ai-future-of-work-white-collar-employees-technology-productivity-burnout-research-uc-berkeley/",
-   "source": "Lemmy · technology",
-   "id": "community:https://fortune.com/2026/02/10/ai-future-of-work-white-collar-employees-technology-productivity-burnout-research-uc-berkeley/:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Japan's smartphone act at one year: app fees fall, 4% switch",
-   "body": "Hacker News · 점수 214",
-   "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-   "source": "Hacker News",
-   "id": "community:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] We are getting closer to victory.",
-   "body": "Lemmy · programming.dev · 점수 141",
-   "link": "https://lemmy.ca/pictrs/image/7918cd40-97d2-4952-95d2-a15744587f25.jpeg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.ca/pictrs/image/7918cd40-97d2-4952-95d2-a15744587f25.jpeg:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Intel's long-lost Larrabee GPU turns up in storage unit with",
-   "body": "Lemmy · technology · 점수 140",
-   "link": "https://www.techspot.com/news/114416-intel-long-lost-larrabee-gpu-turns-up-storage.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.techspot.com/news/114416-intel-long-lost-larrabee-gpu-turns-up-storage.html:2026-12-21T11:49"
-  },
-  {
-   "ts": "2026-12-21T11:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156449 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-156449 📢 Source: Yealink 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: False The USB HID firmware update mechanism of Yealink VCM36-W lacks firmware digital signature",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156449",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156449:2026-12-21T11:19"
-  },
-  {
-   "ts": "2026-12-21T11:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156448 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156448 📢 Source: Yealink 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The devctlserver service of Yealink MeetingBar A40 performs insufficient validation and e",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156448",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156448:2026-12-21T11:19"
-  },
-  {
-   "ts": "2026-12-21T11:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156447 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-156447 📢 Source: Yealink 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: False The file transfer service of Yealink Devices does not enforce path scope restrictions",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156447",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156447:2026-12-21T11:19"
-  },
-  {
-   "ts": "2026-12-21T11:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156446 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-156446 📢 Source: Yealink 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: False The USB HID interface of Yealink PA20 lacks complete input parameter validation. An actor",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156446",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156446:2026-12-21T11:19"
-  },
-  {
-   "ts": "2026-12-21T11:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Goodbye, Anthropic",
-   "body": "Hacker News · 점수 1411",
-   "link": "https://verne.sh/goodbye-anthropic/",
-   "source": "Hacker News",
-   "id": "community:https://verne.sh/goodbye-anthropic/:2026-12-21T11:19"
   }
  ]
 }
