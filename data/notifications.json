@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-21T20:19:07+00:00",
+ "generated_at": "2026-12-21T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-21T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-119752 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-119752 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA Trick through 25.2.0 contains a stack-based buffer overflow vulnerability in the JS",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119752",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119752:2026-12-21T20:49"
+  },
+  {
+   "ts": "2026-12-21T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144981 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-144981 📢 Source: fedora 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in dnf5. The dnf5daemon-server do_transaction D-Bus method skips authoriz",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144981",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144981:2026-12-21T20:49"
+  },
+  {
+   "ts": "2026-12-21T20:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144748 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-144748 📢 Source: fedora 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in dnf5. The dnf5daemon-server D-Bus service, used by GNOME Software, per",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144748",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144748:2026-12-21T20:49"
+  },
   {
    "ts": "2026-12-21T20:19:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-154683",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154683:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154652 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-154652 📢 Source: Joomla 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - Jefferson49 - Multi-factor authentication bypass in authorization code f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154652",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154652:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154644 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-154644 📢 Source: Joomla 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - astroidframe.work - Stored XSS through the custom code fields of menu it",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154644",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154644:2026-12-21T17:19"
-  },
-  {
-   "ts": "2026-12-21T17:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144860 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-144860 📢 Source: NCSC.ch 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False PDF24 Creator for Windows improperly renders data from imported JSON invoice files as HTM",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144860",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144860:2026-12-21T17:19"
   }
  ]
 }
