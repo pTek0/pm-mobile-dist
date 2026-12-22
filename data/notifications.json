@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T09:49:07+00:00",
+ "generated_at": "2026-12-22T10:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T10:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-107939 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-107939 📢 Source: HCL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability in HCL Commerce Transaction Server can allow an unauthenticated attac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107939",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107939:2026-12-22T10:19"
+  },
   {
    "ts": "2026-12-22T09:49:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156586",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156586:2026-12-22T00:49"
-  },
-  {
-   "ts": "2026-12-22T00:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138610 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-138610 📢 Source: MON-CSIRT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA bef",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138610",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138610:2026-12-22T00:49"
   }
  ]
 }
