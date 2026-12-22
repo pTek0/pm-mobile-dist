@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-22T01:19:07+00:00",
+ "generated_at": "2026-12-22T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156591 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-156591 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156591",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156591:2026-12-22T01:49"
+  },
+  {
+   "ts": "2026-12-22T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156590 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156590 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156590",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156590:2026-12-22T01:49"
+  },
   {
    "ts": "2026-12-22T01:19:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-76064",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-76064:2026-12-21T21:19"
-  },
-  {
-   "ts": "2026-12-21T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-75585 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-75585 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA CryptoLib 1.4.3 through 1.5.2 contains a heap-based buffer overflow vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-75585",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-75585:2026-12-21T21:19"
-  },
-  {
-   "ts": "2026-12-21T21:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-70625 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-70625 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-70625",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-70625:2026-12-21T21:19"
   }
  ]
 }
