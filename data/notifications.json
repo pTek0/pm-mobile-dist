@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-22T19:19:08+00:00",
+ "generated_at": "2026-12-22T19:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77231 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-77231 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77231",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77231:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-77229 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-77229 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77229",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77229:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77211 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-77211 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Flowable through 8.0.0 contains a missing authorization vulnerability in the management t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77211",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77211:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77210 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-77210 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Flowable through 8.0.0 contains a credential disclosure vulnerability in the management t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77210",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77210:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77209 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-77209 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Flowable through 8.0.0 contains a SQL injection vulnerability in the management table dat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77209",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77209:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77208 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-77208 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process,",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77208",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77208:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157082 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-157082 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in AllenAI AllenNLP up to 2.10.1. Affected is the function extr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157082",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157082:2026-12-22T19:49"
+  },
+  {
+   "ts": "2026-12-22T19:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-71496 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-71496 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected version",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71496",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71496:2026-12-22T19:49"
+  },
   {
    "ts": "2026-12-22T19:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157875",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157875:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157874 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157874 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, retries the layout",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157874",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157874:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157873 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157873 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, stores the full do",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157873",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157873:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157872 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157872 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, paints every eleme",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157872",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157872:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157871 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157871 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, lays out a run of ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157871",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157871:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157870 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157870 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, checks a backgroun",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157870",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157870:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156907 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156907 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in tayyab007-dot Automated-Mall-Management-System 1.0. The impacted el",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156907",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156907:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157869 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157869 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, splits the polygon",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157869",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157869:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157867 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-157867 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True FUXA before 1.3.5 contains an excessive iteration vulnerability in the GET /api/daq hand",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157867",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157867:2026-12-22T14:49"
   }
  ]
 }
