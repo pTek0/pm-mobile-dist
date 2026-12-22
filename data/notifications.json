@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-22T16:49:09+00:00",
+ "generated_at": "2026-12-22T17:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157062 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-157062 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in claude-did-this MCPControl 0.2.0. Affected is the function",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157062",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157062:2026-12-22T17:19"
+  },
+  {
+   "ts": "2026-12-22T17:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157999 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-157999 📢 Source: GitHub_M 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True AMHandlers provides resource handlers for the FABRIC testbed. From version 1.5.0 thro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157999",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157999:2026-12-22T17:19"
+  },
+  {
+   "ts": "2026-12-22T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157061 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-157061 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Domoticz up to 2026.3. This affects the function GetJSonPa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157061",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157061:2026-12-22T17:19"
+  },
   {
    "ts": "2026-12-22T16:49:08+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157271",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157271:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157269 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157269 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.7 and rConfig Pro 8.0.0 before 8.5.1 contain an informatio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157269",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157269:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157268 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-157268 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.7 and Pro 8.0.0 before 8.5.1 contain an improper authentic",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157268",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157268:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157267 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157267 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.7 contains an information disclosure vulnerability that al",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157267",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157267:2026-12-22T14:19"
   }
  ]
 }
