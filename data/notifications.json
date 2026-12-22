@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-22T16:19:07+00:00",
+ "generated_at": "2026-12-22T16:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156914 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156914 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in Edimax BR-6428nS 1.16. This affects the function formUploa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156914",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156914:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144297 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-144297 📢 Source: ProgressSoftware 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Re",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144297",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144297:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-143897 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-143897 📢 Source: dell 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Im",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143897",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143897:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-7369 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-7369 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True PHP HR 13.7.9 contains an unrestricted file upload vulnerability in the profile_picture fi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-7369",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-7369:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156913 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156913 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Edimax BR-6428nS 1.16. Affected by this vulnerability is t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156913",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156913:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155820 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-155820 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155820",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155820:2026-12-22T16:49"
+  },
+  {
+   "ts": "2026-12-22T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-143896 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-143896 📢 Source: dell 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143896",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143896:2026-12-22T16:49"
+  },
   {
    "ts": "2026-12-22T16:19:07+00:00",
    "level": "important",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157267",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157267:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157266 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-157266 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Helicone through v2025.08.21-1 contains an authorization bypass vulnerability that allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157266",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157266:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T13:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156898 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-156898 📢 Source: VulDB 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156898",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156898:2026-12-22T13:49"
-  },
-  {
-   "ts": "2026-12-22T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157256 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-157256 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's virtio-gpu device. While the device processes a command, a priv",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157256",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157256:2026-12-22T13:19"
-  },
-  {
-   "ts": "2026-12-22T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-148665 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-148665 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's virtio-pci implementation. Virtio writes guest-chosen data to g",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148665",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148665:2026-12-22T13:19"
-  },
-  {
-   "ts": "2026-12-22T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144214 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-144214 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's e1000 network device. In PHY loopback mode a transmitted frame ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144214",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144214:2026-12-22T13:19"
-  },
-  {
-   "ts": "2026-12-22T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132203 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-132203 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's xHCI controller. A transfer completion write made by the contro",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132203",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132203:2026-12-22T13:19"
-  },
-  {
-   "ts": "2026-12-22T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-154959 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-154959 📢 Source: TV 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Improper privilege management in the TeamViewer Remote, Tensor, and ONE Full Client and Host f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154959",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154959:2026-12-22T13:19"
   }
  ]
 }
