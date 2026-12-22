@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-22T00:49:07+00:00",
+ "generated_at": "2026-12-22T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156589 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156589 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156589",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156589:2026-12-22T01:19"
+  },
+  {
+   "ts": "2026-12-22T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156588 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156588 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the functi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156588",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156588:2026-12-22T01:19"
+  },
+  {
+   "ts": "2026-12-22T01:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156587 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156587 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unkn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156587",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156587:2026-12-22T01:19"
+  },
   {
    "ts": "2026-12-22T00:49:06+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-70625",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-70625:2026-12-21T21:19"
-  },
-  {
-   "ts": "2026-12-21T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-97695 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-97695 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Scrumboy is self-hosted project management software for tracking work on boards, collabora",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-97695",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-97695:2026-12-21T21:19"
-  },
-  {
-   "ts": "2026-12-21T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-119752 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-119752 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA Trick through 25.2.0 contains a stack-based buffer overflow vulnerability in the JS",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-119752",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-119752:2026-12-21T20:49"
-  },
-  {
-   "ts": "2026-12-21T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144981 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-144981 📢 Source: fedora 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in dnf5. The dnf5daemon-server do_transaction D-Bus method skips authoriz",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144981",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144981:2026-12-21T20:49"
   }
  ]
 }
