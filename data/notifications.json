@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-22T00:19:07+00:00",
+ "generated_at": "2026-12-22T00:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T00:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156586 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-156586 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156586",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156586:2026-12-22T00:49"
+  },
+  {
+   "ts": "2026-12-22T00:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138610 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-138610 📢 Source: MON-CSIRT 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA bef",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138610",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138610:2026-12-22T00:49"
+  },
+  {
+   "ts": "2026-12-22T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Working on Servo and improving the web platform for everyone",
+   "body": "Lobsters · 점수 66",
+   "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+   "source": "Lobsters",
+   "id": "community:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/:2026-12-22T00:49"
+  },
+  {
+   "ts": "2026-12-22T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Open-source AI engine squeezes DeepSeek’s massive 552-billio",
+   "body": "Lemmy · technology · 점수 65",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram:2026-12-22T00:49"
+  },
+  {
+   "ts": "2026-12-22T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Tech Bros Furious Over Timothée Chalamet’s AI Warning: Calli",
+   "body": "Lemmy · technology · 점수 63",
+   "link": "https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning",
+   "source": "Lemmy · technology",
+   "id": "community:https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning:2026-12-22T00:49"
+  },
+  {
+   "ts": "2026-12-22T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] We have protobuf at home",
+   "body": "Lobsters · 점수 59",
+   "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+   "source": "Lobsters",
+   "id": "community:https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/:2026-12-22T00:49"
+  },
   {
    "ts": "2026-12-22T00:19:06+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144981",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144981:2026-12-21T20:49"
-  },
-  {
-   "ts": "2026-12-21T20:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144748 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-144748 📢 Source: fedora 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in dnf5. The dnf5daemon-server D-Bus service, used by GNOME Software, per",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144748",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144748:2026-12-21T20:49"
-  },
-  {
-   "ts": "2026-12-21T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156908 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156908 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False In NTFS-3G before 2026.11.23, there is an Integer Overflow associated with ntfs_mapping_pai",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156908",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156908:2026-12-21T20:19"
-  },
-  {
-   "ts": "2026-12-21T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156906 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156906 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: False In NTFS-3G before 2026.11.23, there is a Numeric Truncation Error associated with ntfs_bitm",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156906",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156906:2026-12-21T20:19"
-  },
-  {
-   "ts": "2026-12-21T19:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-94552 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-94552 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and s",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-94552",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-94552:2026-12-21T19:49"
-  },
-  {
-   "ts": "2026-12-21T19:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155803 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-155803 📢 Source: AMZN 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Improper neutralization of special elements used in a template engine in the web application",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155803",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155803:2026-12-21T19:49"
-  },
-  {
-   "ts": "2026-12-21T19:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146849 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-146849 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the ca",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146849",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146849:2026-12-21T19:49"
   }
  ]
 }
