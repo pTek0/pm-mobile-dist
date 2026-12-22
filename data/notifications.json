@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-22T21:19:07+00:00",
+ "generated_at": "2026-12-22T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-113806 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-113806 📢 Source: rapid7 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper restriction of the destination file path in the DropLabel handler (NetworkListener",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113806",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113806:2026-12-22T21:49"
+  },
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-113805 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-113805 📢 Source: rapid7 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113805",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113805:2026-12-22T21:49"
+  },
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155827 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-155827 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Dolibarr ERP/CRM 23.0.2 prior to 24.0.5 contains an authenticated remote code execution ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155827",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155827:2026-12-22T21:49"
+  },
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102743 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-102743 📢 Source: GitHub_M 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102743",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102743:2026-12-22T21:49"
+  },
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-146670 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-146670 📢 Source: OCD 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146670",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146670:2026-12-22T21:49"
+  },
+  {
+   "ts": "2026-12-22T21:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157110 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-157110 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Ausland Consultoria & Informática GoldWay ERP 1.0.0. This ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157110",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157110:2026-12-22T21:49"
+  },
   {
    "ts": "2026-12-22T21:19:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-7369",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-7369:2026-12-22T16:49"
-  },
-  {
-   "ts": "2026-12-22T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156913 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156913 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Edimax BR-6428nS 1.16. Affected by this vulnerability is t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156913",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156913:2026-12-22T16:49"
-  },
-  {
-   "ts": "2026-12-22T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155820 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-155820 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155820",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155820:2026-12-22T16:49"
-  },
-  {
-   "ts": "2026-12-22T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-143896 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-143896 📢 Source: dell 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143896",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143896:2026-12-22T16:49"
-  },
-  {
-   "ts": "2026-12-22T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156912 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156912 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in Edimax BR-6428NS 1.16. Affected is the function formUpl",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156912",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156912:2026-12-22T16:19"
-  },
-  {
-   "ts": "2026-12-22T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156546 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-156546 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156546",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156546:2026-12-22T16:19"
-  },
-  {
-   "ts": "2026-12-22T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155819 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-155819 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False hcxdumptool 6.3.0 prior to 8.1.1 contains an integer underflow vulnerability in its 802",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155819",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155819:2026-12-22T16:19"
   }
  ]
 }
