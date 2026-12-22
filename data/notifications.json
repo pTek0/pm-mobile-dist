@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-12-22T11:49:08+00:00",
+ "generated_at": "2026-12-22T12:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157255 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157255 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Iguana before 1.2.0 contains an infinite loop vulnerability in yaml_skip_till() that all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157255",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157255:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157253 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157253 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157253",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157253:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157252 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157252 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157252",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157252:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157251 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157251 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that al",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157251",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157251:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2025-71505 (CVSS 8.7)",
+   "body": "🚨 CVE-2025-71505 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True iguana before 1.2.0 contains an out-of-bounds read vulnerability in parse_escape_str() an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71505",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71505:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2025-71504 (CVSS 8.7)",
+   "body": "🚨 CVE-2025-71504 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Qicosmos iguana before 1.2.0 contains a buffer under-read vulnerability in yaml_skip_till",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71504",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71504:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2025-71487 (CVSS 8.7)",
+   "body": "🚨 CVE-2025-71487 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Qicosmos iguana before 1.2.0 contains an out-of-bounds read vulnerability in can_follow_n",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71487",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71487:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157208 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-157208 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in ImageMagick. This issue is an incomplete fix for CVE-2026-116149. A pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157208",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157208:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-154712 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-154712 📢 Source: Joomla 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154712",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154712:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156842 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-156842 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in XIV4M FastDrop 0.1.0. Affected by this issue is the functi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156842",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156842:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Hackers claim they stole 102 million records from Amazon — b",
+   "body": "Lemmy · technology · 점수 70",
+   "link": "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches:2026-12-22T12:19"
+  },
+  {
+   "ts": "2026-12-22T12:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Guix deployed on Top-500 supercomputer Adastra",
+   "body": "Lobsters · 점수 50",
+   "link": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+   "source": "Lobsters",
+   "id": "community:https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/:2026-12-22T12:19"
+  },
   {
    "ts": "2026-12-22T11:49:07+00:00",
    "level": "general",
@@ -381,126 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-135115",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135115:2026-12-22T06:49"
-  },
-  {
-   "ts": "2026-12-22T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156619 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156619 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in rembish TextAtAnyCost 1.0.0. Impacted is the function xmlT",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156619",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156619:2026-12-22T06:49"
-  },
-  {
-   "ts": "2026-12-22T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156494 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-156494 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: False A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buf",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156494",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156494:2026-12-22T06:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-86572 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-86572 📢 Source: Hitachi 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Double Free Vulnerability in Hitachi Volume Replication Driver for Linux. This issue affects",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86572",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86572:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-86571 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-86571 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux. This issue ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86571",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86571:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-86570 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-86570 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux. This i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86570",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86570:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135764 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-135764 📢 Source: Hitachi 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False Uncontrolled Search Path Element Vulnerability in COBOL2002 Developer Professional(64). T",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135764",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135764:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140457 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-140457 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140457",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140457:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140456 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-140456 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue af",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140456",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140456:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140455 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-140455 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140455",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140455:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140454 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-140454 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140454",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140454:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140453 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-140453 📢 Source: Hitachi 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True External Control of File Name Vulnerability in Hitachi Replication Manager. This issue",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140453",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140453:2026-12-22T05:49"
-  },
-  {
-   "ts": "2026-12-22T05:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-140452 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-140452 📢 Source: Hitachi 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True External Control of File Name Vulnerability in Hitachi Replication Manager. This issue",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140452",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140452:2026-12-22T05:49"
   }
  ]
 }
