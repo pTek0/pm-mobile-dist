@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T18:19:07+00:00",
+ "generated_at": "2026-12-22T18:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T18:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157079 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-157079 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in Weaver Network e-cology 9.0.0/9.00.2112.03.220528. Th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157079",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157079:2026-12-22T18:49"
+  },
   {
    "ts": "2026-12-22T18:19:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157866",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157866:2026-12-22T14:49"
-  },
-  {
-   "ts": "2026-12-22T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157865 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-157865 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Arize Phoenix 5.0.0 through 23.2.0 contains a password reset poisoning vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157865",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157865:2026-12-22T14:49"
   }
  ]
 }
