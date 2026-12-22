@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-22T19:49:08+00:00",
+ "generated_at": "2026-12-22T20:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158224 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-158224 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST documen",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158224",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158224:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158040 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-158040 📢 Source: AMZN 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Inclusion of functionality from an untrusted control sphere in the model loading componen",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158040",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158040:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157089 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-157089 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157089",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157089:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-149110 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-149110 📢 Source: Perforce 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample priva",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149110",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149110:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-77319 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-77319 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77319",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-77319:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158189 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-158189 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Source review identified potential privilege escalation during Multicluster Global Hub ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158189",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158189:2026-12-22T20:19"
+  },
+  {
+   "ts": "2026-12-22T20:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157088 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-157088 📢 Source: VulDB 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unkno",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157088",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157088:2026-12-22T20:19"
+  },
   {
    "ts": "2026-12-22T19:49:08+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-143888",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143888:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157881 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157881 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, positions every ne",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157881",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157881:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157880 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157880 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, repeats the value ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157880",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157880:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157879 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157879 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, accepts any positi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157879",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157879:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157878 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157878 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, accepts any non-ne",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157878",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157878:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157877 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157877 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, moves a line that ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157877",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157877:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157876 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157876 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, reads the whole bo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157876",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157876:2026-12-22T15:19"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157875 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-157875 📢 Source: Echo 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, opens a resource U",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157875",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157875:2026-12-22T15:19"
   }
  ]
 }
