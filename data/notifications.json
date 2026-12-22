@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-22T14:19:07+00:00",
+ "generated_at": "2026-12-22T14:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157867 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157867 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True FUXA before 1.3.5 contains an excessive iteration vulnerability in the GET /api/daq hand",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157867",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157867:2026-12-22T14:49"
+  },
+  {
+   "ts": "2026-12-22T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157866 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157866 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True LibVNCServer through 0.9.15 contains a heap-based buffer overflow in the Tight encod",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157866",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157866:2026-12-22T14:49"
+  },
+  {
+   "ts": "2026-12-22T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157865 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-157865 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Arize Phoenix 5.0.0 through 23.2.0 contains a password reset poisoning vulnerability in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157865",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157865:2026-12-22T14:49"
+  },
+  {
+   "ts": "2026-12-22T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156901 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156901 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-B",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156901",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156901:2026-12-22T14:49"
+  },
   {
    "ts": "2026-12-22T14:19:07+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150102",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150102:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-149109 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-149109 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True BookStack 0.28.0 before 26.12.1 contains an improper certificate validation vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149109",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149109:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156839 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-156839 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Plasmic up to 595917ff483c0c8523863b6e656d1dbdc7f7cf56. Th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156839",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156839:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-134857 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-134857 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw was found in trustyai-service-operator. Overly permissive role-based access cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-134857",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-134857:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-126710 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-126710 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in models-as-a-service. The service incorrectly uses mutable display names",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126710",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126710:2026-12-22T11:19"
   }
  ]
 }
