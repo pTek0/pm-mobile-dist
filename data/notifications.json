@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-22T12:49:07+00:00",
+ "generated_at": "2026-12-22T13:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157256 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-157256 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's virtio-gpu device. While the device processes a command, a priv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157256",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157256:2026-12-22T13:19"
+  },
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148665 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-148665 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's virtio-pci implementation. Virtio writes guest-chosen data to g",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148665",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148665:2026-12-22T13:19"
+  },
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144214 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-144214 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's e1000 network device. In PHY loopback mode a transmitted frame ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144214",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144214:2026-12-22T13:19"
+  },
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-132203 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-132203 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's xHCI controller. A transfer completion write made by the contro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132203",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132203:2026-12-22T13:19"
+  },
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-154959 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-154959 📢 Source: TV 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Improper privilege management in the TeamViewer Remote, Tensor, and ONE Full Client and Host f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154959",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154959:2026-12-22T13:19"
+  },
+  {
+   "ts": "2026-12-22T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-154958 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-154958 📢 Source: TV 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False Missing signature verification of the crashpad_handler.exe helper executable in the TeamViewer F",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154958",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154958:2026-12-22T13:19"
+  },
   {
    "ts": "2026-12-22T12:49:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
    "source": "Hacker News",
    "id": "community:https://mutable.cc/blog/deepseek-is-crushing-anthropic/:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Claude won't finish an XSS audit on my own website without “",
-   "body": "Hacker News · 점수 664",
-   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "source": "Hacker News",
-   "id": "community:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Kimi K3.2 Flash",
-   "body": "Hacker News · 점수 631",
-   "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "source": "Hacker News",
-   "id": "community:https://www.kimi.ai/blog/kimi-k3-2-flash:2026-12-22T11:19"
-  },
-  {
-   "ts": "2026-12-22T10:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155128 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-155128 📢 Source: redhat 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in OADP self-service. When non-admin backups are enabled, a namespace tena",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155128",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155128:2026-12-22T10:49"
-  },
-  {
-   "ts": "2026-12-22T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-107939 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-107939 📢 Source: HCL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability in HCL Commerce Transaction Server can allow an unauthenticated attac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-107939",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107939:2026-12-22T10:19"
-  },
-  {
-   "ts": "2026-12-22T09:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156833 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156833 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the fu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156833",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156833:2026-12-22T09:49"
-  },
-  {
-   "ts": "2026-12-22T09:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137688 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-137688 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137688",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137688:2026-12-22T09:49"
   }
  ]
 }
