@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-22T02:19:07+00:00",
+ "generated_at": "2026-12-22T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T02:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157039 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157039 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerabilit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157039",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157039:2026-12-22T02:49"
+  },
+  {
+   "ts": "2026-12-22T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157038 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-157038 📢 Source: twcert 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. U",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157038",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157038:2026-12-22T02:49"
+  },
+  {
+   "ts": "2026-12-22T02:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157037 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157037 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157037",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157037:2026-12-22T02:49"
+  },
+  {
+   "ts": "2026-12-22T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157036 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157036 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The Zone Wallet App developed by ZONE Wallet has an Allocation of Resources Without Limits ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157036",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157036:2026-12-22T02:49"
+  },
   {
    "ts": "2026-12-22T01:49:06+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152586",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152586:2026-12-21T22:19"
-  },
-  {
-   "ts": "2026-12-21T22:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130032 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-130032 📢 Source: TPLink 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: False Out-of-bounds read and write vulnerabilities exist in the SMS PDU parser of affected route",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130032",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130032:2026-12-21T22:19"
-  },
-  {
-   "ts": "2026-12-21T22:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130030 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-130030 📢 Source: TPLink 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True An out-of-bounds read exists in the SMS PDU parser of affected routers. Insufficient valida",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130030",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130030:2026-12-21T22:19"
-  },
-  {
-   "ts": "2026-12-21T22:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-115853 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-115853 📢 Source: zephyr 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: False net_if_add_tx_timestamp() in subsys/net/ip/net_if.c published the packet on tx_ts_queue be",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-115853",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-115853:2026-12-21T22:19"
-  },
-  {
-   "ts": "2026-12-21T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-76064 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-76064 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True NASA CryptoLib 1.2.2 through 1.5.2 contains a heap-based buffer overflow vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-76064",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-76064:2026-12-21T21:19"
   }
  ]
 }
