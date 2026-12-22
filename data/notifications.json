@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-22T03:19:07+00:00",
+ "generated_at": "2026-12-22T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156604 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-156604 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected by this vul",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156604",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156604:2026-12-22T03:49"
+  },
+  {
+   "ts": "2026-12-22T03:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156603 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156603 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Aff",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156603",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156603:2026-12-22T03:49"
+  },
   {
    "ts": "2026-12-22T03:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156933",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156933:2026-12-21T23:19"
-  },
-  {
-   "ts": "2026-12-21T23:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156932 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-156932 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False pywatershed through 3.0.0 contains an unsafe deserialization vulnerability in Control.f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156932",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156932:2026-12-21T23:19"
-  },
-  {
-   "ts": "2026-12-21T23:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156928 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-156928 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Xastir through 2.2.6 contains a NULL pointer dereference vulnerability in UDP_Server() i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156928",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156928:2026-12-21T23:19"
   }
  ]
 }
