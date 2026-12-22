@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-22T17:19:08+00:00",
+ "generated_at": "2026-12-22T17:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155942 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-155942 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155942",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155942:2026-12-22T17:49"
+  },
+  {
+   "ts": "2026-12-22T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157075 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157075 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157075",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157075:2026-12-22T17:49"
+  },
+  {
+   "ts": "2026-12-22T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-116450 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-116450 📢 Source: dell 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0 , contains an Improper Limitation ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-116450",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-116450:2026-12-22T17:49"
+  },
+  {
+   "ts": "2026-12-22T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111523 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-111523 📢 Source: dell 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0 , contains a Heap-based Buffer Ove",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111523",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111523:2026-12-22T17:49"
+  },
   {
    "ts": "2026-12-22T17:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157277",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157277:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157276 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-157276 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157276",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157276:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157275 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-157275 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnera",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157275",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157275:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157272 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-157272 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157272",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157272:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157271 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-157271 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True CMSSW through CMSSW_20_0_0_patch2 contains an sql injection vulnerability in the ECAL Co",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157271",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157271:2026-12-22T14:19"
   }
  ]
 }
