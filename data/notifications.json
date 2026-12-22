@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T10:19:08+00:00",
+ "generated_at": "2026-12-22T10:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155128 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-155128 📢 Source: redhat 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in OADP self-service. When non-admin backups are enabled, a namespace tena",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155128",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155128:2026-12-22T10:49"
+  },
   {
    "ts": "2026-12-22T10:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156587",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156587:2026-12-22T01:19"
-  },
-  {
-   "ts": "2026-12-22T00:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156586 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-156586 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156586",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156586:2026-12-22T00:49"
   }
  ]
 }
