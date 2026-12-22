@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-22T12:19:07+00:00",
+ "generated_at": "2026-12-22T12:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147195 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-147195 📢 Source: apache 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147195",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147195:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137819 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-137819 📢 Source: TR-CERT 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137819:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-3123 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-3123 📢 Source: redhat 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True A flaw was found in TrustyAI LMEvalJob. This vulnerability allows a user with standard edit p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-3123",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-3123:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-3122 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-3122 📢 Source: redhat 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True A flaw was found in odh-model-controller. This vulnerability allows a remote attacker to inje",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-3122",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-3122:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151215 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-151215 📢 Source: CERT-PL 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True SyliusGridBundle is vulnerable to SQL injection in its Doctrine DBAL grid driver. The driv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151215",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151215:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151213 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-151213 📢 Source: CERT-PL 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151213",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151213:2026-12-22T12:49"
+  },
+  {
+   "ts": "2026-12-22T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151211 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-151211 📢 Source: CERT-PL 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP en",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151211",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151211:2026-12-22T12:49"
+  },
   {
    "ts": "2026-12-22T12:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137688",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137688:2026-12-22T09:49"
-  },
-  {
-   "ts": "2026-12-22T09:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-85041 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-85041 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in insights-core. Insufficient validation of executable paths derived from",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85041",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85041:2026-12-22T09:49"
-  },
-  {
-   "ts": "2026-12-22T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157106 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157106 📢 Source: tenable 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True In the Ultimate Member WordPress plugin, administrators can restrict a profile field to it",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157106",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157106:2026-12-22T08:49"
-  },
-  {
-   "ts": "2026-12-22T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150083 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-150083 📢 Source: EEF 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150083",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150083:2026-12-22T07:49"
-  },
-  {
-   "ts": "2026-12-22T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-147783 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-147783 📢 Source: EEF 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hack",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147783",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147783:2026-12-22T07:49"
-  },
-  {
-   "ts": "2026-12-22T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141131 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-141131 📢 Source: EEF 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141131",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141131:2026-12-22T07:49"
-  },
-  {
-   "ts": "2026-12-22T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157002 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-157002 📢 Source: Patchstack 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157002",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157002:2026-12-22T07:49"
-  },
-  {
-   "ts": "2026-12-22T06:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135115 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-135115 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal fu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135115",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135115:2026-12-22T06:49"
   }
  ]
 }
