@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-22T09:19:07+00:00",
+ "generated_at": "2026-12-22T09:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T09:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156833 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-156833 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the fu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156833",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156833:2026-12-22T09:49"
+  },
+  {
+   "ts": "2026-12-22T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137688 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-137688 📢 Source: redhat 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137688",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137688:2026-12-22T09:49"
+  },
+  {
+   "ts": "2026-12-22T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-85041 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-85041 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in insights-core. Insufficient validation of executable paths derived from",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85041",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-85041:2026-12-22T09:49"
+  },
   {
    "ts": "2026-12-22T08:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138610",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138610:2026-12-22T00:49"
-  },
-  {
-   "ts": "2026-12-22T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Working on Servo and improving the web platform for everyone",
-   "body": "Lobsters · 점수 66",
-   "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "source": "Lobsters",
-   "id": "community:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/:2026-12-22T00:49"
-  },
-  {
-   "ts": "2026-12-22T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Open-source AI engine squeezes DeepSeek’s massive 552-billio",
-   "body": "Lemmy · technology · 점수 65",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram:2026-12-22T00:49"
-  },
-  {
-   "ts": "2026-12-22T00:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Tech Bros Furious Over Timothée Chalamet’s AI Warning: Calli",
-   "body": "Lemmy · technology · 점수 63",
-   "link": "https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning:2026-12-22T00:49"
   }
  ]
 }
