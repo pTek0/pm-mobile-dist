@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-22T17:49:07+00:00",
+ "generated_at": "2026-12-22T18:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-102659 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-102659 📢 Source: GitHub_M 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102659",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102659:2026-12-22T18:19"
+  },
+  {
+   "ts": "2026-12-22T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102651 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-102651 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC AP",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102651",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102651:2026-12-22T18:19"
+  },
+  {
+   "ts": "2026-12-22T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155101 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155101 📢 Source: mongodb 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155101",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155101:2026-12-22T18:19"
+  },
+  {
+   "ts": "2026-12-22T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-140227 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-140227 📢 Source: adobe 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Photoshop Desktop is affected by an out-of-bounds write vulnerability that could result in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140227",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140227:2026-12-22T18:19"
+  },
+  {
+   "ts": "2026-12-22T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-121278 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-121278 📢 Source: adobe 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restri",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-121278",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-121278:2026-12-22T18:19"
+  },
   {
    "ts": "2026-12-22T17:49:07+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-157865",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157865:2026-12-22T14:49"
-  },
-  {
-   "ts": "2026-12-22T14:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156901 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156901 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-B",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156901",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156901:2026-12-22T14:49"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157280 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-157280 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service 7.2.1 before 12.1.0 contains a stored cross-site scripting vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157280",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157280:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157279 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-157279 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157279",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157279:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157278 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-157278 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnera",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157278",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157278:2026-12-22T14:19"
-  },
-  {
-   "ts": "2026-12-22T14:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157277 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-157277 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157277",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157277:2026-12-22T14:19"
   }
  ]
 }
