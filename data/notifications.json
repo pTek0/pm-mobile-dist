@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-22T20:19:07+00:00",
+ "generated_at": "2026-12-22T20:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102733 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-102733 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102733",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102733:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-142621 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-142621 📢 Source: GRAFANA 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True A race condition in Grafana's SQL expressions feature could corrupt memory in the Graf",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-142621",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-142621:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130389 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-130389 📢 Source: GRAFANA 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True An attacker without a Grafana account can craft an Explore link that runs JavaScript in th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130389",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130389:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-130388 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-130388 📢 Source: GRAFANA 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True A user with the Editor role who can edit a dashboard can move it into a folder they admini",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130388",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130388:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158192 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-158192 📢 Source: redhat 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Source review identified potential unauthenticated cross-namespace access through Agent",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158192",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158192:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102694 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-102694 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102694",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102694:2026-12-22T20:49"
+  },
+  {
+   "ts": "2026-12-22T20:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102691 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-102691 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102691",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102691:2026-12-22T20:49"
+  },
   {
    "ts": "2026-12-22T20:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-1956",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-1956:2026-12-22T16:19"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157907 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-157907 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in O",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157907",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157907:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157905 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157905 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True PiGallery2 1.8.5 before 4.0.0 contains an uncontrolled resource consumption vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157905",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157905:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157897 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-157897 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyO",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157897",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157897:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157894 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-157894 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Cypht before 2.15.0 contains an improper certificate validation vulnerability becaus",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157894",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157894:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156911 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-156911 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156911",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156911:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:49:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2020-37294 (CVSS 7.7)",
-   "body": "🚨 CVE-2020-37294 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_query",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2020-37294",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2020-37294:2026-12-22T15:49"
-  },
-  {
-   "ts": "2026-12-22T15:19:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-143888 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-143888 📢 Source: dell 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains a Mis",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143888",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143888:2026-12-22T15:19"
   }
  ]
 }
