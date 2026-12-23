@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-23T15:49:08+00:00",
+ "generated_at": "2026-12-23T16:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158538 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-158538 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in Intelbras iMX C, iM4 C, iM5 SC, iME 360 C and iM7+ FC R.260610. Thi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158538",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158538:2026-12-23T16:19"
+  },
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-154967 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-154967 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL dir",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154967",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154967:2026-12-23T16:19"
+  },
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158317 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-158317 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Karakeep is a self-hostable bookmarking app. Before 0.35.0, avatar cleanup can pass an un",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158317",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158317:2026-12-23T16:19"
+  },
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-18820 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-18820 📢 Source: ibm 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18820",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-18820:2026-12-23T16:19"
+  },
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-151656 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-151656 📢 Source: redhat 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False A flaw was found in rsyslog. A local user can exploit this vulnerability to achieve privil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-151656",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-151656:2026-12-23T16:19"
+  },
+  {
+   "ts": "2026-12-23T16:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158537 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-158537 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Tenda FH1201 1.2.0.19 (946). The impacted element is the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158537",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158537:2026-12-23T16:19"
+  },
   {
    "ts": "2026-12-23T15:49:07+00:00",
    "level": "important",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-12677",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12677:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12676 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-12676 📢 Source: @huntr_ai 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False A vulnerability in NLTK version 3.10.0-rc1 allows for arbitrary code execution due to an u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12676",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12676:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12675 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-12675 📢 Source: @huntr_ai 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False NLTK version 3.10.0-rc1 contains a vulnerability in the ReppTokenizer module where an untr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12675",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12675:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12674 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-12674 📢 Source: @huntr_ai 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True NLTK version 3.10.0-rc1 contains a vulnerability in its downloader module where a lexical",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12674",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12674:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12641 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-12641 📢 Source: @huntr_ai 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False A vulnerability in NLTK version 3.10.0 allows for remote code execution due to the way the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12641",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12641:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12637 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-12637 📢 Source: @huntr_ai 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A Regular Expression Denial of Service (ReDoS) vulnerability exists in the TextTilingToke",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12637",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12637:2026-12-23T13:49"
-  },
-  {
-   "ts": "2026-12-23T13:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-12499 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-12499 📢 Source: @huntr_ai 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False In huggingface/transformers versions prior to 5.12.0, a vulnerability in the `generate()",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12499",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-12499:2026-12-23T13:49"
   }
  ]
 }
