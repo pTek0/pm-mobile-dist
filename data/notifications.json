@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T06:19:08+00:00",
+ "generated_at": "2026-12-23T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T06:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158501 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-158501 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A flaw was found in xerial snappy-java. The BitShuffle.unshuffle(ByteBuffer shuffled, BitSh",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158501",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158501:2026-12-23T06:49"
+  },
   {
    "ts": "2026-12-23T06:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://github.com/anomalyco/blood",
    "source": "Hacker News",
    "id": "community:https://github.com/anomalyco/blood:2026-12-23T00:19"
-  },
-  {
-   "ts": "2026-12-23T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] \"I don't see the AI slop thing that everyone's talking about",
-   "body": "Lemmy · technology · 점수 208",
-   "link": "https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/:2026-12-23T00:19"
   }
  ]
 }
