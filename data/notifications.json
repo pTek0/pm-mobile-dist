@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T11:49:08+00:00",
+ "generated_at": "2026-12-23T12:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T12:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158532 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-158532 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. This affects an unknown p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158532",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158532:2026-12-23T12:19"
+  },
   {
    "ts": "2026-12-23T11:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158145",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158145:2026-12-23T04:49"
-  },
-  {
-   "ts": "2026-12-23T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141369 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-141369 📢 Source: Wordfence 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True The Dr. Flex plugin for WordPress is vulnerable to generic SQL Injection via the 'URL pa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141369",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141369:2026-12-23T03:49"
   }
  ]
 }
