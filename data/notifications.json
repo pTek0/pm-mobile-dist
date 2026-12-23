@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-23T17:49:08+00:00",
+ "generated_at": "2026-12-23T18:19:10+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T18:19:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102614 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-102614 📢 Source: GitHub_M 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102614",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102614:2026-12-23T18:19"
+  },
+  {
+   "ts": "2026-12-23T18:19:09+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102749 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-102749 📢 Source: GitHub_M 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102749",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102749:2026-12-23T18:19"
+  },
   {
    "ts": "2026-12-23T17:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158887",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158887:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158886 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-158886 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Osmocom libosmocore 1.13.0 through 1.14.2 contains a NULL pointer dereference vulnerabil",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158886",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158886:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158885 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-158885 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Osmocom libosmo-sigtran through 2.3.0 contains a denial of service vulnerability in xua_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158885",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158885:2026-12-23T15:19"
   }
  ]
 }
