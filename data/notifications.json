@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-23T07:49:08+00:00",
+ "generated_at": "2026-12-23T08:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158183 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-158183 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Tencent TNN up to 0.3.0. Affected by this vulnerability is",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158183",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158183:2026-12-23T08:19"
+  },
+  {
+   "ts": "2026-12-23T08:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157122 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157122 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True EFence developed by Thinking Software Technology has a SQL Injection vulnerability, all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157122",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157122:2026-12-23T08:19"
+  },
+  {
+   "ts": "2026-12-23T08:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157121 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-157121 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True EFence developed by Thinking Software Technology has a SQL Injection vulnerability, all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157121",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157121:2026-12-23T08:19"
+  },
+  {
+   "ts": "2026-12-23T08:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157120 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157120 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True EFence developed by Thinking Software Technology has a Missing Authentication vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157120",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157120:2026-12-23T08:19"
+  },
   {
    "ts": "2026-12-23T07:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://programming.dev/pictrs/image/0ca1ebe9-251c-44c5-974a-37019c633510.png",
    "source": "Lemmy · programming.dev",
    "id": "community:https://programming.dev/pictrs/image/0ca1ebe9-251c-44c5-974a-37019c633510.png:2026-12-23T00:49"
-  },
-  {
-   "ts": "2026-12-23T00:49:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The Death of Flash",
-   "body": "Lobsters · 점수 52",
-   "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-   "source": "Lobsters",
-   "id": "community:https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/:2026-12-23T00:49"
-  },
-  {
-   "ts": "2026-12-23T00:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158355 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-158355 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 contains an incorrect authoriz",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158355",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158355:2026-12-23T00:19"
-  },
-  {
-   "ts": "2026-12-23T00:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-158339 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-158339 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc:",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158339",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158339:2026-12-23T00:19"
-  },
-  {
-   "ts": "2026-12-23T00:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158338 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-158338 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEn",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158338",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158338:2026-12-23T00:19"
   }
  ]
 }
