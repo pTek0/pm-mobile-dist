@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-23T18:19:10+00:00",
+ "generated_at": "2026-12-23T18:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-52728 (CVSS 8.9)",
+   "body": "🚨 CVE-2026-52728 📢 Source: GitHub_M 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True GenericObject is a plugin for GLPI that lets users define and manage custom asset types. I",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-52728",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-52728:2026-12-23T18:49"
+  },
+  {
+   "ts": "2026-12-23T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158119 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-158119 📢 Source: mongodb 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False A code injection weakness in the query parsing of MongoDB Compass allows specially crafte",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158119",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158119:2026-12-23T18:49"
+  },
+  {
+   "ts": "2026-12-23T18:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158552 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-158552 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in Xorux LPAR2RRD up to 8.07. This vulnerability affects unkn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158552",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158552:2026-12-23T18:49"
+  },
+  {
+   "ts": "2026-12-23T18:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155818 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-155818 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an un",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155818",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155818:2026-12-23T18:49"
+  },
   {
    "ts": "2026-12-23T18:19:09+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158897",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158897:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158891 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-158891 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Atlas before alpha-0.3.1 contains a cross-site scripting vulnerability in the reader vie",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158891",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158891:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158889 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-158889 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Ruflo before 3.7.0-alpha.70 contains an improper signature verification vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158889",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158889:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158888 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-158888 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Mirage before 0.0.2 contains an origin validation error in its local daemon that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158888",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158888:2026-12-23T15:19"
-  },
-  {
-   "ts": "2026-12-23T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158887 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-158887 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Osmocom libosmo-netif 1.4.0 through 1.8.0 contains a denial of service vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158887",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158887:2026-12-23T15:19"
   }
  ]
 }
