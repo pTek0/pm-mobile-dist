@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-23T21:49:07+00:00",
+ "generated_at": "2026-12-23T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-55560 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-55560 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, Filesyste",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55560",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55560:2026-12-23T22:19"
+  },
+  {
+   "ts": "2026-12-23T22:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-102840 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-102840 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True mediasoup is a WebRTC video conferencing system. In the npm package mediasoup 3.20.0 up t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102840",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102840:2026-12-23T22:19"
+  },
   {
    "ts": "2026-12-23T21:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155258",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155258:2026-12-23T19:19"
-  },
-  {
-   "ts": "2026-12-23T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-50537 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-50537 📢 Source: GitHub_M 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms. In ver",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-50537",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-50537:2026-12-23T19:19"
-  },
-  {
-   "ts": "2026-12-23T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158553 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-158553 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0. This issue affects the function ogs_",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158553",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158553:2026-12-23T19:19"
   }
  ]
 }
