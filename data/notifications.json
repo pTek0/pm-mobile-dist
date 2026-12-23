@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-23T02:19:08+00:00",
+ "generated_at": "2026-12-23T02:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158483 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-158483 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in r",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158483",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158483:2026-12-23T02:49"
+  },
+  {
+   "ts": "2026-12-23T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144396 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-144396 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Breeze Cache plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144396",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144396:2026-12-23T02:49"
+  },
+  {
+   "ts": "2026-12-23T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144256 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-144256 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored C",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144256",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144256:2026-12-23T02:49"
+  },
+  {
+   "ts": "2026-12-23T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126702 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-126702 📢 Source: Wordfence 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True The Advanced Spoiler plugin for WordPress is vulnerable to Stored Cross-Site Scripting v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126702",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126702:2026-12-23T02:49"
+  },
   {
    "ts": "2026-12-23T02:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158271",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158271:2026-12-22T22:49"
-  },
-  {
-   "ts": "2026-12-22T22:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-158270 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-158270 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158270",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158270:2026-12-22T22:49"
-  },
-  {
-   "ts": "2026-12-22T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-102746 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-102746 📢 Source: GitHub_M 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102746",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102746:2026-12-22T22:19"
-  },
-  {
-   "ts": "2026-12-22T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-113806 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-113806 📢 Source: rapid7 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Improper restriction of the destination file path in the DropLabel handler (NetworkListener",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113806",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113806:2026-12-22T21:49"
-  },
-  {
-   "ts": "2026-12-22T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-113805 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-113805 📢 Source: rapid7 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113805",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113805:2026-12-22T21:49"
   }
  ]
 }
