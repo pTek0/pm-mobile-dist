@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T01:49:08+00:00",
+ "generated_at": "2026-12-23T02:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-153412 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-153412 📢 Source: ASUS 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an H",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-153412",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-153412:2026-12-23T02:19"
+  },
   {
    "ts": "2026-12-23T01:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-113805",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113805:2026-12-22T21:49"
-  },
-  {
-   "ts": "2026-12-22T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155827 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-155827 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Dolibarr ERP/CRM 23.0.2 prior to 24.0.5 contains an authenticated remote code execution ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155827",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155827:2026-12-22T21:49"
   }
  ]
 }
