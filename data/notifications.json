@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-23T13:49:08+00:00",
+ "generated_at": "2026-12-23T14:19:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-23T14:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158535 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-158535 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158535",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158535:2026-12-23T14:19"
+  },
+  {
+   "ts": "2026-12-23T14:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158760 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-158760 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158760",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158760:2026-12-23T14:19"
+  },
+  {
+   "ts": "2026-12-23T14:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-19235 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-19235 📢 Source: TR-CERT 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an SQL command ('SQL injection') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-19235",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-19235:2026-12-23T14:19"
+  },
+  {
+   "ts": "2026-12-23T14:19:08+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-158534 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-158534 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158534",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158534:2026-12-23T14:19"
+  },
   {
    "ts": "2026-12-23T13:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-133614",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133614:2026-12-23T08:49"
-  },
-  {
-   "ts": "2026-12-23T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132852 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-132852 📢 Source: TR-CERT 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerabili",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132852",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132852:2026-12-23T08:49"
-  },
-  {
-   "ts": "2026-12-23T08:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-133008 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-133008 📢 Source: TR-CERT 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknol",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133008",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133008:2026-12-23T08:49"
-  },
-  {
-   "ts": "2026-12-23T08:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158183 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-158183 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Tencent TNN up to 0.3.0. Affected by this vulnerability is",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158183",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158183:2026-12-23T08:19"
-  },
-  {
-   "ts": "2026-12-23T08:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157122 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-157122 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True EFence developed by Thinking Software Technology has a SQL Injection vulnerability, all",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157122",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157122:2026-12-23T08:19"
   }
  ]
 }
