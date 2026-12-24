@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T19:19:07+00:00",
+ "generated_at": "2026-12-24T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159594 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-159594 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: False A flaw was found in bluez. An integer overflow exists in encode_pdu() within src/shared/at",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159594",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159594:2026-12-24T19:49"
+  },
   {
    "ts": "2026-12-24T19:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://devin.ai/blog/neon-vs-opus",
    "source": "Hacker News",
    "id": "community:https://devin.ai/blog/neon-vs-opus:2026-12-24T11:19"
-  },
-  {
-   "ts": "2026-12-24T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "body": "Hacker News · 점수 356",
-   "link": "https://www.fermionresearch.com/research/neutrino-2/",
-   "source": "Hacker News",
-   "id": "community:https://www.fermionresearch.com/research/neutrino-2/:2026-12-24T11:19"
   }
  ]
 }
