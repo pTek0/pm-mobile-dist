@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T06:19:08+00:00",
+ "generated_at": "2026-12-24T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T06:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-154842 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-154842 📢 Source: FB 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which al",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154842",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154842:2026-12-24T06:49"
+  },
   {
    "ts": "2026-12-24T05:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159088",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159088:2026-12-23T21:49"
-  },
-  {
-   "ts": "2026-12-23T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159031 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159031 📢 Source: mongodb 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Ops Manager's HTTP Digest authentication code records a client-supplied value in an in-mem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159031",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159031:2026-12-23T21:49"
   }
  ]
 }
