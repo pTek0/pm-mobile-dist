@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-24T08:19:07+00:00",
+ "generated_at": "2026-12-24T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-149298 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-149298 📢 Source: Foxit 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True An access-control vulnerability in Foxit Admin Console’s cloud Phee message bus allows unaut",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-149298",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149298:2026-12-24T08:49"
+  },
+  {
+   "ts": "2026-12-24T08:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-159278 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-159278 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an imprope",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159278",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159278:2026-12-24T08:49"
+  },
   {
    "ts": "2026-12-24T08:19:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://gregtech.eu/pictrs/image/224bbee7-caf1-44d8-8e28-0793e4b196d6.jpeg",
    "source": "Lemmy · programming.dev",
    "id": "community:https://gregtech.eu/pictrs/image/224bbee7-caf1-44d8-8e28-0793e4b196d6.jpeg:2026-12-23T23:49"
-  },
-  {
-   "ts": "2026-12-23T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Shellvetica",
-   "body": "Hacker News · 점수 803",
-   "link": "https://eieio.games/shellvetica/",
-   "source": "Hacker News",
-   "id": "community:https://eieio.games/shellvetica/:2026-12-23T23:19"
-  },
-  {
-   "ts": "2026-12-23T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Undocumented Hacker News Features",
-   "body": "Hacker News · 점수 511",
-   "link": "https://github.com/minimaxir/hacker-news-undocumented",
-   "source": "Hacker News",
-   "id": "community:https://github.com/minimaxir/hacker-news-undocumented:2026-12-23T23:19"
   }
  ]
 }
