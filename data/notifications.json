@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T07:49:07+00:00",
+ "generated_at": "2026-12-24T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T08:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-159263 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-159263 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_looku",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159263",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159263:2026-12-24T08:19"
+  },
   {
    "ts": "2026-12-24T07:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://github.com/minimaxir/hacker-news-undocumented",
    "source": "Hacker News",
    "id": "community:https://github.com/minimaxir/hacker-news-undocumented:2026-12-23T23:19"
-  },
-  {
-   "ts": "2026-12-23T23:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Moonshot Kimi 3.2 Flash",
-   "body": "Hacker News · 점수 458",
-   "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "source": "Hacker News",
-   "id": "community:https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart:2026-12-23T23:19"
   }
  ]
 }
