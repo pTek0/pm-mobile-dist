@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-24T17:49:07+00:00",
+ "generated_at": "2026-12-24T18:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159548 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-159548 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159548",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159548:2026-12-24T18:19"
+  },
+  {
+   "ts": "2026-12-24T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159272 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159272 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unkn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159272",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159272:2026-12-24T18:19"
+  },
   {
    "ts": "2026-12-24T17:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149298",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-149298:2026-12-24T08:49"
-  },
-  {
-   "ts": "2026-12-24T08:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-159278 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-159278 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an imprope",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159278",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159278:2026-12-24T08:49"
-  },
-  {
-   "ts": "2026-12-24T08:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-159263 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-159263 📢 Source: CIRCL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_looku",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159263",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159263:2026-12-24T08:19"
   }
  ]
 }
