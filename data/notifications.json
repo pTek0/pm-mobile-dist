@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T14:49:07+00:00",
+ "generated_at": "2026-12-24T15:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T15:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157950 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-157950 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the Model Context Protocol (MCP) server implementation within the Quark",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157950",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157950:2026-12-24T15:19"
+  },
   {
    "ts": "2026-12-24T14:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-154842",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154842:2026-12-24T06:49"
-  },
-  {
-   "ts": "2026-12-24T05:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159231 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159231 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159231",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159231:2026-12-24T05:49"
   }
  ]
 }
