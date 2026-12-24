@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T05:19:07+00:00",
+ "generated_at": "2026-12-24T05:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T05:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159231 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-159231 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159231",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159231:2026-12-24T05:49"
+  },
   {
    "ts": "2026-12-24T03:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159031",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159031:2026-12-23T21:49"
-  },
-  {
-   "ts": "2026-12-23T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155723 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-155723 📢 Source: ibm 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155723",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155723:2026-12-23T21:49"
   }
  ]
 }
