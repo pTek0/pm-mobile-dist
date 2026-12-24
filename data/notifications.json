@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-24T06:49:07+00:00",
+ "generated_at": "2026-12-24T07:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146423 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-146423 📢 Source: securin 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146423",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146423:2026-12-24T07:19"
+  },
+  {
+   "ts": "2026-12-24T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146422 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-146422 📢 Source: securin 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146422",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146422:2026-12-24T07:19"
+  },
+  {
+   "ts": "2026-12-24T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146421 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-146421 📢 Source: securin 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True An OS command injection vulnerability in the ping diagnostic handler of the Boa web server",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146421",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146421:2026-12-24T07:19"
+  },
   {
    "ts": "2026-12-24T06:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-102840",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-102840:2026-12-23T22:19"
-  },
-  {
-   "ts": "2026-12-23T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159121 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-159121 📢 Source: mongodb 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True An exposure of sensitive information in the audit log of MongoDB Ops Manager allows a user",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159121",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159121:2026-12-23T21:49"
-  },
-  {
-   "ts": "2026-12-23T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-159120 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-159120 📢 Source: mongodb 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A flaw in password reset handling in the Ops Manager login service can expose a valid ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159120",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159120:2026-12-23T21:49"
-  },
-  {
-   "ts": "2026-12-23T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159088 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159088 📢 Source: mongodb 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True An inefficient regular expression complexity issue in the monitoring data ingestion compon",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159088",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159088:2026-12-23T21:49"
   }
  ]
 }
