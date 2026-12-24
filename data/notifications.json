@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T16:19:07+00:00",
+ "generated_at": "2026-12-24T16:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-24T16:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159269 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159269 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in SepineTam mcp-for-stata up to 1.22.0. This affects the fun",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159269",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159269:2026-12-24T16:49"
+  },
   {
    "ts": "2026-12-24T16:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-107872",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-107872:2026-12-24T07:49"
-  },
-  {
-   "ts": "2026-12-24T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-146423 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-146423 📢 Source: securin 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146423",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146423:2026-12-24T07:19"
   }
  ]
 }
