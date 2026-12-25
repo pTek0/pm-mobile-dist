@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T05:19:07+00:00",
+ "generated_at": "2026-12-25T05:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T05:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-113346 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-113346 📢 Source: NEC 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113346",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113346:2026-12-25T05:49"
+  },
   {
    "ts": "2026-12-25T04:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159555",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159555:2026-12-24T20:49"
-  },
-  {
-   "ts": "2026-12-24T20:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159283 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-159283 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in Canner WrenAI GenBI Classic up to 0.29.2. Affected by this",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159283",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159283:2026-12-24T20:19"
   }
  ]
 }
