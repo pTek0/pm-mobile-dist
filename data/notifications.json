@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-25T12:49:07+00:00",
+ "generated_at": "2026-12-25T13:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157009 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-157009 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157009",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157009:2026-12-25T13:19"
+  },
+  {
+   "ts": "2026-12-25T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152587 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-152587 📢 Source: Patchstack 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Missing Authorization vulnerability in WPIndeed Development Ultimate Membership Pro ind",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152587",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152587:2026-12-25T13:19"
+  },
+  {
+   "ts": "2026-12-25T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152581 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-152581 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152581",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152581:2026-12-25T13:19"
+  },
+  {
+   "ts": "2026-12-25T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-150905 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-150905 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-el",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150905",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150905:2026-12-25T13:19"
+  },
   {
    "ts": "2026-12-25T11:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159629",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159629:2026-12-25T03:19"
-  },
-  {
-   "ts": "2026-12-25T03:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159626 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-159626 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_requ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159626",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159626:2026-12-25T03:19"
-  },
-  {
-   "ts": "2026-12-25T03:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159625 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-159625 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Kamailio through 6.1.6 contains a stack-based buffer overflow vulnerability in imc_inv_c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159625",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159625:2026-12-25T03:19"
-  },
-  {
-   "ts": "2026-12-25T03:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159624 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159624 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Kamailio 6.1.0 through 6.1.6 contains a stack-based buffer overflow in the auth module t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159624",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159624:2026-12-25T03:19"
-  },
-  {
-   "ts": "2026-12-25T02:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159345 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-159345 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159345",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159345:2026-12-25T02:49"
   }
  ]
 }
