@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-25T19:49:08+00:00",
+ "generated_at": "2026-12-25T20:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-132820 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-132820 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132820",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132820:2026-12-25T20:19"
+  },
+  {
+   "ts": "2026-12-25T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-132817 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-132817 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFO",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132817",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132817:2026-12-25T20:19"
+  },
+  {
+   "ts": "2026-12-25T20:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-132813 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-132813 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS me",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132813",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132813:2026-12-25T20:19"
+  },
   {
    "ts": "2026-12-25T17:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://lemmy.zip/pictrs/image/f38636ed-067e-42fb-ac2c-b27e8c408888.avif",
    "source": "Lemmy · programming.dev",
    "id": "community:https://lemmy.zip/pictrs/image/f38636ed-067e-42fb-ac2c-b27e8c408888.avif:2026-12-25T11:19"
-  },
-  {
-   "ts": "2026-12-25T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159657 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159657 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159657",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159657:2026-12-25T10:19"
-  },
-  {
-   "ts": "2026-12-25T09:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159545 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159545 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in D-Link DIR-X3000Z 1.0.3.250716. This vulnerability af",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159545",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159545:2026-12-25T09:19"
-  },
-  {
-   "ts": "2026-12-25T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-94234 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-94234 📢 Source: huawei 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False The EMMA APP has an identity authentication bypass vulnerability. Successful exploitation o",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-94234",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-94234:2026-12-25T08:49"
   }
  ]
 }
