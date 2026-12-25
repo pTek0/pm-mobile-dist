@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T01:19:07+00:00",
+ "generated_at": "2026-12-25T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159341 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159341 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159341",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159341:2026-12-25T01:49"
+  },
   {
    "ts": "2026-12-25T01:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159039",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159039:2026-12-24T14:49"
-  },
-  {
-   "ts": "2026-12-24T14:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159038 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-159038 📢 Source: PostgreSQL 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True An application may use one connection from several threads, each with its own statement",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159038",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159038:2026-12-24T14:49"
   }
  ]
 }
