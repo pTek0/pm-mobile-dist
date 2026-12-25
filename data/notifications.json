@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T06:49:07+00:00",
+ "generated_at": "2026-12-25T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T07:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-143802 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-143802 📢 Source: Vestel 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143802",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143802:2026-12-25T07:19"
+  },
+  {
+   "ts": "2026-12-25T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159364 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-159364 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. Thi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159364",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159364:2026-12-25T07:19"
+  },
   {
    "ts": "2026-12-25T06:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "id": "community:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight:2026-12-24T23:19"
-  },
-  {
-   "ts": "2026-12-24T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Tell HN: Merry Christmas",
-   "body": "Hacker News · 점수 706",
-   "link": "https://news.ycombinator.com/item?id=51039205",
-   "source": "Hacker News",
-   "id": "community:https://news.ycombinator.com/item?id=51039205:2026-12-24T23:19"
-  },
-  {
-   "ts": "2026-12-24T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Judge Bans Meta Glasses in Netherlands, Effective Immediatel",
-   "body": "Lemmy · technology · 점수 669",
-   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct:2026-12-24T23:19"
   }
  ]
 }
