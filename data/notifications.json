@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T02:19:07+00:00",
+ "generated_at": "2026-12-25T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159345 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159345 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43c",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159345",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159345:2026-12-25T02:49"
+  },
   {
    "ts": "2026-12-25T02:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-143923",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143923:2026-12-24T14:49"
-  },
-  {
-   "ts": "2026-12-24T14:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-143922 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-143922 📢 Source: dell 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Dell Unisphere for PowerMax contains a path traversal vulnerability in the performance databa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143922",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143922:2026-12-24T14:49"
   }
  ]
 }
