@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-25T15:19:08+00:00",
+ "generated_at": "2026-12-25T15:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160028 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-160028 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160028",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160028:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160027 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160027 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.del",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160027",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160027:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160025 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160025 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attack",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160025",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160025:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160024 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160024 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub con",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160024",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160024:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160023 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160023 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in is",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160023",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160023:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160022 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-160022 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160022",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160022:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160021 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160021 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160021",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160021:2026-12-25T15:49"
+  },
+  {
+   "ts": "2026-12-25T15:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160020 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-160020 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: False ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-me",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160020",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160020:2026-12-25T15:49"
+  },
   {
    "ts": "2026-12-25T15:19:07+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159543",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159543:2026-12-25T08:49"
-  },
-  {
-   "ts": "2026-12-25T07:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-143802 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-143802 📢 Source: Vestel 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-143802",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143802:2026-12-25T07:19"
-  },
-  {
-   "ts": "2026-12-25T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159364 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159364 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. Thi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159364",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159364:2026-12-25T07:19"
-  },
-  {
-   "ts": "2026-12-25T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159363 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159363 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159363",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159363:2026-12-25T06:49"
-  },
-  {
-   "ts": "2026-12-25T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158623 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-158623 📢 Source: CERT-In 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to impr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158623",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158623:2026-12-25T06:49"
-  },
-  {
-   "ts": "2026-12-25T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158622 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-158622 📢 Source: CERT-In 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the UX4G popover components due to inadequate sanitization of",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158622",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158622:2026-12-25T06:49"
-  },
-  {
-   "ts": "2026-12-25T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158621 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-158621 📢 Source: CERT-In 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the UX4G context alert component due to improper sanitization",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158621",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158621:2026-12-25T06:49"
-  },
-  {
-   "ts": "2026-12-25T06:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158620 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-158620 📢 Source: CERT-In 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the UX4G Select component due to improper sanitization of opt",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158620",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158620:2026-12-25T06:49"
-  },
-  {
-   "ts": "2026-12-25T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159359 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-159359 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in GuMengYu music-you up to 3.0.1. The affected element is an",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159359",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159359:2026-12-25T06:19"
   }
  ]
 }
