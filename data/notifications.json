@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T22:19:08+00:00",
+ "generated_at": "2026-12-25T22:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T22:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-108172 (CVSS 9.6)",
+   "body": "🚨 CVE-2026-108172 📢 Source: mitre 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108172",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108172:2026-12-25T22:49"
+  },
+  {
+   "ts": "2026-12-25T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-144715 (CVSS 8.0)",
+   "body": "🚨 CVE-2026-144715 📢 Source: mitre 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144715",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144715:2026-12-25T22:49"
+  },
   {
    "ts": "2026-12-25T20:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
    "source": "Lobsters",
    "id": "community:https://www.openwall.com/lists/oss-security/2026/12/24/12:2026-12-25T11:19"
-  },
-  {
-   "ts": "2026-12-25T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI tech companies now seek up to 7-year long-term memory sup",
-   "body": "Lemmy · technology · 점수 81",
-   "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips:2026-12-25T11:19"
-  },
-  {
-   "ts": "2026-12-25T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] There is no such thing as a quick question",
-   "body": "Lemmy · programming.dev · 점수 77",
-   "link": "https://lemmy.zip/pictrs/image/f38636ed-067e-42fb-ac2c-b27e8c408888.avif",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.zip/pictrs/image/f38636ed-067e-42fb-ac2c-b27e8c408888.avif:2026-12-25T11:19"
   }
  ]
 }
