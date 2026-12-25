@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T01:49:07+00:00",
+ "generated_at": "2026-12-25T02:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-25T02:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159342 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159342 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159342",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159342:2026-12-25T02:19"
+  },
   {
    "ts": "2026-12-25T01:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-143922",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-143922:2026-12-24T14:49"
-  },
-  {
-   "ts": "2026-12-24T14:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159039 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-159039 📢 Source: PostgreSQL 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159039",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159039:2026-12-24T14:49"
   }
  ]
 }
