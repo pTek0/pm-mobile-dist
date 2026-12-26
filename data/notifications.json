@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-26T09:49:07+00:00",
+ "generated_at": "2026-12-26T10:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T10:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159307 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159307 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159307",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159307:2026-12-26T10:19"
+  },
+  {
+   "ts": "2026-12-26T10:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159106 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159106 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159106",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159106:2026-12-26T10:19"
+  },
+  {
+   "ts": "2026-12-26T10:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158772 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-158772 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in AtlasAiDev Text To Speech TTS Access",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158772",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158772:2026-12-26T10:19"
+  },
+  {
+   "ts": "2026-12-26T10:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152341 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-152341 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Masteriyo - LMS learning-",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152341",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152341:2026-12-26T10:19"
+  },
   {
    "ts": "2026-12-26T09:19:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://austinhenley.com/blog/challengingprojects.html",
    "source": "Hacker News",
    "id": "community:https://austinhenley.com/blog/challengingprojects.html:2026-12-26T00:19"
-  },
-  {
-   "ts": "2026-12-26T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Xerox Shares Soar 110% as Investors See Paper Documents as P",
-   "body": "Lemmy · technology · 점수 77",
-   "link": "https://mezha.ua/en/news/akciji-xerox-zrosli-na-110-cherez-zrostannya-kilkosti-ai-kiberatak-318594/",
-   "source": "Lemmy · technology",
-   "id": "community:https://mezha.ua/en/news/akciji-xerox-zrosli-na-110-cherez-zrostannya-kilkosti-ai-kiberatak-318594/:2026-12-26T00:19"
-  },
-  {
-   "ts": "2026-12-25T23:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-112890 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-112890 📢 Source: mitre 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection. 📅",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-112890",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-112890:2026-12-25T23:49"
-  },
-  {
-   "ts": "2026-12-25T23:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-110355 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-110355 📢 Source: mitre 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-110355",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-110355:2026-12-25T23:49"
-  },
-  {
-   "ts": "2026-12-25T23:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-124454 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-124454 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document becaus",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-124454",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-124454:2026-12-25T23:49"
   }
  ]
 }
