@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-26T16:19:07+00:00",
+ "generated_at": "2026-12-26T16:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156695 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-156695 📢 Source: Joomla 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 upload",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156695",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156695:2026-12-26T16:49"
+  },
+  {
+   "ts": "2026-12-26T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156694 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-156694 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - PHP code injection through element values in the QuickMode for",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156694",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156694:2026-12-26T16:49"
+  },
+  {
+   "ts": "2026-12-26T16:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155702 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-155702 📢 Source: Joomla 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - stackideas.com - Arbitrary file deletion through the profile avatar in E",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155702",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155702:2026-12-26T16:49"
+  },
   {
    "ts": "2026-12-26T15:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-90665",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-90665:2026-12-26T04:49"
-  },
-  {
-   "ts": "2026-12-26T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160132 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160132 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160132",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160132:2026-12-26T03:49"
-  },
-  {
-   "ts": "2026-12-26T03:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160131 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-160131 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True @smenikdov /libreoffice-convert before 1.0.6 contains an OS command injection vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160131",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160131:2026-12-26T03:49"
-  },
-  {
-   "ts": "2026-12-26T03:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160128 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160128 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vuln",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160128",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160128:2026-12-26T03:49"
   }
  ]
 }
