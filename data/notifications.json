@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-26T03:19:08+00:00",
+ "generated_at": "2026-12-26T03:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160132 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160132 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160132",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160132:2026-12-26T03:49"
+  },
+  {
+   "ts": "2026-12-26T03:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160131 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-160131 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True @smenikdov /libreoffice-convert before 1.0.6 contains an OS command injection vulner",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160131",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160131:2026-12-26T03:49"
+  },
+  {
+   "ts": "2026-12-26T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160128 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160128 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vuln",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160128",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160128:2026-12-26T03:49"
+  },
+  {
+   "ts": "2026-12-26T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160127 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160127 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True wvp-GB28181-pro through v2.7.4-20260107 contains a missing authorization vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160127",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160127:2026-12-26T03:49"
+  },
+  {
+   "ts": "2026-12-26T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-131919 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-131919 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True OpenStack Networking-Generic-Switch through 10.2.0 does not sanitize all inputs. By setting ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-131919",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-131919:2026-12-26T03:49"
+  },
   {
    "ts": "2026-12-26T03:19:07+00:00",
    "level": "important",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144715",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144715:2026-12-25T22:49"
-  },
-  {
-   "ts": "2026-12-25T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132820 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-132820 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132820",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132820:2026-12-25T20:19"
-  },
-  {
-   "ts": "2026-12-25T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132817 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-132817 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFO",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132817",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132817:2026-12-25T20:19"
-  },
-  {
-   "ts": "2026-12-25T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132813 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-132813 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS me",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132813",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132813:2026-12-25T20:19"
-  },
-  {
-   "ts": "2026-12-25T17:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160039 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-160039 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160039",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160039:2026-12-25T17:49"
-  },
-  {
-   "ts": "2026-12-25T15:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160028 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-160028 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160028",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160028:2026-12-25T15:49"
   }
  ]
 }
