@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-26T00:19:08+00:00",
+ "generated_at": "2026-12-26T00:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T00:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109079 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-109079 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Samsung Magician 8.1 through 9.0.1 improperly exposes privileged IPC functionality to untrus",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109079",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109079:2026-12-26T00:49"
+  },
+  {
+   "ts": "2026-12-26T00:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-103052 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-103052 📢 Source: mitre 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code exe",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-103052",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-103052:2026-12-26T00:49"
+  },
+  {
+   "ts": "2026-12-26T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] AI is an anti-tool",
+   "body": "Lemmy · technology · 점수 60",
+   "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source": "Lemmy · technology",
+   "id": "community:https://jairajdevadiga.com/ai-is-an-anti-tool/:2026-12-26T00:49"
+  },
+  {
+   "ts": "2026-12-26T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] I Got an E-Ink Keychain Thing",
+   "body": "Lobsters · 점수 55",
+   "link": "https://abhi.now/blog/an-eink-keychain-thing/",
+   "source": "Lobsters",
+   "id": "community:https://abhi.now/blog/an-eink-keychain-thing/:2026-12-26T00:49"
+  },
+  {
+   "ts": "2026-12-26T00:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Quote of the day by Cisco president Jeetendra Patel: '70% of",
+   "body": "Lemmy · technology · 점수 53",
+   "link": "https://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development:2026-12-26T00:49"
+  },
   {
    "ts": "2026-12-26T00:19:07+00:00",
    "level": "important",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152531",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152531:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152525 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-152525 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152525",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152525:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152474 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-152474 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152474",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152474:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152469 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-152469 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152469",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152469:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-150978 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-150978 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150978",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-150978:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157009 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157009 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157009",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157009:2026-12-25T13:19"
   }
  ]
 }
