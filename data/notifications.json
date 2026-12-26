@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-26T12:49:08+00:00",
+ "generated_at": "2026-12-26T13:19:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T13:19:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159325 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-159325 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in BdThemes Smart Admin Assistant smart",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159325",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159325:2026-12-26T13:19"
+  },
   {
    "ts": "2026-12-26T12:49:08+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160088",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160088:2026-12-26T02:19"
-  },
-  {
-   "ts": "2026-12-26T02:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160087 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-160087 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication by",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160087",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160087:2026-12-26T02:19"
   }
  ]
 }
