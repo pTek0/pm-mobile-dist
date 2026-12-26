@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-26T16:49:09+00:00",
+ "generated_at": "2026-12-26T17:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156699 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156699 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subsc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156699",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156699:2026-12-26T17:19"
+  },
+  {
+   "ts": "2026-12-26T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156686 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-156686 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs e",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156686",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156686:2026-12-26T17:19"
+  },
+  {
+   "ts": "2026-12-26T17:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156692 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-156692 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156692",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156692:2026-12-26T17:19"
+  },
+  {
+   "ts": "2026-12-26T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-155584 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-155584 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers thr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155584",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155584:2026-12-26T17:19"
+  },
   {
    "ts": "2026-12-26T16:49:08+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-105084",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105084:2026-12-26T05:49"
-  },
-  {
-   "ts": "2026-12-26T05:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-78120 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-78120 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-78120",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-78120:2026-12-26T05:19"
-  },
-  {
-   "ts": "2026-12-26T05:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-71196 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-71196 📢 Source: mitre 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In OpenStack Glance before 32.0.1, the web-download image import method does not restrict des",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71196",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71196:2026-12-26T05:19"
-  },
-  {
-   "ts": "2026-12-26T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-100226 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-100226 📢 Source: mitre 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100226",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100226:2026-12-26T04:49"
-  },
-  {
-   "ts": "2026-12-26T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-90665 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-90665 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a loc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-90665",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-90665:2026-12-26T04:49"
   }
  ]
 }
