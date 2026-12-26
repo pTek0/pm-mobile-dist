@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-26T05:19:07+00:00",
+ "generated_at": "2026-12-26T05:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T05:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-71197 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-71197 📢 Source: mitre 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames be",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71197",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71197:2026-12-26T05:49"
+  },
+  {
+   "ts": "2026-12-26T05:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-105084 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-105084 📢 Source: mitre 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True translate5 before 7.40.6 enables an obsolete worker API endpoint for background processi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105084",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105084:2026-12-26T05:49"
+  },
   {
    "ts": "2026-12-26T05:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://grugbrain.dev/",
    "source": "Hacker News",
    "id": "community:https://grugbrain.dev/:2026-12-25T23:19"
-  },
-  {
-   "ts": "2026-12-25T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Freenet 1.0",
-   "body": "Hacker News · 점수 515",
-   "link": "https://freenet.org/about/news/freenet-1-0/",
-   "source": "Hacker News",
-   "id": "community:https://freenet.org/about/news/freenet-1-0/:2026-12-25T23:19"
-  },
-  {
-   "ts": "2026-12-25T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] CD and DVD sales soar as buyers get ‘fed up’ with streaming",
-   "body": "Lemmy · technology · 점수 506",
-   "link": "https://www.independent.co.uk/arts-entertainment/music/news/cds-dvds-sales-streaming-oxfam-b3107549.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.independent.co.uk/arts-entertainment/music/news/cds-dvds-sales-streaming-oxfam-b3107549.html:2026-12-25T23:19"
   }
  ]
 }
