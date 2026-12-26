@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-26T01:19:07+00:00",
+ "generated_at": "2026-12-26T01:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T01:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137739 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-137739 📢 Source: mitre 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False A local privilege-escalation vulnerability was discovered in the DHCP client component of V",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137739",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137739:2026-12-26T01:49"
+  },
   {
    "ts": "2026-12-26T01:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152554",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152554:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152540 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-152540 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152540",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152540:2026-12-25T14:19"
   }
  ]
 }
