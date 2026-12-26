@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-26T04:19:08+00:00",
+ "generated_at": "2026-12-26T04:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-100226 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-100226 📢 Source: mitre 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-100226",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-100226:2026-12-26T04:49"
+  },
+  {
+   "ts": "2026-12-26T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-90665 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-90665 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: False OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a loc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-90665",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-90665:2026-12-26T04:49"
+  },
   {
    "ts": "2026-12-26T03:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://docs.inference.coop/",
    "source": "Hacker News",
    "id": "community:https://docs.inference.coop/:2026-12-25T23:19"
-  },
-  {
-   "ts": "2026-12-25T22:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-108172 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-108172 📢 Source: mitre 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-108172",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-108172:2026-12-25T22:49"
-  },
-  {
-   "ts": "2026-12-25T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-144715 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-144715 📢 Source: mitre 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-144715",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-144715:2026-12-25T22:49"
   }
  ]
 }
