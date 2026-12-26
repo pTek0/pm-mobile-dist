@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-26T04:49:07+00:00",
+ "generated_at": "2026-12-26T05:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-78120 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-78120 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-78120",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-78120:2026-12-26T05:19"
+  },
+  {
+   "ts": "2026-12-26T05:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-71196 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-71196 📢 Source: mitre 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True In OpenStack Glance before 32.0.1, the web-download image import method does not restrict des",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71196",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71196:2026-12-26T05:19"
+  },
   {
    "ts": "2026-12-26T04:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://www.independent.co.uk/arts-entertainment/music/news/cds-dvds-sales-streaming-oxfam-b3107549.html",
    "source": "Lemmy · technology",
    "id": "community:https://www.independent.co.uk/arts-entertainment/music/news/cds-dvds-sales-streaming-oxfam-b3107549.html:2026-12-25T23:19"
-  },
-  {
-   "ts": "2026-12-25T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Found a backdoor on my NixOS laptop",
-   "body": "Hacker News · 점수 474",
-   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "source": "Hacker News",
-   "id": "community:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793:2026-12-25T23:19"
-  },
-  {
-   "ts": "2026-12-25T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Inference Cooperative",
-   "body": "Hacker News · 점수 249",
-   "link": "https://docs.inference.coop/",
-   "source": "Hacker News",
-   "id": "community:https://docs.inference.coop/:2026-12-25T23:19"
   }
  ]
 }
