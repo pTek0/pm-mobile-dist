@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-26T00:49:08+00:00",
+ "generated_at": "2026-12-26T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-26T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-111796 (CVSS 8.9)",
+   "body": "🚨 CVE-2026-111796 📢 Source: mitre 💣 CVSS Score: 8.9 (HIGH) 📡 Remotely Exploitable: True SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulne",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111796",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-111796:2026-12-26T01:19"
+  },
   {
    "ts": "2026-12-26T00:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152540",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152540:2026-12-25T14:19"
-  },
-  {
-   "ts": "2026-12-25T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152531 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-152531 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin newsle",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152531",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152531:2026-12-25T14:19"
   }
  ]
 }
