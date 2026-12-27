@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-27T21:49:08+00:00",
+ "generated_at": "2026-12-27T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160320 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-160320 📢 Source: VulDB 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False A flaw has been found in QiYou iYouInstaller 7.2.0.187 . Affected by this vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160320",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160320:2026-12-27T22:19"
+  },
+  {
+   "ts": "2026-12-27T22:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160317 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-160317 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affect",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160317",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160317:2026-12-27T22:19"
+  },
   {
    "ts": "2026-12-27T21:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160167",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160167:2026-12-27T10:49"
-  },
-  {
-   "ts": "2026-12-27T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160166 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160166 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affect",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160166",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160166:2026-12-27T10:19"
-  },
-  {
-   "ts": "2026-12-27T10:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159316 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159316 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159316",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159316:2026-12-27T10:19"
   }
  ]
 }
