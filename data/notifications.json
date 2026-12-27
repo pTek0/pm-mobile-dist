@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-27T12:19:07+00:00",
+ "generated_at": "2026-12-27T12:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T12:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160176 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-160176 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160176",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160176:2026-12-27T12:49"
+  },
   {
    "ts": "2026-12-27T12:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160449",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160449:2026-12-27T03:49"
-  },
-  {
-   "ts": "2026-12-27T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160446 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160446 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerabil",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160446",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160446:2026-12-27T03:49"
   }
  ]
 }
