@@ -1,7 +1,167 @@
 {
- "generated_at": "2026-12-27T23:19:07+00:00",
+ "generated_at": "2026-12-27T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-55800 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-55800 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:Replica",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55800",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55800:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160636 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160636 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a c",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160636",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160636:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160635 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160635 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_user",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160635",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160635:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160634 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160634 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pH7Builder before 18.2.0 contains an improper signature verification vulnerability in Tw",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160634",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160634:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160630 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160630 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160630",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160630:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160629 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160629 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160629",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160629:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160628 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-160628 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in Verifi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160628",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160628:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160627 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-160627 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True GLAuth 2.0.0 before 2.5.6 contains a race condition in the failed-bind limiter that allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160627",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160627:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160626 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-160626 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Nodemailer before 11.4.1 contains a cleartext transmission vulnerability in its well-kno",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160626",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160626:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160625 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160625 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: False Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160625",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160625:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160624 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160624 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 b",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160624",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160624:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] I spent 4 days trying to fake a human mouse",
+   "body": "Hacker News · 점수 318",
+   "link": "https://sylvestre.dev/blog/human-mouse-movement",
+   "source": "Hacker News",
+   "id": "community:https://sylvestre.dev/blog/human-mouse-movement:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Tinyapps.org: catalog of <1.44MB software for Windows and Ma",
+   "body": "Hacker News · 점수 283",
+   "link": "https://tinyapps.org/",
+   "source": "Hacker News",
+   "id": "community:https://tinyapps.org/:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Just got a burst of meme ideas so here's another one, I'm ti",
+   "body": "Lemmy · programming.dev · 점수 118",
+   "link": "https://lemmy.world/pictrs/image/d029d7f1-01d9-4b9c-beb2-f020f7aa76e6.jpeg",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://lemmy.world/pictrs/image/d029d7f1-01d9-4b9c-beb2-f020f7aa76e6.jpeg:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Microsoft used Claude to rebuild a built-in Windows 11 app a",
+   "body": "Lemmy · technology · 점수 96",
+   "link": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/:2026-12-27T23:49"
+  },
+  {
+   "ts": "2026-12-27T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Asahi Linux Progress Report: Linux 7.4",
+   "body": "Lobsters · 점수 70",
+   "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "source": "Lobsters",
+   "id": "community:https://asahilinux.org/2026/12/progress-report-7-4/:2026-12-27T23:49"
+  },
   {
    "ts": "2026-12-27T23:19:07+00:00",
    "level": "important",
@@ -341,166 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160554",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160554:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160553 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-160553 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Gossa through 1.1.2 contains an improper path equivalence resolution vulnerability in en",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160553",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160553:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160552 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160552 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True canSnippet through 2.0.0 contains an sql injection vulnerability in tags.php that allows",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160552",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160552:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160551 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-160551 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True SadFile through 2.0 contains an execution after redirect vulnerability in islogin() ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160551",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160551:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160550 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160550 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Conquest DICOM Server before 1.5.0h contains a path traversal vulnerability in the Ladle",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160550",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160550:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2023-54431 (CVSS 8.8)",
-   "body": "🚨 CVE-2023-54431 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Spug through 4.1.2 contains an OS command injection vulnerability in do_upload() that all",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2023-54431",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2023-54431:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160180 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-160180 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in Linksys E5600 1.1.0.26 . The impacted eleme",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160180",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160180:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160178 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160178 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160178",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160178:2026-12-27T13:19"
-  },
-  {
-   "ts": "2026-12-27T13:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160177 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160177 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in NASA Trick 25.1.1/25.2.0. This vulnerability affects the f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160177",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160177:2026-12-27T13:19"
-  },
-  {
-   "ts": "2026-12-27T12:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160176 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-160176 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160176",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160176:2026-12-27T12:49"
-  },
-  {
-   "ts": "2026-12-27T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Filling Arbitrary Shapes with Non-Overlapping Procedural Flo",
-   "body": "Lobsters · 점수 75",
-   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "source": "Lobsters",
-   "id": "community:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/:2026-12-27T12:19"
-  },
-  {
-   "ts": "2026-12-27T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] A flaw in US election software could get voters turned away ",
-   "body": "Lemmy · technology · 점수 69",
-   "link": "https://seclists.org/oss-sec/2026/q4/1328",
-   "source": "Lemmy · technology",
-   "id": "community:https://seclists.org/oss-sec/2026/q4/1328:2026-12-27T12:19"
-  },
-  {
-   "ts": "2026-12-27T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Publishing Git repos with a static site generator",
-   "body": "Lobsters · 점수 66",
-   "link": "https://alexwlchan.net/2026/static-git/",
-   "source": "Lobsters",
-   "id": "community:https://alexwlchan.net/2026/static-git/:2026-12-27T12:19"
-  },
-  {
-   "ts": "2026-12-27T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Japan’s word of the year is ‘gyurareru’, a term for losing y",
-   "body": "Lemmy · technology · 점수 57",
-   "link": "https://www.nippon.com/en/articles/-/58275",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.nippon.com/en/articles/-/58275:2026-12-27T12:19"
-  },
-  {
-   "ts": "2026-12-27T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] [MonkeyUser] Demo (19 Feb 2018)",
-   "body": "Lemmy · programming.dev · 점수 53",
-   "link": "https://programming.dev/pictrs/image/cc2c34a4-b454-469d-85b8-7fbda3ca4c0a.png",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://programming.dev/pictrs/image/cc2c34a4-b454-469d-85b8-7fbda3ca4c0a.png:2026-12-27T12:19"
-  },
-  {
-   "ts": "2026-12-27T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] C/C++: Faster Than Light Compiler",
-   "body": "Hacker News · 점수 170",
-   "link": "https://rysana.com/ftlc",
-   "source": "Hacker News",
-   "id": "community:https://rysana.com/ftlc:2026-12-27T11:49"
-  },
-  {
-   "ts": "2026-12-27T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] McKinsey Cracks Down on AI Use by Its Consultants: The irony",
-   "body": "Lemmy · technology · 점수 148",
-   "link": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
-   "source": "Lemmy · technology",
-   "id": "community:https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants:2026-12-27T11:49"
   }
  ]
 }
