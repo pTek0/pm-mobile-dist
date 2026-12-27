@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-27T12:49:07+00:00",
+ "generated_at": "2026-12-27T13:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160178 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160178 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160178",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160178:2026-12-27T13:19"
+  },
+  {
+   "ts": "2026-12-27T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160177 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160177 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in NASA Trick 25.1.1/25.2.0. This vulnerability affects the f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160177",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160177:2026-12-27T13:19"
+  },
   {
    "ts": "2026-12-27T12:49:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159221",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159221:2026-12-27T03:49"
-  },
-  {
-   "ts": "2026-12-27T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160452 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160452 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerabil",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160452",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160452:2026-12-27T03:49"
-  },
-  {
-   "ts": "2026-12-27T03:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160449 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-160449 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in rest",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160449",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160449:2026-12-27T03:49"
   }
  ]
 }
