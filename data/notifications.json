@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-27T14:49:07+00:00",
+ "generated_at": "2026-12-27T15:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T15:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160185 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-160185 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160185",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160185:2026-12-27T15:19"
+  },
   {
    "ts": "2026-12-27T14:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152549",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152549:2026-12-27T08:19"
-  },
-  {
-   "ts": "2026-12-27T08:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160157 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160157 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e29",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160157",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160157:2026-12-27T08:19"
   }
  ]
 }
