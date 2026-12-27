@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-27T03:49:07+00:00",
+ "generated_at": "2026-12-27T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T04:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160145 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160145 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in doramart DoraCMS up to 1.1.1. This impacts the function up",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160145",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160145:2026-12-27T04:19"
+  },
   {
    "ts": "2026-12-27T03:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156695",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156695:2026-12-26T16:49"
-  },
-  {
-   "ts": "2026-12-26T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156694 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-156694 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - PHP code injection through element values in the QuickMode for",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156694",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156694:2026-12-26T16:49"
   }
  ]
 }
