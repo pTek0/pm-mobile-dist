@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-27T06:19:07+00:00",
+ "generated_at": "2026-12-27T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T06:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160152 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160152 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in lsgwr spring-boot-online-exam up to 0.9. Affected by ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160152",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160152:2026-12-27T06:49"
+  },
   {
    "ts": "2026-12-27T05:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160329",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160329:2026-12-26T18:19"
-  },
-  {
-   "ts": "2026-12-26T17:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156691 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-156691 📢 Source: Joomla 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filt",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156691",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156691:2026-12-26T17:49"
   }
  ]
 }
