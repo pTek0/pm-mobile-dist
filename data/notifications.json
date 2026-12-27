@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-27T08:19:07+00:00",
+ "generated_at": "2026-12-27T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160160 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160160 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160160",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160160:2026-12-27T08:49"
+  },
+  {
+   "ts": "2026-12-27T08:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160159 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160159 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160159",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160159:2026-12-27T08:49"
+  },
   {
    "ts": "2026-12-27T08:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160421",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160421:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160420 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160420 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True SoapyRemote before 0.5.5 contains an integer underflow vulnerability in the SoapyStreamE",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160420",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160420:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160417 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-160417 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verifi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160417",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160417:2026-12-26T21:49"
   }
  ]
 }
