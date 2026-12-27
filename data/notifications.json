@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-27T07:49:07+00:00",
+ "generated_at": "2026-12-27T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160158 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160158 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in Caoyongqi912 case_auto_hub up to 561ea0f9fbed47108ba7191e799085",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160158",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160158:2026-12-27T08:19"
+  },
+  {
+   "ts": "2026-12-27T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159667 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159667 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159667",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159667:2026-12-27T08:19"
+  },
+  {
+   "ts": "2026-12-27T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152549 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-152549 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152549",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152549:2026-12-27T08:19"
+  },
+  {
+   "ts": "2026-12-27T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160157 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160157 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e29",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160157",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160157:2026-12-27T08:19"
+  },
   {
    "ts": "2026-12-27T07:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160417",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160417:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160415 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-160415 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Volumio before 4.264 contains an OS command injection vulnerability that allows unau",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160415",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160415:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160414 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-160414 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows u",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160414",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160414:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160413 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-160413 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Spug 4.0.0 through 4.1.2 contains a path traversal vulnerability in handle_data_upload()",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160413",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160413:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160412 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-160412 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Kan before 0.9.0 contains an authorization bypass vulnerability that allows workspace me",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160412",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160412:2026-12-26T21:49"
   }
  ]
 }
