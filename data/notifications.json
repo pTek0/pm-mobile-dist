@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-27T08:49:07+00:00",
+ "generated_at": "2026-12-27T09:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159405 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159405 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159405",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159405:2026-12-27T09:19"
+  },
+  {
+   "ts": "2026-12-27T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160162 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160162 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca003",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160162",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160162:2026-12-27T09:19"
+  },
+  {
+   "ts": "2026-12-27T09:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160161 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-160161 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160161",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160161:2026-12-27T09:19"
+  },
   {
    "ts": "2026-12-27T08:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160392",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160392:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160391 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160391 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False asdf before 0.20.3 contains a path traversal vulnerability in toolversions.FormatForFS(",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160391",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160391:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160390 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-160390 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True APITable before 1.14.0-beta.1 contains a server-side request forgery vulnerability in th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160390",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160390:2026-12-26T21:49"
-  },
-  {
-   "ts": "2026-12-26T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160421 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160421 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True SoapyRemote before 0.5.5 contains a divide by zero vulnerability in the SoapyStreamEndpo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160421",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160421:2026-12-26T21:49"
   }
  ]
 }
