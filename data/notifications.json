@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-27T03:19:07+00:00",
+ "generated_at": "2026-12-27T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-27T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159221 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-159221 📢 Source: mitre 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159221",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159221:2026-12-27T03:49"
+  },
+  {
+   "ts": "2026-12-27T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160452 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160452 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerabil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160452",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160452:2026-12-27T03:49"
+  },
+  {
+   "ts": "2026-12-27T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160449 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-160449 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in rest",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160449",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160449:2026-12-27T03:49"
+  },
+  {
+   "ts": "2026-12-27T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160446 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160446 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerabil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160446",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160446:2026-12-27T03:49"
+  },
+  {
+   "ts": "2026-12-27T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160445 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160445 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.L",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160445",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160445:2026-12-27T03:49"
+  },
   {
    "ts": "2026-12-27T01:19:06+00:00",
    "level": "general",
@@ -451,56 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156694",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156694:2026-12-26T16:49"
-  },
-  {
-   "ts": "2026-12-26T16:49:08+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-155702 (CVSS 7.2)",
-   "body": "🚨 CVE-2026-155702 📢 Source: Joomla 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - stackideas.com - Arbitrary file deletion through the profile avatar in E",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155702",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155702:2026-12-26T16:49"
-  },
-  {
-   "ts": "2026-12-26T15:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160078 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160078 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was found in Lautaro Angelico WebEngine CMS up to 1.2.7. This vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160078",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160078:2026-12-26T15:49"
-  },
-  {
-   "ts": "2026-12-26T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160225 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-160225 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False NDlib 6.0.0 through 6.0.1 contains a code injection vulnerability in _safe_eval() that ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160225",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160225:2026-12-26T13:49"
-  },
-  {
-   "ts": "2026-12-26T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160224 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-160224 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False AeroSandbox before 4.3.0 contains a deserialization of untrusted data vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160224",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160224:2026-12-26T13:49"
-  },
-  {
-   "ts": "2026-12-26T13:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160222 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-160222 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160222",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160222:2026-12-26T13:49"
   }
  ]
 }
