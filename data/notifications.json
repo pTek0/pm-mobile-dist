@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-28T00:19:09+00:00",
+ "generated_at": "2026-12-28T00:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T00:49:07+00:00",
+   "level": "general",
+   "category": "project",
+   "title": "프로젝트 갱신: finance",
+   "body": "**🔴 2026-12-28 주간 — 관측 공백 약 10일 후 부분 재개**: 12-16 이후 관측 정지(12-17~12-26 추정, 28일 창 18/28=64%) → NAS 재기동(12-27 17:10) 후 코인 D",
+   "link": "",
+   "source": "PROJECTS.md",
+   "id": "project:프로젝트 갱신: finance:2026-12-28T00:49"
+  },
+  {
+   "ts": "2026-12-28T00:49:07+00:00",
+   "level": "general",
+   "category": "project",
+   "title": "프로젝트 갱신: learning",
+   "body": "**★ 2026-12-26 — L7 EDU-SIEM(Wazuh 4.14.12) 선행 구축 완료**([완료 기록 B-SIEM](learning/subjects/infosec-engineer-lab/구축계획-호스트배치.",
+   "link": "",
+   "source": "PROJECTS.md",
+   "id": "project:프로젝트 갱신: learning:2026-12-28T00:49"
+  },
   {
    "ts": "2026-12-28T00:19:08+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160183",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160183:2026-12-27T14:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160567 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-160567 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerabili",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160567",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160567:2026-12-27T13:49"
-  },
-  {
-   "ts": "2026-12-27T13:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160562 (CVSS 8.4)",
-   "body": "🚨 CVE-2026-160562 📢 Source: VulnCheck 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: False SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability that allows a",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160562",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160562:2026-12-27T13:49"
   }
  ]
 }
