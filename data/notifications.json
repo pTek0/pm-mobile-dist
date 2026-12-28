@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-28T03:19:07+00:00",
+ "generated_at": "2026-12-28T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160688 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160688 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Geode Server (geode-sdk/server) 0.56.0 before 0.61.4 re-downloads mod files from their origi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160688",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160688:2026-12-28T03:49"
+  },
+  {
+   "ts": "2026-12-28T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158844 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-158844 📢 Source: jpcert 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158844",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158844:2026-12-28T03:49"
+  },
+  {
+   "ts": "2026-12-28T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160687 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-160687 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160687",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160687:2026-12-28T03:49"
+  },
   {
    "ts": "2026-12-28T02:49:07+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160625",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160625:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160624 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160624 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 b",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160624",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160624:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] I spent 4 days trying to fake a human mouse",
-   "body": "Hacker News · 점수 318",
-   "link": "https://sylvestre.dev/blog/human-mouse-movement",
-   "source": "Hacker News",
-   "id": "community:https://sylvestre.dev/blog/human-mouse-movement:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Tinyapps.org: catalog of <1.44MB software for Windows and Ma",
-   "body": "Hacker News · 점수 283",
-   "link": "https://tinyapps.org/",
-   "source": "Hacker News",
-   "id": "community:https://tinyapps.org/:2026-12-27T23:49"
   }
  ]
 }
