@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T17:49:08+00:00",
+ "generated_at": "2026-12-28T18:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161180 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-161180 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161180",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161180:2026-12-28T18:19"
+  },
+  {
+   "ts": "2026-12-28T18:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161178 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-161178 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Arkeep is a self-hosted backup management tool for multiple servers built on Restic a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161178",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161178:2026-12-28T18:19"
+  },
+  {
+   "ts": "2026-12-28T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161183 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-161183 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Tapflow is a self-hosted platform for streaming iOS and Android simulators. Prior to 0.27",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161183",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161183:2026-12-28T18:19"
+  },
+  {
+   "ts": "2026-12-28T18:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161184 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-161184 📢 Source: mitre 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middl",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161184",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161184:2026-12-28T18:19"
+  },
   {
    "ts": "2026-12-28T17:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
    "source": "Hacker News",
    "id": "community:https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/:2026-12-28T11:19"
-  },
-  {
-   "ts": "2026-12-28T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Anthropic engineer: \"Claude should be allowed to kill in som",
-   "body": "Hacker News · 점수 427",
-   "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "source": "Hacker News",
-   "id": "community:https://twitter.com/nicodalporto/status/2137242152950452287:2026-12-28T11:19"
-  },
-  {
-   "ts": "2026-12-28T08:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152831 (CVSS 7.8)",
-   "body": "🚨 CVE-2026-152831 📢 Source: GitLab 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False The Export Objects dialog \"Preview\" feature could execute code in 5.0.0 and 4.6.0 to 4.6.1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152831",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152831:2026-12-28T08:49"
-  },
-  {
-   "ts": "2026-12-28T07:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160603 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-160603 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160603",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160603:2026-12-28T07:19"
-  },
-  {
-   "ts": "2026-12-28T06:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160600 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160600 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in OpenBMB ChatDev 0.1.0. Affected by this vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160600",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160600:2026-12-28T06:19"
   }
  ]
 }
