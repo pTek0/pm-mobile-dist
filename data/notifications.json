@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T16:49:08+00:00",
+ "generated_at": "2026-12-28T17:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160941 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160941 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True ToolJet through 4.0.18-lts contains an incorrect authorization vulnerability in defineAp",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160941",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160941:2026-12-28T17:19"
+  },
+  {
+   "ts": "2026-12-28T17:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160913 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-160913 📢 Source: GitLab 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True Improper link resolution before file access ('link following') in RdiffRepo.fstat() in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160913",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160913:2026-12-28T17:19"
+  },
+  {
+   "ts": "2026-12-28T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159707 (CVSS 8.4)",
+   "body": "🚨 CVE-2026-159707 📢 Source: Joomla 💣 CVSS Score: 8.4 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - astroidframe.work - Stored XSS through the banner and menu options of me",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159707",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159707:2026-12-28T17:19"
+  },
+  {
+   "ts": "2026-12-28T17:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159083 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-159083 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159083",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159083:2026-12-28T17:19"
+  },
   {
    "ts": "2026-12-28T16:19:07+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160694",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160694:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137693 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-137693 📢 Source: jpcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds writ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137693",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137693:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-137692 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-137692 📢 Source: jpcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137692",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137692:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-86559 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-86559 📢 Source: zte 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof ce",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86559",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-86559:2026-12-28T04:19"
-  },
-  {
-   "ts": "2026-12-28T04:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160692 (CVSS 9.0)",
-   "body": "🚨 CVE-2026-160692 📢 Source: mitre 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160692",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160692:2026-12-28T04:19"
   }
  ]
 }
