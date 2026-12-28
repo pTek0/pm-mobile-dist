@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-28T17:19:08+00:00",
+ "generated_at": "2026-12-28T17:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161176 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-161176 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Tapflow is a self-hosted platform for streaming iOS and Android simulators. Prior to 0.33",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161176",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161176:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161175 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-161175 📢 Source: GitHub_M 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True python-arango-async is the official asynchronous Python driver for ArangoDB. From 0.0.1 u",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161175",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161175:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161174 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-161174 📢 Source: GitHub_M 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True InvenTree is an Open Source Inventory Management System. Prior to 1.5.3, the generic meta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161174",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161174:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152001 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-152001 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Veraison Services is a set of attestation verification services based on Veraison compone",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152001",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152001:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161167 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-161167 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True MantisBT is an open source bug tracker. Prior to 2.29.0, the file_copy_attachments() path",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161167",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161167:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161164 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-161164 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161164",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161164:2026-12-28T17:49"
+  },
+  {
+   "ts": "2026-12-28T17:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159117 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-159117 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159117",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159117:2026-12-28T17:49"
+  },
   {
    "ts": "2026-12-28T17:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160600",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160600:2026-12-28T06:19"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160697 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-160697 📢 Source: mitre 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the inst",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160697",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160697:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160696 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160696 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerVi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160696",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160696:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160695 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-160695 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160695",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160695:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-157206 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-157206 📢 Source: FSI 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157206",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157206:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157205 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-157205 📢 Source: FSI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157205",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157205:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-157204 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-157204 📢 Source: FSI 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157204",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157204:2026-12-28T04:49"
-  },
-  {
-   "ts": "2026-12-28T04:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160694 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-160694 📢 Source: mitre 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160694",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160694:2026-12-28T04:49"
   }
  ]
 }
