@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-28T12:19:08+00:00",
+ "generated_at": "2026-12-28T12:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-19242 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-19242 📢 Source: TR-CERT 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Use of Hard-coded Credentials vulnerability in Vadi Kurumsal Bilgi Sistemleri Digismart all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-19242",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-19242:2026-12-28T12:49"
+  },
+  {
+   "ts": "2026-12-28T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158931 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-158931 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - Missing authorization for direct storage access in ContentBuil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158931",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158931:2026-12-28T12:49"
+  },
+  {
+   "ts": "2026-12-28T12:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158930 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-158930 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - Missing authorization in the XLSX export in ContentBuilder NG ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158930",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158930:2026-12-28T12:49"
+  },
   {
    "ts": "2026-12-28T11:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160663",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160663:2026-12-28T01:49"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160662 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-160662 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCom",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160662",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160662:2026-12-28T01:49"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160661 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-160661 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the emai",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160661",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160661:2026-12-28T01:49"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160660 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160660 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Etherpad before 3.3.22 on Windows contains a path traversal vulnerability in sanitizeRoo",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160660",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160660:2026-12-28T01:49"
   }
  ]
 }
