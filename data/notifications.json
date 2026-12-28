@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T13:49:08+00:00",
+ "generated_at": "2026-12-28T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T14:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160819 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-160819 📢 Source: XWiki 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. Any user with view right on the page WikiMana",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160819:2026-12-28T14:19"
+  },
+  {
+   "ts": "2026-12-28T14:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157948 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-157948 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157948",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157948:2026-12-28T14:19"
+  },
+  {
+   "ts": "2026-12-28T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157926 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-157926 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - templaza.com - Add-on and template installation without Super User permi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157926",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157926:2026-12-28T14:19"
+  },
+  {
+   "ts": "2026-12-28T14:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157923 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-157923 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157923",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157923:2026-12-28T14:19"
+  },
   {
    "ts": "2026-12-28T13:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138594",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138594:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138593 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-138593 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True H323 in Pexip Infinity before 42.1 is affected by improper input validation in the signaling",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138593",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138593:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160668 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160668 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Magic before 24.5.19 contains a memory allocation with excessive size value vulnerabilit",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160668",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160668:2026-12-28T01:49"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160667 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-160667 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160667",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160667:2026-12-28T01:49"
-  },
-  {
-   "ts": "2026-12-28T01:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160666 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-160666 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Magic before 24.5.19 contains an insufficient session expiration vulnerability in the re",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160666",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160666:2026-12-28T01:49"
   }
  ]
 }
