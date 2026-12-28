@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-28T08:19:07+00:00",
+ "generated_at": "2026-12-28T08:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152831 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-152831 📢 Source: GitLab 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False The Export Objects dialog \"Preview\" feature could execute code in 5.0.0 and 4.6.0 to 4.6.1",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152831",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152831:2026-12-28T08:49"
+  },
   {
    "ts": "2026-12-28T07:19:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "",
    "source": "PROJECTS.md",
    "id": "project:프로젝트 갱신: finance:2026-12-28T00:49"
-  },
-  {
-   "ts": "2026-12-28T00:49:07+00:00",
-   "level": "general",
-   "category": "project",
-   "title": "프로젝트 갱신: learning",
-   "body": "**★ 2026-12-26 — L7 EDU-SIEM(Wazuh 4.14.12) 선행 구축 완료**([완료 기록 B-SIEM](learning/subjects/infosec-engineer-lab/구축계획-호스트배치.",
-   "link": "",
-   "source": "PROJECTS.md",
-   "id": "project:프로젝트 갱신: learning:2026-12-28T00:49"
   }
  ]
 }
