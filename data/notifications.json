@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-28T06:49:08+00:00",
+ "generated_at": "2026-12-28T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T07:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160603 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-160603 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160603",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160603:2026-12-28T07:19"
+  },
   {
    "ts": "2026-12-28T06:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "",
    "source": "PROJECTS.md",
    "id": "project:프로젝트 갱신: learning:2026-12-28T00:49"
-  },
-  {
-   "ts": "2026-12-28T00:19:08+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160465 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-160465 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160465",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160465:2026-12-28T00:19"
   }
  ]
 }
