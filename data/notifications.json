@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-28T00:49:07+00:00",
+ "generated_at": "2026-12-28T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-93906 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-93906 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True An unbound SQL query in XWiki Task Manager Application before 3.11.0 allows remote attackers ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-93906",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-93906:2026-12-28T01:19"
+  },
   {
    "ts": "2026-12-28T00:49:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160184",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160184:2026-12-27T14:49"
-  },
-  {
-   "ts": "2026-12-27T14:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160183 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-160183 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in StacklokLabs model-context-shell up to 0.0.8. Affected is ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160183",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160183:2026-12-27T14:49"
   }
  ]
 }
