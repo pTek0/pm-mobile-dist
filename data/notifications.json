@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T14:49:08+00:00",
+ "generated_at": "2026-12-28T15:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T15:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-140889 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-140889 📢 Source: HCL 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presenta",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140889",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140889:2026-12-28T15:19"
+  },
+  {
+   "ts": "2026-12-28T15:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-140888 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-140888 📢 Source: HCL 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Insufficient encryption controls in HCL Digital Experience Compose could enable user imperso",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-140888",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-140888:2026-12-28T15:19"
+  },
+  {
+   "ts": "2026-12-28T15:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-145723 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-145723 📢 Source: OCD 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiv",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145723",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145723:2026-12-28T15:19"
+  },
+  {
+   "ts": "2026-12-28T15:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-145722 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-145722 📢 Source: OCD 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-145722",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145722:2026-12-28T15:19"
+  },
   {
    "ts": "2026-12-28T14:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145753",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-145753:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T02:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-138599 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-138599 📢 Source: mitre 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that all",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138599",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138599:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138598 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-138598 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Pexip Infinity 36.x through 41.x before 41.2, plus 42.0, is affected by improper access cont",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138598",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138598:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138597 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-138597 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Pexip Infinity before 41.2, plus 42.0, is affected by improper access control that allows an",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138597",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138597:2026-12-28T02:19"
-  },
-  {
-   "ts": "2026-12-28T02:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-138596 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-138596 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation in the media",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138596",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138596:2026-12-28T02:19"
   }
  ]
 }
