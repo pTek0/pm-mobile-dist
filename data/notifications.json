@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T02:19:07+00:00",
+ "generated_at": "2026-12-28T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T02:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160487 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-160487 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160487",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160487:2026-12-28T02:49"
+  },
+  {
+   "ts": "2026-12-28T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138592 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-138592 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True SIP in Pexip Infinity before 42.1 is affected by improper input validation in the signaling ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138592",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138592:2026-12-28T02:49"
+  },
+  {
+   "ts": "2026-12-28T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138589 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-138589 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Pexip Infinity before 42.1 is affected by improper input validation in the signaling impleme",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138589",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138589:2026-12-28T02:49"
+  },
+  {
+   "ts": "2026-12-28T02:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-138588 (CVSS 7.8)",
+   "body": "🚨 CVE-2026-138588 📢 Source: mitre 💣 CVSS Score: 7.8 (HIGH) 📡 Remotely Exploitable: False Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation (for an int",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-138588",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-138588:2026-12-28T02:49"
+  },
   {
    "ts": "2026-12-28T02:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://tinyapps.org/",
    "source": "Hacker News",
    "id": "community:https://tinyapps.org/:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Just got a burst of meme ideas so here's another one, I'm ti",
-   "body": "Lemmy · programming.dev · 점수 118",
-   "link": "https://lemmy.world/pictrs/image/d029d7f1-01d9-4b9c-beb2-f020f7aa76e6.jpeg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.world/pictrs/image/d029d7f1-01d9-4b9c-beb2-f020f7aa76e6.jpeg:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Microsoft used Claude to rebuild a built-in Windows 11 app a",
-   "body": "Lemmy · technology · 점수 96",
-   "link": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Asahi Linux Progress Report: Linux 7.4",
-   "body": "Lobsters · 점수 70",
-   "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "source": "Lobsters",
-   "id": "community:https://asahilinux.org/2026/12/progress-report-7-4/:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160325 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-160325 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the functio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160325",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160325:2026-12-27T23:19"
   }
  ]
 }
