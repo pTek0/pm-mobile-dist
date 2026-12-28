@@ -1,7 +1,97 @@
 {
- "generated_at": "2026-12-28T04:19:07+00:00",
+ "generated_at": "2026-12-28T04:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160697 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-160697 📢 Source: mitre 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the inst",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160697",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160697:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160696 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-160696 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerVi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160696",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160696:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160695 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160695 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160695",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160695:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-157206 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-157206 📢 Source: FSI 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157206",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157206:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157205 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-157205 📢 Source: FSI 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157205",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157205:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-157204 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-157204 📢 Source: FSI 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: False Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-157204",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-157204:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160694 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-160694 📢 Source: mitre 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160694",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160694:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137693 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-137693 📢 Source: jpcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds writ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137693",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137693:2026-12-28T04:49"
+  },
+  {
+   "ts": "2026-12-28T04:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-137692 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-137692 📢 Source: jpcert 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-137692",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-137692:2026-12-28T04:49"
+  },
   {
    "ts": "2026-12-28T04:19:07+00:00",
    "level": "general",
@@ -411,96 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160464",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160464:2026-12-28T00:19"
-  },
-  {
-   "ts": "2026-12-28T00:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] The best tech of 2026 wasn't the stuff companies wanted me t",
-   "body": "Lemmy · technology · 점수 64",
-   "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-   "source": "Lemmy · technology",
-   "id": "community:https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/:2026-12-28T00:19"
-  },
-  {
-   "ts": "2026-12-28T00:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Sam Altman Is Adding Prepper Amenities to His House",
-   "body": "Lemmy · technology · 점수 62",
-   "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html?unlocked_article_code=1.bFE.pVXn.aR4jntaxetjD",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html?unlocked_article_code=1.bFE.pVXn.aR4jntaxetjD:2026-12-28T00:19"
-  },
-  {
-   "ts": "2026-12-28T00:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Managers, here's why you should still hire human engineers",
-   "body": "Lemmy · programming.dev · 점수 55",
-   "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/:2026-12-28T00:19"
-  },
-  {
-   "ts": "2026-12-28T00:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Microsoft Says the New Windows 11 Photos Gallery Was Mostly ",
-   "body": "Lemmy · technology · 점수 52",
-   "link": "https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai:2026-12-28T00:19"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-55800 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-55800 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:Replica",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-55800",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-55800:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160636 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160636 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160636",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160636:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160635 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-160635 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_user",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160635",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160635:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160634 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160634 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pH7Builder before 18.2.0 contains an improper signature verification vulnerability in Tw",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160634",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160634:2026-12-27T23:49"
-  },
-  {
-   "ts": "2026-12-27T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160630 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-160630 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160630",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160630:2026-12-27T23:49"
   }
  ]
 }
