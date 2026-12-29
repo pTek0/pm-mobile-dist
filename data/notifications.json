@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-29T01:19:07+00:00",
+ "generated_at": "2026-12-29T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161350 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-161350 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-v",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161350",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161350:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161349 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-161349 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cua before 0.36.3 contains a command injection vulnerability in rootfs::build_ext4() tha",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161349",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161349:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161348 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-161348 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Unmark 2020.1 before 2026.2 contains an authorization bypass vulnerability in Marks::edi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161348",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161348:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161347 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-161347 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::ge",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161347",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161347:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161346 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-161346 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Namingo Registrar before 1.2.12 contains a missing release of resource vulnerability in ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161346",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161346:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161344 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-161344 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161344",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161344:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161340 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-161340 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Twenty before 2.38.0 contains a privilege escalation vulnerability in ApiKeyResolver tha",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161340",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161340:2026-12-29T01:49"
+  },
+  {
+   "ts": "2026-12-29T01:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161333 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-161333 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability be",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161333",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161333:2026-12-29T01:49"
+  },
   {
    "ts": "2026-12-29T00:49:08+00:00",
    "level": "general",
@@ -421,86 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161273",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161273:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161269 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-161269 📢 Source: GitHub_M 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. From",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161269",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161269:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161268 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-161268 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. Prio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161268",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161268:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160778 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-160778 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing aut",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160778",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160778:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-160777 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-160777 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentica",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160777",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160777:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161262 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-161262 📢 Source: GitHub_M 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. From",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161262",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161262:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161211 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-161211 📢 Source: GitHub_M 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161211",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161211:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161185 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161185 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealth",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161185",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161185:2026-12-28T21:49"
-  },
-  {
-   "ts": "2026-12-28T21:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161203 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-161203 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161203",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161203:2026-12-28T21:19"
   }
  ]
 }
