@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-29T19:49:07+00:00",
+ "generated_at": "2026-12-29T20:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160797 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-160797 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Simple Client Dashboard (WordPress plugin webmaster-user-role) through 2.1.7.30 contains",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160797",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160797:2026-12-29T20:19"
+  },
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126506 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-126506 📢 Source: TPLink 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True The Omada Controller contains a cryptographic vulnerability in its internal cluster communi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126506",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126506:2026-12-29T20:19"
+  },
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126505 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-126505 📢 Source: TPLink 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True The Omada Controller contains a sensitive information exposure vulnerability that causes se",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126505",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126505:2026-12-29T20:19"
+  },
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-126504 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-126504 📢 Source: TPLink 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The Omada Controller contains a missing authentication vulnerability in its internal cluste",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126504",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126504:2026-12-29T20:19"
+  },
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-126502 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-126502 📢 Source: TPLink 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True The Omada Controller contains an arbitrary code execution vulnerability in its internal",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126502",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-126502:2026-12-29T20:19"
+  },
+  {
+   "ts": "2026-12-29T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161296 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-161296 📢 Source: cisa-cg 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) dis",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161296",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161296:2026-12-29T20:19"
+  },
   {
    "ts": "2026-12-29T19:49:06+00:00",
    "level": "important",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161866",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161866:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161865 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-161865 📢 Source: AISLE 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False FFmpeg 0.11 through 9.1 contains a heap out-of-bounds read and write vulnerability in the Y",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161865",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161865:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-113591 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-113591 📢 Source: CERT-PL 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True REDCap is missing authorization checks in its break-the-glass (GlassBreaker) functionality",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113591",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113591:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-113590 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-113590 📢 Source: CERT-PL 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True REDCap is vulnerable to SQL injection in the MyCap announcement editing feature. A POST pa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113590",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113590:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-113588 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-113588 📢 Source: CERT-PL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True REDCap enables Authentication Bypass in the super-user privilege check. An undefined S",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113588",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113588:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-113586 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-113586 📢 Source: CERT-PL 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True REDCap improperly controls modification of dynamically-determined object attributes in the",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-113586",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-113586:2026-12-29T12:49"
-  },
-  {
-   "ts": "2026-12-29T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] 61 Brand New Polymarket Wallets Bet on a US Strike on Cuba E",
-   "body": "Lemmy · technology · 점수 53",
-   "link": "https://www.betint.net/p/61-brand-new-polymarket-wallets-bet",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.betint.net/p/61-brand-new-polymarket-wallets-bet:2026-12-29T12:19"
   }
  ]
 }
