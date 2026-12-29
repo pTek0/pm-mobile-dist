@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T09:19:07+00:00",
+ "generated_at": "2026-12-29T09:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T09:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161483 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-161483 📢 Source: XWiki 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. A vulnerability allows an attacker with edit righ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161483",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161483:2026-12-29T09:49"
+  },
   {
    "ts": "2026-12-29T09:19:06+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160790",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160790:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158422 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-158422 📢 Source: TPLink 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configur",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158422",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158422:2026-12-28T22:49"
   }
  ]
 }
