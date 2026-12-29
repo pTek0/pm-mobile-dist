@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-29T08:49:07+00:00",
+ "generated_at": "2026-12-29T09:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T09:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161469 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-161469 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic K",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161469",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161469:2026-12-29T09:19"
+  },
+  {
+   "ts": "2026-12-29T09:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161468 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-161468 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a SQL Injection vulnerability. Unauthen",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161468",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161468:2026-12-29T09:19"
+  },
+  {
+   "ts": "2026-12-29T09:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161467 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-161467 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a Sensitive Data Exposure vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161467",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161467:2026-12-29T09:19"
+  },
   {
    "ts": "2026-12-29T08:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158422",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158422:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161288 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-161288 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161288",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161288:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161287 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-161287 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161287",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161287:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161286 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-161286 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161286",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161286:2026-12-28T22:19"
   }
  ]
 }
