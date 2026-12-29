@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T10:19:07+00:00",
+ "generated_at": "2026-12-29T10:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T10:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161494 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-161494 📢 Source: XWiki 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Conne",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161494",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161494:2026-12-29T10:49"
+  },
   {
    "ts": "2026-12-29T10:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161291",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161291:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161290 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-161290 📢 Source: GitHub_M 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True Forge, also called node-forge, is a native implementation of Transport Layer Security in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161290",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161290:2026-12-28T22:49"
   }
  ]
 }
