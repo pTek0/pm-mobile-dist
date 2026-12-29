@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T07:49:07+00:00",
+ "generated_at": "2026-12-29T08:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T08:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159840 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-159840 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159840",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159840:2026-12-29T08:19"
+  },
   {
    "ts": "2026-12-29T05:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161284",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161284:2026-12-28T22:19"
-  },
-  {
-   "ts": "2026-12-28T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158185 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-158185 📢 Source: TPLink 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False A path traversal vulnerability exists in the ISP profile upgrade function of Deco X50-5G v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158185",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158185:2026-12-28T22:19"
   }
  ]
 }
