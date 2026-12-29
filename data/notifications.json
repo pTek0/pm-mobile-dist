@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-29T04:49:07+00:00",
+ "generated_at": "2026-12-29T05:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T05:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161409 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-161409 📢 Source: mitre 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161409",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161409:2026-12-29T05:19"
+  },
+  {
+   "ts": "2026-12-29T05:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161408 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-161408 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on sh",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161408",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161408:2026-12-29T05:19"
+  },
   {
    "ts": "2026-12-29T04:19:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158185",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158185:2026-12-28T22:19"
-  },
-  {
-   "ts": "2026-12-28T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161278 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-161278 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161278",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161278:2026-12-28T22:19"
-  },
-  {
-   "ts": "2026-12-28T22:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161277 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-161277 📢 Source: GitHub_M 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161277",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161277:2026-12-28T22:19"
   }
  ]
 }
