@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-29T14:19:08+00:00",
+ "generated_at": "2026-12-29T14:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160368 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-160368 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extensio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160368",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160368:2026-12-29T14:49"
+  },
+  {
+   "ts": "2026-12-29T14:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161909 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-161909 📢 Source: XWiki 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki. It is not",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161909",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161909:2026-12-29T14:49"
+  },
+  {
+   "ts": "2026-12-29T14:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160370 (CVSS 9.0)",
+   "body": "🚨 CVE-2026-160370 📢 Source: Joomla 💣 CVSS Score: 9 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in Joo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160370",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160370:2026-12-29T14:49"
+  },
   {
    "ts": "2026-12-29T14:19:07+00:00",
    "level": "important",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159411",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159411:2026-12-29T08:49"
-  },
-  {
-   "ts": "2026-12-29T08:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159840 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-159840 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159840",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159840:2026-12-29T08:19"
-  },
-  {
-   "ts": "2026-12-29T05:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161409 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161409 📢 Source: mitre 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161409",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161409:2026-12-29T05:19"
-  },
-  {
-   "ts": "2026-12-29T05:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161408 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-161408 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on sh",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161408",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161408:2026-12-29T05:19"
   }
  ]
 }
