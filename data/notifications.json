@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T12:49:07+00:00",
+ "generated_at": "2026-12-29T13:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T13:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-133670 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-133670 📢 Source: CERT-PL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Windu CMS generates security-sensitive values using a predictable pseudo-random number",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-133670",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-133670:2026-12-29T13:19"
+  },
   {
    "ts": "2026-12-29T12:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
    "source": "Lobsters",
    "id": "community:https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html:2026-12-29T00:49"
-  },
-  {
-   "ts": "2026-12-29T00:49:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Crashes on a Louisiana road have grown by 3,000% since Meta ",
-   "body": "Lemmy · technology · 점수 62",
-   "link": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone:2026-12-29T00:49"
   }
  ]
 }
