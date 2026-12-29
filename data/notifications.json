@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T22:19:07+00:00",
+ "generated_at": "2026-12-29T22:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T22:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161531 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-161531 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161531",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161531:2026-12-29T22:49"
+  },
   {
    "ts": "2026-12-29T22:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160796",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160796:2026-12-29T18:49"
-  },
-  {
-   "ts": "2026-12-29T18:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160795 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160795 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True SOPE through 5.12.14, the application server framework used by SOGo, contains a path tra",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160795",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160795:2026-12-29T18:49"
   }
  ]
 }
