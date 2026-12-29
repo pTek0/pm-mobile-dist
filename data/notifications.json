@@ -1,7 +1,97 @@
 {
- "generated_at": "2026-12-29T16:49:07+00:00",
+ "generated_at": "2026-12-29T17:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162005 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162005 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pygeoapi before 0.25.0 contains an sql injection vulnerability in OGRProvider.query() th",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162005",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162005:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162003 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-162003 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162003",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162003:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162000 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-162000 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True upload-server-1 through 3.0.0 contains a missing authentication vulnerability in bac",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162000",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162000:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161996 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-161996 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.5 contains a privilege escalation vulnerability that allows VIEWER-",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161996",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161996:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161995 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-161995 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.5 contains an authorization bypass vulnerability in ProjectInboxSer",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161995",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161995:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155583 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-155583 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155583",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155583:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-155580 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-155580 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155580",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155580:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-156698 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-156698 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated arbitrary file deletion in fileupload ele",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156698",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156698:2026-12-29T17:19"
+  },
+  {
+   "ts": "2026-12-29T17:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-141967 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-141967 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Reflected XSS via unescaped request parameter in form out",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141967",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141967:2026-12-29T17:19"
+  },
   {
    "ts": "2026-12-29T16:19:06+00:00",
    "level": "general",
@@ -411,96 +501,6 @@
    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
    "source": "Hacker News",
    "id": "community:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer:2026-12-29T11:19"
-  },
-  {
-   "ts": "2026-12-29T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] What will enter the public domain in 2027?",
-   "body": "Hacker News · 점수 473",
-   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "source": "Hacker News",
-   "id": "community:https://publicdomainreview.org/features/entering-the-public-domain/2027/:2026-12-29T11:19"
-  },
-  {
-   "ts": "2026-12-29T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] OpenRouter for Uncensored Models",
-   "body": "Hacker News · 점수 348",
-   "link": "https://openuncensored.com",
-   "source": "Hacker News",
-   "id": "community:https://openuncensored.com:2026-12-29T11:19"
-  },
-  {
-   "ts": "2026-12-29T11:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Laptop Apocalypse [heyokyay]",
-   "body": "Lemmy · programming.dev · 점수 206",
-   "link": "https://feddit.org/pictrs/image/92ab6e64-83de-4226-862a-c791c84d5b88.jpeg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://feddit.org/pictrs/image/92ab6e64-83de-4226-862a-c791c84d5b88.jpeg:2026-12-29T11:19"
-  },
-  {
-   "ts": "2026-12-29T10:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161494 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161494 📢 Source: XWiki 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Conne",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161494",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161494:2026-12-29T10:49"
-  },
-  {
-   "ts": "2026-12-29T10:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159708 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-159708 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - Access restrictions bypass through helper controllers in Conte",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159708",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159708:2026-12-29T10:19"
-  },
-  {
-   "ts": "2026-12-29T09:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161483 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-161483 📢 Source: XWiki 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. A vulnerability allows an attacker with edit righ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161483",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161483:2026-12-29T09:49"
-  },
-  {
-   "ts": "2026-12-29T09:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161469 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-161469 📢 Source: twcert 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic K",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161469",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161469:2026-12-29T09:19"
-  },
-  {
-   "ts": "2026-12-29T09:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161468 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-161468 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a SQL Injection vulnerability. Unauthen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161468",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161468:2026-12-29T09:19"
-  },
-  {
-   "ts": "2026-12-29T09:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161467 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-161467 📢 Source: twcert 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True The MeetingHub developed by HAMASTAR Technology has a Sensitive Data Exposure vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161467",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161467:2026-12-29T09:19"
   }
  ]
 }
