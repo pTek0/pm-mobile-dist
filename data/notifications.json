@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T15:49:08+00:00",
+ "generated_at": "2026-12-29T16:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T16:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161962 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-161962 📢 Source: GitHub_M 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161962",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161962:2026-12-29T16:19"
+  },
   {
    "ts": "2026-12-29T14:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161467",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161467:2026-12-29T09:19"
-  },
-  {
-   "ts": "2026-12-29T08:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159411 (CVSS 8.0)",
-   "body": "🚨 CVE-2026-159411 📢 Source: Patchstack 💣 CVSS Score: 8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in WP User Manager WP User Manager wp-use",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159411",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159411:2026-12-29T08:49"
   }
  ]
 }
