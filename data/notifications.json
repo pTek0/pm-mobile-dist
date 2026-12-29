@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-29T19:19:07+00:00",
+ "generated_at": "2026-12-29T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T19:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161295 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-161295 📢 Source: cisa-cg 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM)",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161295",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161295:2026-12-29T19:49"
+  },
+  {
+   "ts": "2026-12-29T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-58117 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-58117 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in port-based ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-58117",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-58117:2026-12-29T19:49"
+  },
+  {
+   "ts": "2026-12-29T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-56108 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-56108 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the fping_l",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-56108",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-56108:2026-12-29T19:49"
+  },
+  {
+   "ts": "2026-12-29T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-54392 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-54392 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the SMS not",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-54392",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-54392:2026-12-29T19:49"
+  },
   {
    "ts": "2026-12-29T19:19:06+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://www.betint.net/p/61-brand-new-polymarket-wallets-bet",
    "source": "Lemmy · technology",
    "id": "community:https://www.betint.net/p/61-brand-new-polymarket-wallets-bet:2026-12-29T12:19"
-  },
-  {
-   "ts": "2026-12-29T12:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Why you can't just run a newer OS on your phone (or: Device ",
-   "body": "Lobsters · 점수 51",
-   "link": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
-   "source": "Lobsters",
-   "id": "community:https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/:2026-12-29T12:19"
-  },
-  {
-   "ts": "2026-12-29T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161562 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-161562 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False ModelScope through 1.40.3 contains an unsafe deserialization vulnerability in the MTCNN",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161562",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161562:2026-12-29T11:49"
-  },
-  {
-   "ts": "2026-12-29T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161559 (CVSS 7.3)",
-   "body": "🚨 CVE-2026-161559 📢 Source: VulnCheck 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: False godot-mcp through 0.1.1 contains an unsafe reflection vulnerability in godot_operations",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161559",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161559:2026-12-29T11:49"
-  },
-  {
-   "ts": "2026-12-29T11:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161558 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-161558 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Gmail-MCP-Server 1.1.10 through 1.1.11 contains a path traversal vulnerability in the do",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161558",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161558:2026-12-29T11:49"
   }
  ]
 }
