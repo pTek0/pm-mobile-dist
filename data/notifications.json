@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-28T23:49:07+00:00",
+ "generated_at": "2026-12-29T00:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147839 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-147839 📢 Source: rapid7 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147839",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147839:2026-12-29T00:19"
+  },
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "body": "Hacker News · 점수 258",
+   "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "source": "Hacker News",
+   "id": "community:https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/:2026-12-29T00:19"
+  },
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Microsoft CEO admits he's not convinced AI is improving peop",
+   "body": "Lemmy · technology · 점수 188",
+   "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off:2026-12-29T00:19"
+  },
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Singapore becomes first country to charge Megaspeed in Nvidi",
+   "body": "Lemmy · technology · 점수 158",
+   "link": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.bbc.com/news/articles/c6wyy9080x2mo:2026-12-29T00:19"
+  },
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] It Turns Out That Story About OpenAI's Agents Going Rogue an",
+   "body": "Lemmy · technology · 점수 114",
+   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "Lemmy · technology",
+   "id": "community:https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna:2026-12-29T00:19"
+  },
+  {
+   "ts": "2026-12-29T00:19:06+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] CS S",
+   "body": "Lemmy · programming.dev · 점수 79",
+   "link": "https://lemmy.zip/api/v3/image_proxy?url=https%3A%2F%2Flemmy.world%2Fpictrs%2Fimage%2Fec69f5ac-f3a2-4595-a98f-f8264d016eec.jpeg",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://lemmy.zip/api/v3/image_proxy?url=https%3A%2F%2Flemmy.world%2Fpictrs%2Fimage%2Fec69f5ac-f3a2-4595-a98f-f8264d016eec.jpeg:2026-12-29T00:19"
+  },
   {
    "ts": "2026-12-28T23:49:06+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-120030",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120030:2026-12-28T20:19"
-  },
-  {
-   "ts": "2026-12-28T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120029 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-120029 📢 Source: zephyr 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: False The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c checks only t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120029",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120029:2026-12-28T20:19"
-  },
-  {
-   "ts": "2026-12-28T20:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-120028 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-120028 📢 Source: zephyr 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False The eSPI syscall verification handlers in drivers/espi/espi_handlers.c copied the caller's p",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-120028",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-120028:2026-12-28T20:19"
-  },
-  {
-   "ts": "2026-12-28T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161198 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161198 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161198",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161198:2026-12-28T18:49"
-  },
-  {
-   "ts": "2026-12-28T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161196 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161196 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161196",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161196:2026-12-28T18:49"
-  },
-  {
-   "ts": "2026-12-28T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161194 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161194 📢 Source: GitHub_M 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161194",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161194:2026-12-28T18:49"
-  },
-  {
-   "ts": "2026-12-28T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161190 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-161190 📢 Source: GitHub_M 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161190",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161190:2026-12-28T18:49"
   }
  ]
 }
