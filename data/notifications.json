@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T09:49:07+00:00",
+ "generated_at": "2026-12-29T10:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T10:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159708 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-159708 📢 Source: Joomla 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - vcmb.fr - Access restrictions bypass through helper controllers in Conte",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159708",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159708:2026-12-29T10:19"
+  },
   {
    "ts": "2026-12-29T09:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161290",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161290:2026-12-28T22:49"
-  },
-  {
-   "ts": "2026-12-28T22:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160790 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-160790 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160790",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160790:2026-12-28T22:49"
   }
  ]
 }
