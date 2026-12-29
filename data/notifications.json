@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-29T13:49:07+00:00",
+ "generated_at": "2026-12-29T14:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T14:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-161908 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-161908 📢 Source: XWiki 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. It's possible for an attacker to exploit XWik",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161908",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161908:2026-12-29T14:19"
+  },
+  {
+   "ts": "2026-12-29T14:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-161905 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-161905 📢 Source: XWiki 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True XWiki Platform is a generic wiki platform. The objectsync action, which removes deprecated p",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161905",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161905:2026-12-29T14:19"
+  },
   {
    "ts": "2026-12-29T13:49:06+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161408",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161408:2026-12-29T05:19"
-  },
-  {
-   "ts": "2026-12-29T04:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156984 (CVSS 9.6)",
-   "body": "🚨 CVE-2026-156984 📢 Source: rapid7 💣 CVSS Score: 9.6 (CRITICAL) 📡 Remotely Exploitable: True The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server di",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156984",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156984:2026-12-29T04:19"
-  },
-  {
-   "ts": "2026-12-29T01:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161350 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-161350 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: False Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-v",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161350",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161350:2026-12-29T01:49"
   }
  ]
 }
