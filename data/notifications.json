@@ -1,7 +1,137 @@
 {
- "generated_at": "2026-12-29T21:19:07+00:00",
+ "generated_at": "2026-12-29T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162157 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-162157 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False BentoML 1.4.31 through 1.4.40 contains a Dockerfile instruction injection vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162157",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162157:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162155 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-162155 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False BentoML 1.4.31 and 1.4.36 through 1.4.40 contains a Dockerfile instruction injection vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162155",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162155:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162153 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162153 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Nebulynk before 0.8.6 contains a sensitive information exposure vulnerability in the use",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162153",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162153:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162152 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-162152 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True HasteHealth before 0.135.1 contains an improper restriction of excessive authenticat",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162152",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162152:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162151 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162151 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Streamystats 2.0.0 before 2.23.2 contains a missing authorization vulnerability that all",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162151",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162151:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162150 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162150 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Vigil 1.26.0 before 1.29.2 contains a path traversal vulnerability in the assets handler",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162150",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162150:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162149 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162149 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162149",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162149:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162148 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-162148 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate va",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162148",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162148:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162147 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162147 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162147",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162147:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162146 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162146 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162146",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162146:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162252 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162252 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162252",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162252:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162251 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162251 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162251",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162251:2026-12-29T21:49"
+  },
+  {
+   "ts": "2026-12-29T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162250 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162250 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162250",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162250:2026-12-29T21:49"
+  },
   {
    "ts": "2026-12-29T21:19:06+00:00",
    "level": "general",
@@ -371,136 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162052",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162052:2026-12-29T18:49"
-  },
-  {
-   "ts": "2026-12-29T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162092 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-162092 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadE",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162092",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162092:2026-12-29T18:19"
-  },
-  {
-   "ts": "2026-12-29T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162048 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162048 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.5, codec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162048",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162048:2026-12-29T18:19"
-  },
-  {
-   "ts": "2026-12-29T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161500 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-161500 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in Chanjet CRM 1.0. Impacted is an unknown function of the file /tools",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161500",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161500:2026-12-29T18:19"
-  },
-  {
-   "ts": "2026-12-29T17:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-161499 (CVSS 9.9)",
-   "body": "🚨 CVE-2026-161499 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161499",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161499:2026-12-29T17:49"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162005 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162005 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True pygeoapi before 0.25.0 contains an sql injection vulnerability in OGRProvider.query() th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162005",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162005:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162003 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-162003 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162003",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162003:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162000 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-162000 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True upload-server-1 through 3.0.0 contains a missing authentication vulnerability in bac",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162000",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162000:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161996 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-161996 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.5 contains a privilege escalation vulnerability that allows VIEWER-",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161996",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161996:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-161995 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-161995 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Taskosaur before 0.1.5 contains an authorization bypass vulnerability in ProjectInboxSer",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-161995",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-161995:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155583 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-155583 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditio",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155583",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155583:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-155580 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-155580 📢 Source: Joomla 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-155580",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-155580:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-156698 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-156698 📢 Source: Joomla 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Unauthenticated arbitrary file deletion in fileupload ele",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156698",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156698:2026-12-29T17:19"
-  },
-  {
-   "ts": "2026-12-29T17:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-141967 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-141967 📢 Source: Joomla 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True Joomla Extension - fabrikar.com - Reflected XSS via unescaped request parameter in form out",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-141967",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-141967:2026-12-29T17:19"
   }
  ]
 }
