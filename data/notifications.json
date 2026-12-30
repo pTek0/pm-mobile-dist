@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T21:49:08+00:00",
+ "generated_at": "2026-12-30T22:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T22:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162730 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-162730 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162730",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162730:2026-12-30T22:19"
+  },
+  {
+   "ts": "2026-12-30T22:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162729 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-162729 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Puma is a Ruby/Rack web server built for parallelism. From 6.6.1 until 7.2.5, 8.0.6, 8.1.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162729",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162729:2026-12-30T22:19"
+  },
   {
    "ts": "2026-12-30T20:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162562",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162562:2026-12-30T16:19"
-  },
-  {
-   "ts": "2026-12-30T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162183 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162183 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in Tencent WeKnora 0.8.2/0.8.3/0.9.0/0.9.1. The impacted elem",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162183",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162183:2026-12-30T16:19"
-  },
-  {
-   "ts": "2026-12-30T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-105159 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-105159 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True LangBot from 4.11.0-beta.5 before 4.12.2 contains a stored cross-site scripting vulnerab",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-105159",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-105159:2026-12-30T16:19"
   }
  ]
 }
