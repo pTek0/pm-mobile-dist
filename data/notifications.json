@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T10:19:08+00:00",
+ "generated_at": "2026-12-30T10:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T10:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162124 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-162124 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Af",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162124",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162124:2026-12-30T10:49"
+  },
+  {
+   "ts": "2026-12-30T10:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156502 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-156502 📢 Source: CERT-PL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156502",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156502:2026-12-30T10:49"
+  },
   {
    "ts": "2026-12-30T10:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162035",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162035:2026-12-30T05:19"
-  },
-  {
-   "ts": "2026-12-30T05:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-160199 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-160199 📢 Source: Anthropic 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160199",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160199:2026-12-30T05:19"
-  },
-  {
-   "ts": "2026-12-30T04:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162324 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-162324 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162324",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162324:2026-12-30T04:49"
   }
  ]
 }
