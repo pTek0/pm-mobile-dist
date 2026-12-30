@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T16:19:08+00:00",
+ "generated_at": "2026-12-30T16:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-71999 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-71999 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-71999",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-71999:2026-12-30T16:49"
+  },
+  {
+   "ts": "2026-12-30T16:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160460 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-160460 📢 Source: ClickHouse 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True An issue has been discovered in Langfuse that, under certain conditions, could allo",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160460",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160460:2026-12-30T16:49"
+  },
   {
    "ts": "2026-12-30T16:19:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159727",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159727:2026-12-30T12:49"
-  },
-  {
-   "ts": "2026-12-30T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159720 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-159720 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Cusmin Absolutely Glamorous Custom A",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159720",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159720:2026-12-30T12:49"
-  },
-  {
-   "ts": "2026-12-30T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-158489 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-158489 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Deserialization of Untrusted Data vulnerability in VillaTheme 9Map 9map-map-multi-locat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158489",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158489:2026-12-30T12:49"
   }
  ]
 }
