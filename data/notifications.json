@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-30T06:49:07+00:00",
+ "generated_at": "2026-12-30T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162043 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162043 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in Landray OA up to 20200101. The affected elemen",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162043",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162043:2026-12-30T07:19"
+  },
+  {
+   "ts": "2026-12-30T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159739 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159739 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159739",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159739:2026-12-30T07:19"
+  },
+  {
+   "ts": "2026-12-30T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-159091 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-159091 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159091",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159091:2026-12-30T07:19"
+  },
+  {
+   "ts": "2026-12-30T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162042 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162042 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in Mes-Open OpenMes up to 0.30.1. Impacted is an unknown func",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162042",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162042:2026-12-30T07:19"
+  },
   {
    "ts": "2026-12-30T06:49:06+00:00",
    "level": "important",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162152",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162152:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162151 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-162151 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Streamystats 2.0.0 before 2.23.2 contains a missing authorization vulnerability that all",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162151",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162151:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162150 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162150 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Vigil 1.26.0 before 1.29.2 contains a path traversal vulnerability in the assets handler",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162150",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162150:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162149 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162149 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162149",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162149:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162148 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-162148 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate va",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162148",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162148:2026-12-29T21:49"
   }
  ]
 }
