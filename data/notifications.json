@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T12:49:08+00:00",
+ "generated_at": "2026-12-30T13:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147487 (CVSS 7.2)",
+   "body": "🚨 CVE-2026-147487 📢 Source: OCD 💣 CVSS Score: 7.2 (HIGH) 📡 Remotely Exploitable: True Server-Side Request Forgery (SSRF) in Alchemy Phraseanetvia the source.url and destination.url",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147487",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147487:2026-12-30T13:19"
+  },
+  {
+   "ts": "2026-12-30T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-147486 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-147486 📢 Source: OCD 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OAuth token disclosure in Alchemy Phraseanet when guest access is enabled. A guest user can ob",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-147486",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-147486:2026-12-30T13:19"
+  },
   {
    "ts": "2026-12-30T12:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.ob59.RbKYyHFRo-M_",
    "source": "Lemmy · technology",
    "id": "community:https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.ob59.RbKYyHFRo-M_:2026-12-30T11:19"
-  },
-  {
-   "ts": "2026-12-30T10:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162124 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-162124 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Af",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162124",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162124:2026-12-30T10:49"
-  },
-  {
-   "ts": "2026-12-30T10:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-156502 (CVSS 9.2)",
-   "body": "🚨 CVE-2026-156502 📢 Source: CERT-PL 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156502",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156502:2026-12-30T10:49"
   }
  ]
 }
