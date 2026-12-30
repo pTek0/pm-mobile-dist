@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-30T00:49:07+00:00",
+ "generated_at": "2026-12-30T01:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162303 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162303 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerabil",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162303",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162303:2026-12-30T01:19"
+  },
+  {
+   "ts": "2026-12-30T01:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162301 (CVSS 7.3)",
+   "body": "🚨 CVE-2026-162301 📢 Source: VulnCheck 💣 CVSS Score: 7.3 (HIGH) 📡 Remotely Exploitable: True TubeHaus server before 3.1.0 contains an incorrect authorization vulnerability in public",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162301",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162301:2026-12-30T01:19"
+  },
+  {
+   "ts": "2026-12-30T01:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Google says hacker stole code of two Gemini AI models in dat",
+   "body": "Lemmy · technology · 점수 52",
+   "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+   "source": "Lemmy · technology",
+   "id": "community:https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/:2026-12-30T01:19"
+  },
   {
    "ts": "2026-12-30T00:49:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162250",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162250:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-66726 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-66726 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Shuffle through 2.3.0 contains a missing authorization vulnerability in the user registra",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-66726",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-66726:2026-12-29T21:19"
-  },
-  {
-   "ts": "2026-12-29T21:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-65691 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-65691 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-65691",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-65691:2026-12-29T21:19"
-  },
-  {
-   "ts": "2026-12-29T21:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-61522 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-61522 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-61522",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-61522:2026-12-29T21:19"
   }
  ]
 }
