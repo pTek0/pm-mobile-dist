@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-30T06:19:07+00:00",
+ "generated_at": "2026-12-30T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T06:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-160458 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-160458 📢 Source: mitre 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160458",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160458:2026-12-30T06:49"
+  },
   {
    "ts": "2026-12-30T05:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162148",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162148:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162147 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162147 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162147",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162147:2026-12-29T21:49"
   }
  ]
 }
