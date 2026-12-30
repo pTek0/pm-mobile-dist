@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-30T07:19:07+00:00",
+ "generated_at": "2026-12-30T07:49:09+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T07:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152376 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-152376 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152376",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152376:2026-12-30T07:49"
+  },
   {
    "ts": "2026-12-30T07:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162153",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162153:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162152 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-162152 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True HasteHealth before 0.135.1 contains an improper restriction of excessive authenticat",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162152",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162152:2026-12-29T21:49"
   }
  ]
 }
