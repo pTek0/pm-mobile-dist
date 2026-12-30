@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T04:49:07+00:00",
+ "generated_at": "2026-12-30T05:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T05:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162035 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162035 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in CatchAdmin 1.2.0/1.2.1. This impacts the function install of",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162035",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162035:2026-12-30T05:19"
+  },
+  {
+   "ts": "2026-12-30T05:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-160199 (CVSS 8.6)",
+   "body": "🚨 CVE-2026-160199 📢 Source: Anthropic 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from t",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-160199",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-160199:2026-12-30T05:19"
+  },
   {
    "ts": "2026-12-30T04:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162147",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162147:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162146 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162146 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162146",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162146:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162252 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162252 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162252",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162252:2026-12-29T21:49"
   }
  ]
 }
