@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-30T04:19:07+00:00",
+ "generated_at": "2026-12-30T04:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T04:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162324 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-162324 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162324",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162324:2026-12-30T04:49"
+  },
   {
    "ts": "2026-12-30T02:19:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162252",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162252:2026-12-29T21:49"
-  },
-  {
-   "ts": "2026-12-29T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162251 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162251 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162251",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162251:2026-12-29T21:49"
   }
  ]
 }
