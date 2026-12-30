@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-30T22:19:07+00:00",
+ "generated_at": "2026-12-30T22:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162794 (CVSS 8.2)",
+   "body": "🚨 CVE-2026-162794 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Puma is a Ruby/Rack web server built for parallelism. From 3.8.0 until 7.2.2 and 8.0.3, P",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162794",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162794:2026-12-30T22:49"
+  },
+  {
+   "ts": "2026-12-30T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162793 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162793 📢 Source: GitHub_M 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Faveo Helpdesk is an open source ticketing system. Prior to version 2.0.4.B.1, the `close",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162793",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162793:2026-12-30T22:49"
+  },
+  {
+   "ts": "2026-12-30T22:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162791 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162791 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.2 and 8.0.3, Puma imme",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162791",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162791:2026-12-30T22:49"
+  },
   {
    "ts": "2026-12-30T22:19:07+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162568",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162568:2026-12-30T16:19"
-  },
-  {
-   "ts": "2026-12-30T16:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162566 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-162566 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162566",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162566:2026-12-30T16:19"
-  },
-  {
-   "ts": "2026-12-30T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162563 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162563 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True XWiki Platform before 16.10.20, 17.10.16, 18.4.10 and 18.10.1 contains a path traversal ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162563",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162563:2026-12-30T16:19"
-  },
-  {
-   "ts": "2026-12-30T16:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162562 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162562 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True PHPOffice PhpSpreadsheet through 2.4.10, 3.0.0 before 3.10.10, and 4.0.0 before 5.12.0 c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162562",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162562:2026-12-30T16:19"
   }
  ]
 }
