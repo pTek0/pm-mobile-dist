@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T18:19:07+00:00",
+ "generated_at": "2026-12-30T18:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162197 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162197 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in artokun comfyui-mcp up to 1.0.1. Affected by this vulnerability is ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162197",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162197:2026-12-30T18:49"
+  },
+  {
+   "ts": "2026-12-30T18:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162649 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162649 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162649",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162649:2026-12-30T18:49"
+  },
   {
    "ts": "2026-12-30T18:19:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162534",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162534:2026-12-30T14:19"
-  },
-  {
-   "ts": "2026-12-30T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162532 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-162532 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True rustguac 1.14.0 before 1.16.2 contains an incorrect authorization vulnerability in check_r",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162532",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162532:2026-12-30T14:19"
-  },
-  {
-   "ts": "2026-12-30T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162531 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-162531 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True OpenGRC before 1.1.0 contains an unsafe reflection and missing authorization vulnerabili",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162531",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162531:2026-12-30T14:19"
   }
  ]
 }
