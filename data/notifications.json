@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-31T04:19:07+00:00",
+ "generated_at": "2026-12-31T04:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T04:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162920 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-162920 📢 Source: mitre 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162920",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162920:2026-12-31T04:49"
+  },
+  {
+   "ts": "2026-12-31T04:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162918 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-162918 📢 Source: mitre 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162918",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162918:2026-12-31T04:49"
+  },
   {
    "ts": "2026-12-31T03:49:07+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html",
    "source": "Lemmy · technology",
    "id": "community:https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html:2026-12-30T23:49"
-  },
-  {
-   "ts": "2026-12-30T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] A list of websites that are closed for the holidays",
-   "body": "Hacker News · 점수 359",
-   "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-   "source": "Hacker News",
-   "id": "community:https://www.adriankrebs.ch/blog/holiday-shutdowns/:2026-12-30T23:49"
-  },
-  {
-   "ts": "2026-12-30T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Shrooms.md – recreational drugs for your agent",
-   "body": "Hacker News · 점수 319",
-   "link": "https://github.com/xraymemory/shrooms.md",
-   "source": "Hacker News",
-   "id": "community:https://github.com/xraymemory/shrooms.md:2026-12-30T23:49"
   }
  ]
 }
