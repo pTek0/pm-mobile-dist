@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-31T07:19:07+00:00",
+ "generated_at": "2026-12-31T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162930 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-162930 📢 Source: mitre 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False lib/lz4frame.c in LZ4 1.11.x before 1.12.0 can have an LZ4F_compressUpdate out-of-bounds heap",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162930",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162930:2026-12-31T07:49"
+  },
+  {
+   "ts": "2026-12-31T07:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162739 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-162739 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2 . Affected by this vulnerabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162739",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162739:2026-12-31T07:49"
+  },
+  {
+   "ts": "2026-12-31T07:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162643 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-162643 📢 Source: VulDB 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False A flaw has been found in DVDFab Passkey 8.0.3.10 . The affected element is an unknown f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162643",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162643:2026-12-31T07:49"
+  },
+  {
+   "ts": "2026-12-31T07:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-152486 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-152486 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152486",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152486:2026-12-31T07:49"
+  },
   {
    "ts": "2026-12-31T07:19:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162881",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162881:2026-12-31T02:49"
-  },
-  {
-   "ts": "2026-12-31T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162880 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-162880 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True pullfrog before 0.1.206 contains an improper privilege management vulnerability in the c",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162880",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162880:2026-12-31T02:49"
-  },
-  {
-   "ts": "2026-12-31T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162879 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-162879 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162879",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162879:2026-12-31T02:49"
-  },
-  {
-   "ts": "2026-12-31T02:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2025-71508 (CVSS 7.1)",
-   "body": "🚨 CVE-2025-71508 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Cal.com through 6.2.0 contains a missing authorization vulnerability in the viewer.paymen",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2025-71508",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2025-71508:2026-12-31T02:49"
-  },
-  {
-   "ts": "2026-12-31T02:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2022-51038 (CVSS 9.8)",
-   "body": "🚨 CVE-2022-51038 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulner",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2022-51038",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2022-51038:2026-12-31T02:49"
   }
  ]
 }
