@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-31T05:49:07+00:00",
+ "generated_at": "2026-12-31T06:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T06:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162635 (CVSS 10.0)",
+   "body": "🚨 CVE-2026-162635 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162635",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162635:2026-12-31T06:19"
+  },
+  {
+   "ts": "2026-12-31T06:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-154266 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-154266 📢 Source: redhat 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw was found in the rsyslog imdtls input module. When a DTLS peer closed its session, i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-154266",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-154266:2026-12-31T06:19"
+  },
   {
    "ts": "2026-12-31T04:49:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.kl-t.P0EbZl8RdAG1",
    "source": "Lemmy · technology",
    "id": "community:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.kl-t.P0EbZl8RdAG1:2026-12-31T00:19"
-  },
-  {
-   "ts": "2026-12-31T00:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Meta has been selling a sunny story about AI, but in private",
-   "body": "Lemmy · technology · 점수 106",
-   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "Lemmy · technology",
-   "id": "community:https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/:2026-12-31T00:19"
-  },
-  {
-   "ts": "2026-12-30T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Yet another one: Intel's telemetry app caught writing 11.5GB",
-   "body": "Lemmy · technology · 점수 360",
-   "link": "https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html:2026-12-30T23:49"
   }
  ]
 }
