@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-31T03:19:07+00:00",
+ "generated_at": "2026-12-31T03:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162913 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-162913 📢 Source: mitre 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True PoDoFo before 1.1.3 has an integer overflow in PdfImage::getBufferSize() in src/podofo/main/",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162913",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162913:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-52351 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-52351 📢 Source: mitre 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-52351",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-52351:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2027-21410 (CVSS 8.8)",
+   "body": "🚨 CVE-2027-21410 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2027-21410",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2027-21410:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2027-21409 (CVSS 8.8)",
+   "body": "🚨 CVE-2027-21409 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCre",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2027-21409",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2027-21409:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-52352 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-52352 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the publi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-52352",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-52352:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162911 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-162911 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162911",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162911:2026-12-31T03:49"
+  },
+  {
+   "ts": "2026-12-31T03:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162910 (CVSS 9.4)",
+   "body": "🚨 CVE-2026-162910 📢 Source: VulnCheck 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerab",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162910",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162910:2026-12-31T03:49"
+  },
   {
    "ts": "2026-12-31T03:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://github.com/xraymemory/shrooms.md",
    "source": "Hacker News",
    "id": "community:https://github.com/xraymemory/shrooms.md:2026-12-30T23:49"
-  },
-  {
-   "ts": "2026-12-30T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Down the USB-C rabbit hole",
-   "body": "Hacker News · 점수 259",
-   "link": "https://chuck.is/usb-c/",
-   "source": "Hacker News",
-   "id": "community:https://chuck.is/usb-c/:2026-12-30T23:49"
-  },
-  {
-   "ts": "2026-12-30T23:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] RSS is the best social media network/platform/protocol, here",
-   "body": "Hacker News · 점수 230",
-   "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-   "source": "Hacker News",
-   "id": "community:https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html:2026-12-30T23:49"
-  },
-  {
-   "ts": "2026-12-30T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162416 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162416 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This affects the fun",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162416",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162416:2026-12-30T23:19"
-  },
-  {
-   "ts": "2026-12-30T23:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162415 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162415 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in Tenda AC18 15.03.05.19(6318). This impacts the functi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162415",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162415:2026-12-30T23:19"
-  },
-  {
-   "ts": "2026-12-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Ask HN: Is requiring Full Disk Access for a coding test norm",
-   "body": "Hacker News · 점수 1065",
-   "link": "https://news.ycombinator.com/item?id=51090202",
-   "source": "Hacker News",
-   "id": "community:https://news.ycombinator.com/item?id=51090202:2026-12-30T23:19"
-  },
-  {
-   "ts": "2026-12-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Ladybird is now available for Windows",
-   "body": "Hacker News · 점수 783",
-   "link": "https://ladybird.org/posts/windows-alpha/",
-   "source": "Hacker News",
-   "id": "community:https://ladybird.org/posts/windows-alpha/:2026-12-30T23:19"
-  },
-  {
-   "ts": "2026-12-30T23:19:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] How LLMs work, an intuitive and visual guide",
-   "body": "Hacker News · 점수 592",
-   "link": "https://www.jonathanlhuang.com/llms/",
-   "source": "Hacker News",
-   "id": "community:https://www.jonathanlhuang.com/llms/:2026-12-30T23:19"
   }
  ]
 }
