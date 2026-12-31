@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-31T12:49:07+00:00",
+ "generated_at": "2026-12-31T13:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163459 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-163459 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Ionize CMS through 1.0.8.1 contains a mass assignment vulnerability in TagManager_User::",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163459",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163459:2026-12-31T13:19"
+  },
+  {
+   "ts": "2026-12-31T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163457 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-163457 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True justhtml 3.0.0 before 3.25.0 contains an inefficient algorithmic complexity vulnerabilit",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163457",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163457:2026-12-31T13:19"
+  },
+  {
+   "ts": "2026-12-31T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163454 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163454 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Plane before 1.5.0 contains an authorization bypass vulnerability in ExportIssuesEndpoin",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163454",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163454:2026-12-31T13:19"
+  },
+  {
+   "ts": "2026-12-31T13:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-146619 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-146619 📢 Source: redhat 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True A flaw was found in Red Hat Ansible Automation Platform's Automation Hub. When a collection",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-146619",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146619:2026-12-31T13:19"
+  },
   {
    "ts": "2026-12-31T12:49:07+00:00",
    "level": "general",
@@ -461,46 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162930",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162930:2026-12-31T07:49"
-  },
-  {
-   "ts": "2026-12-31T07:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162739 (CVSS 10.0)",
-   "body": "🚨 CVE-2026-162739 📢 Source: VulDB 💣 CVSS Score: 10 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2 . Affected by this vulnerabi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162739",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162739:2026-12-31T07:49"
-  },
-  {
-   "ts": "2026-12-31T07:49:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162643 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-162643 📢 Source: VulDB 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False A flaw has been found in DVDFab Passkey 8.0.3.10 . The affected element is an unknown f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162643",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162643:2026-12-31T07:49"
-  },
-  {
-   "ts": "2026-12-31T07:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-152486 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-152486 📢 Source: Patchstack 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-152486",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-152486:2026-12-31T07:49"
-  },
-  {
-   "ts": "2026-12-31T07:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159880 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-159880 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in WS Form WS Form LITE ws-form allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159880",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159880:2026-12-31T07:19"
   }
  ]
 }
