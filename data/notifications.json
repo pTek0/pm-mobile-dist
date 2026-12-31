@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-31T22:19:07+00:00",
+ "generated_at": "2026-12-31T22:49:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T22:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162958 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162958 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in SourceCodester Employee Payslip Generator 1.2.0. This",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162958",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162958:2026-12-31T22:49"
+  },
+  {
+   "ts": "2026-12-31T22:49:08+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163708 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163708 📢 Source: mitre 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True @green -tea/core before 26.11.0-rc.2 accepts WebSocket upgrades from any Origin, which allow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163708",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163708:2026-12-31T22:49"
+  },
   {
    "ts": "2026-12-31T22:19:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162766",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162766:2026-12-31T14:49"
-  },
-  {
-   "ts": "2026-12-31T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-132120 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-132120 📢 Source: TR-CERT 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-132120",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-132120:2026-12-31T14:19"
-  },
-  {
-   "ts": "2026-12-31T14:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-130643 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-130643 📢 Source: TR-CERT 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-130643",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-130643:2026-12-31T14:19"
   }
  ]
 }
