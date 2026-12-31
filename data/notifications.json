@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-31T00:49:07+00:00",
+ "generated_at": "2026-12-31T01:19:08+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162866 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162866 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True HoosatNetwork HTND 2.0.0 before 2.18.3, and 1.8.2, allows a remote P2P peer to cause a denia",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162866",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162866:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162819 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-162819 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attack",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162819",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162819:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162818 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162818 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.3 contains a missing authorization vulnerability in delegateToTa",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162818",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162818:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162817 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162817 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.3 contains an information disclosure vulnerability that allows a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162817",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162817:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162809 (CVSS 9.1)",
+   "body": "🚨 CVE-2026-162809 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162809",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162809:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-162808 (CVSS 9.2)",
+   "body": "🚨 CVE-2026-162808 📢 Source: VulnCheck 💣 CVSS Score: 9.2 (CRITICAL) 📡 Remotely Exploitable: True BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162808",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162808:2026-12-31T01:19"
+  },
+  {
+   "ts": "2026-12-31T01:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162806 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-162806 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True BaaRai ARTEX from 0.7.0 before 0.7.2 contains a symlink-based sandbox escape in ask_oper",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162806",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162806:2026-12-31T01:19"
+  },
   {
    "ts": "2026-12-31T00:49:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162645",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162645:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162644 (CVSS 9.3)",
-   "body": "🚨 CVE-2026-162644 📢 Source: GitHub_M 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) stan",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162644",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162644:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162638 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162638 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162638",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162638:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162631 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-162631 📢 Source: GitHub_M 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) stan",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162631",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162631:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162192 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-162192 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the fu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162192",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162192:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T17:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162630 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-162630 📢 Source: GitHub_M 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162630",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162630:2026-12-30T17:49"
-  },
-  {
-   "ts": "2026-12-30T17:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162629 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162629 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162629",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162629:2026-12-30T17:49"
-  },
-  {
-   "ts": "2026-12-30T17:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162191 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162191 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in Angular2Guy AngularAndSpring up to 07a140bf350820164e",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162191",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162191:2026-12-30T17:49"
   }
  ]
 }
