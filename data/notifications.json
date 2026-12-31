@@ -1,7 +1,117 @@
 {
- "generated_at": "2026-12-31T23:19:07+00:00",
+ "generated_at": "2026-12-31T23:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163725 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-163725 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSoc",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163725",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163725:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163723 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-163723 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to conf",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163723",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163723:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163721 (CVSS 8.1)",
+   "body": "🚨 CVE-2026-163721 📢 Source: mitre 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163721",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163721:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163720 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-163720 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163720",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163720:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163719 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-163719 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163719",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163719:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163718 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-163718 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163718",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163718:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] River-1-Base: 2.66T-parameter open-weight model",
+   "body": "Hacker News · 점수 382",
+   "link": "https://river.ai/river-1-base",
+   "source": "Hacker News",
+   "id": "community:https://river.ai/river-1-base:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Performance Prompts",
+   "body": "Hacker News · 점수 286",
+   "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "source": "Hacker News",
+   "id": "community:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Chromium, The open-source web browser Google Chrome is built",
+   "body": "Hacker News · 점수 254",
+   "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "source": "Hacker News",
+   "id": "community:https://f-droid.org/packages/org.chromium.chrome.fdroid/:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] \"Good Enough\" Local Inference on Mac",
+   "body": "Hacker News · 점수 232",
+   "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "source": "Hacker News",
+   "id": "community:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/:2026-12-31T23:49"
+  },
+  {
+   "ts": "2026-12-31T23:49:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, ",
+   "body": "Hacker News · 점수 199",
+   "link": "https://github.com/sunmodza/picgrep",
+   "source": "Hacker News",
+   "id": "community:https://github.com/sunmodza/picgrep:2026-12-31T23:49"
+  },
   {
    "ts": "2026-12-31T23:19:06+00:00",
    "level": "general",
@@ -391,116 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163642",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163642:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163641 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163641 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True bark-server 2.1.9 before 2.4.2 contains an uncaught exception vulnerability in Push() th",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163641",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163641:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163638 (CVSS 7.0)",
-   "body": "🚨 CVE-2026-163638 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True pigallery2 before 4.0.0 contains a mass assignment vulnerability in UserManager.createUser",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163638",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163638:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163633 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-163633 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True FileRise before 3.49.0 contains an incorrect authorization vulnerability in FileControll",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163633",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163633:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163632 (CVSS 8.3)",
-   "body": "🚨 CVE-2026-163632 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerabil",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163632",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163632:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163631 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-163631 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True imagemagick-webui before 1.1.10 contains an incomplete blocklist in ImageMagickService._",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163631",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163631:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-163630 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-163630 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163630",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163630:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163629 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-163629 📢 Source: VulnCheck 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Gameyfin 2.7.0 before 2.8.3 contains an improper authentication vulnerability in SSO acc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163629",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163629:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T19:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163626 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163626 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True JimuBI 2.5.0 before 2.5.6 contains a missing authorization vulnerability that allows una",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163626",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163626:2026-12-31T19:19"
-  },
-  {
-   "ts": "2026-12-31T18:19:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162941 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162941 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af450",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162941",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162941:2026-12-31T18:19"
-  },
-  {
-   "ts": "2026-12-31T18:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-163604 (CVSS 9.8)",
-   "body": "🚨 CVE-2026-163604 📢 Source: Hackrate 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the cr",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163604",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163604:2026-12-31T18:19"
-  },
-  {
-   "ts": "2026-12-31T17:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162939 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162939 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A weakness has been identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This issue affects t",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162939",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162939:2026-12-31T17:49"
   }
  ]
 }
