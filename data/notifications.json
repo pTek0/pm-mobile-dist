@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-31T21:19:07+00:00",
+ "generated_at": "2026-12-31T21:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162954 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162954 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in code-projects Concert Management System 1.0. This issue af",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162954",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162954:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163686 (CVSS 8.3)",
+   "body": "🚨 CVE-2026-163686 📢 Source: VulnCheck 💣 CVSS Score: 8.3 (HIGH) 📡 Remotely Exploitable: True sandboxd 0.1.0 before 0.3.1 contains an improper link resolution vulnerability in v1List",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163686",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163686:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163685 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-163685 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True bincode-next through 3.2.1 contains a memory allocation with excessive size value vulner",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163685",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163685:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-163684 (CVSS 9.3)",
+   "body": "🚨 CVE-2026-163684 📢 Source: VulnCheck 💣 CVSS Score: 9.3 (CRITICAL) 📡 Remotely Exploitable: False AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163684",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163684:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163681 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-163681 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Blood before 0.0.27 contains an inefficient algorithmic complexity vulnerability in bpro",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163681",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163681:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163680 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-163680 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Blood before 0.0.27 contains an incorrect authorization vulnerability in @deriver capabi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163680",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163680:2026-12-31T21:49"
+  },
+  {
+   "ts": "2026-12-31T21:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162953 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162953 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in code-projects Concert Management System 1.0. This vulnerability aff",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162953",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162953:2026-12-31T21:49"
+  },
   {
    "ts": "2026-12-31T21:19:06+00:00",
    "level": "important",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-146619",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-146619:2026-12-31T13:19"
-  },
-  {
-   "ts": "2026-12-31T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-135913 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-135913 📢 Source: TR-CERT 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Improper restriction of excessive authentication attempts vulnerability in Talya Bilişim T",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-135913",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-135913:2026-12-31T12:49"
-  },
-  {
-   "ts": "2026-12-31T12:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162759 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162759 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in v-hemanth Payroll Management System 1.0. Affec",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162759",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162759:2026-12-31T12:49"
-  },
-  {
-   "ts": "2026-12-31T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162757 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162757 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in madong-code madong-admin up to 5.1.6. This affects the fun",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162757",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162757:2026-12-31T12:19"
-  },
-  {
-   "ts": "2026-12-31T12:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163044 (CVSS 7.4)",
-   "body": "🚨 CVE-2026-163044 📢 Source: redhat 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True A flaw was found in glib-networking. The macOS OpenSSL TLS backend does not retain User or ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163044",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163044:2026-12-31T12:19"
-  },
-  {
-   "ts": "2026-12-31T12:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] SpaceX Engineers Caught Secretly Training Grok On Anthropic’",
-   "body": "Lemmy · technology · 점수 71",
-   "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/:2026-12-31T12:19"
-  },
-  {
-   "ts": "2026-12-31T12:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] YSK that some internet browsers respect your privacy. Some i",
-   "body": "Lemmy · technology · 점수 65",
-   "link": "http://privacytests.org/",
-   "source": "Lemmy · technology",
-   "id": "community:http://privacytests.org/:2026-12-31T12:19"
-  },
-  {
-   "ts": "2026-12-31T12:19:08+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] AI is destroying the UK job market — recruitment firm report",
-   "body": "Lemmy · technology · 점수 64",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-   "source": "Lemmy · technology",
-   "id": "community:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted:2026-12-31T12:19"
   }
  ]
 }
