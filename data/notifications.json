@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-31T01:19:08+00:00",
+ "generated_at": "2026-12-31T01:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162876 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162876 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True CleanWallet in HoosatNetwork htn-stratum-bridge 1.0.0 before 1.8.1 truncates an over-long mi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162876",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162876:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162875 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162875 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True OpenSign 2.3.2 through 3.3.3 contains a missing authentication vulnerability in the sign",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162875",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162875:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162873 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162873 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True DRYTRIX TimeTracker 4.0.0 before 5.25.1 contains a missing authorization vulnerability i",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162873",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162873:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162872 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-162872 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True DRYTRIX TimeTracker 5.16.0 before 5.26.0 contains an incorrect authorization vulnerabili",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162872",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162872:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162871 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-162871 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True HoosatNetwork HTND 1.0.0 before 2.18.2 binds its unauthenticated gRPC RPC server to all netw",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162871",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162871:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162554 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162554 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in Tenda AC6 15.03.05.16. This vulnerability affects the func",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162554",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162554:2026-12-31T01:49"
+  },
+  {
+   "ts": "2026-12-31T01:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162870 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-162870 📢 Source: mitre 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Uncontrolled recursion in HoosatdMessage_GetCurrentNetworkResponse.toAppMessage in the proto",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162870",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162870:2026-12-31T01:49"
+  },
   {
    "ts": "2026-12-31T01:19:07+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162657",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162657:2026-12-30T19:19"
-  },
-  {
-   "ts": "2026-12-30T19:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162654 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-162654 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True YoutubeDL-Material through 4.3.2 contains a path traversal vulnerability in the GET /api",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162654",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162654:2026-12-30T19:19"
-  },
-  {
-   "ts": "2026-12-30T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162197 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162197 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in artokun comfyui-mcp up to 1.0.1. Affected by this vulnerability is ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162197",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162197:2026-12-30T18:49"
-  },
-  {
-   "ts": "2026-12-30T18:49:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162649 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162649 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162649",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162649:2026-12-30T18:49"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162648 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162648 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162648",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162648:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162647 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162647 📢 Source: GitHub_M 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162647",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162647:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162194 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162194 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security vulnerability has been detected in furier websync up to 1.0.4. This impacts the f",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162194",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162194:2026-12-30T18:19"
-  },
-  {
-   "ts": "2026-12-30T18:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162645 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-162645 📢 Source: GitHub_M 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162645",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162645:2026-12-30T18:19"
   }
  ]
 }
