@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-31T19:49:07+00:00",
+ "generated_at": "2026-12-31T20:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T20:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-163672 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-163672 📢 Source: INCD 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Improper neutralization of special elements used in an SQL command ('SQL injection') vuln",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163672",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163672:2026-12-31T20:19"
+  },
+  {
+   "ts": "2026-12-31T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162947 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162947 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A security flaw has been discovered in SourceCodester Patients Waiting Area Queue Management",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162947",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162947:2026-12-31T20:19"
+  },
+  {
+   "ts": "2026-12-31T20:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-109880 (CVSS 8.8)",
+   "body": "🚨 CVE-2026-109880 📢 Source: Patchstack 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Cross-Site Request Forgery (CSRF) vulnerability in Elementor Elementor Website Builder ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-109880",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-109880:2026-12-31T20:19"
+  },
   {
    "ts": "2026-12-31T19:49:06+00:00",
    "level": "general",
@@ -471,36 +501,6 @@
    "link": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
    "source": "Lemmy · technology",
    "id": "community:https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft:2026-12-31T11:49"
-  },
-  {
-   "ts": "2026-12-31T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] I am NOT upgrading",
-   "body": "Lemmy · programming.dev · 점수 144",
-   "link": "https://europe.pub/api/v3/image_proxy?url=https%3A%2F%2Flemmy.zip%2Fpictrs%2Fimage%2Ffbb0fa1f-42ef-4ddd-99ff-0f79d7169a68.avif",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://europe.pub/api/v3/image_proxy?url=https%3A%2F%2Flemmy.zip%2Fpictrs%2Fimage%2Ffbb0fa1f-42ef-4ddd-99ff-0f79d7169a68.avif:2026-12-31T11:49"
-  },
-  {
-   "ts": "2026-12-31T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Vibe coders in a nutshell",
-   "body": "Lemmy · programming.dev · 점수 143",
-   "link": "https://lemmy.world/pictrs/image/109a6261-ac24-4af6-9027-7431af9a57a7.jpeg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.world/pictrs/image/109a6261-ac24-4af6-9027-7431af9a57a7.jpeg:2026-12-31T11:49"
-  },
-  {
-   "ts": "2026-12-31T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] It's ok, I use Debian, but thanks for thinking of me",
-   "body": "Lemmy · programming.dev · 점수 110",
-   "link": "https://lemmy.ml/pictrs/image/f2908c4d-ab70-4f62-9031-d28de3f6810a.jpeg",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.ml/pictrs/image/f2908c4d-ab70-4f62-9031-d28de3f6810a.jpeg:2026-12-31T11:49"
   }
  ]
 }
