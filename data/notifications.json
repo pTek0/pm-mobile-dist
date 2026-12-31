@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-31T19:19:07+00:00",
+ "generated_at": "2026-12-31T19:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163665 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-163665 📢 Source: HDFG 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HDF4 through 4.4.0 contains a heap-based buffer overflow in gscale() in mfhdf/hdfimport/hdfi",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163665",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163665:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163664 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-163664 📢 Source: HDFG 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HDF4 through 4.4.0 contains an integer overflow in the hdfimport tool in mfhdf/hdfimport/hdf",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163664",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163664:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163663 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-163663 📢 Source: HDFG 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HDF4 through 4.4.0 contains a stack-based buffer overflow in GRIget_image_list() in hdf/src/",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163663",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163663:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163662 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-163662 📢 Source: HDFG 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HDF4 through 4.4.0 contains a heap-based buffer overflow in nssdc_read_cdf() in mfhdf/src/ns",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163662",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163662:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163661 (CVSS 8.5)",
+   "body": "🚨 CVE-2026-163661 📢 Source: HDFG 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False HDF4 through 4.4.0 contains a stack-based buffer overflow in nssdc_read_cdf() in mfhdf/src/n",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163661",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163661:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162946 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162946 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was identified in radzevich ffmpeg_mcp up to 461f97a1bca52f5c0805e3ca5df7ddb",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162946",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162946:2026-12-31T19:49"
+  },
+  {
+   "ts": "2026-12-31T19:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-162945 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-162945 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in D-Link DIR-868L 2.05WWB02. Affected is an unknown function",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162945",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162945:2026-12-31T19:49"
+  },
   {
    "ts": "2026-12-31T19:19:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://lemmy.ml/pictrs/image/f2908c4d-ab70-4f62-9031-d28de3f6810a.jpeg",
    "source": "Lemmy · programming.dev",
    "id": "community:https://lemmy.ml/pictrs/image/f2908c4d-ab70-4f62-9031-d28de3f6810a.jpeg:2026-12-31T11:49"
-  },
-  {
-   "ts": "2026-12-31T11:49:07+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] nobody wants your vibe coded app",
-   "body": "Lemmy · programming.dev · 점수 85",
-   "link": "https://lemmy.blahaj.zone/pictrs/image/86e45863-c996-44a6-8faa-f593c7b83a42.webp",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.blahaj.zone/pictrs/image/86e45863-c996-44a6-8faa-f593c7b83a42.webp:2026-12-31T11:49"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159932 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-159932 📢 Source: Patchstack 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerabi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159932",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159932:2026-12-31T11:19"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159916 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159916 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159916",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159916:2026-12-31T11:19"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159910 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159910 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159910",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159910:2026-12-31T11:19"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159898 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-159898 📢 Source: Patchstack 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True Allocation of Resources Without Limits or Throttling vulnerability in Dmytro Shteflyuk ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159898",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159898:2026-12-31T11:19"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159861 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159861 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159861",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159861:2026-12-31T11:19"
-  },
-  {
-   "ts": "2026-12-31T11:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-159845 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-159845 📢 Source: Patchstack 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-159845",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-159845:2026-12-31T11:19"
   }
  ]
 }
