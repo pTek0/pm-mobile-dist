@@ -1,7 +1,27 @@
 {
- "generated_at": "2027-01-01T06:49:07+00:00",
+ "generated_at": "2027-01-01T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-01T07:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-158615 (CVSS 7.4)",
+   "body": "🚨 CVE-2026-158615 📢 Source: mitre 💣 CVSS Score: 7.4 (HIGH) 📡 Remotely Exploitable: True In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-158615",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-158615:2027-01-01T07:19"
+  },
+  {
+   "ts": "2027-01-01T07:19:06+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-156884 (CVSS 9.8)",
+   "body": "🚨 CVE-2026-156884 📢 Source: mitre 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-156884",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-156884:2027-01-01T07:19"
+  },
   {
    "ts": "2027-01-01T06:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163680",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163680:2026-12-31T21:49"
-  },
-  {
-   "ts": "2026-12-31T21:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-162953 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-162953 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in code-projects Concert Management System 1.0. This vulnerability aff",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162953",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162953:2026-12-31T21:49"
-  },
-  {
-   "ts": "2026-12-31T21:19:06+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-162952 (CVSS 9.4)",
-   "body": "🚨 CVE-2026-162952 📢 Source: VulDB 💣 CVSS Score: 9.4 (CRITICAL) 📡 Remotely Exploitable: True A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the func",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-162952",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-162952:2026-12-31T21:19"
   }
  ]
 }
