@@ -1,7 +1,27 @@
 {
- "generated_at": "2027-01-01T13:19:07+00:00",
+ "generated_at": "2027-01-01T13:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-01T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163877 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-163877 📢 Source: VulnCheck 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: True Lunalytics through 0.10.23 contains an incorrect authorization vulnerability in server/mid",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163877",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163877:2027-01-01T13:49"
+  },
+  {
+   "ts": "2027-01-01T13:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-148696 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-148696 📢 Source: CERT-In 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True This vulnerability exists in the eMudhra emBridge due to the presence of a hard-coded cred",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148696",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-148696:2027-01-01T13:49"
+  },
   {
    "ts": "2027-01-01T12:49:06+00:00",
    "level": "general",
@@ -481,26 +501,6 @@
    "link": "https://futurism.com/advanced-transport/private-jets-wealthy-famous-tech-executives-deadly",
    "source": "Lemmy · technology",
    "id": "community:https://futurism.com/advanced-transport/private-jets-wealthy-famous-tech-executives-deadly:2027-01-01T00:19"
-  },
-  {
-   "ts": "2027-01-01T00:19:06+00:00",
-   "level": "general",
-   "category": "community",
-   "title": "[인기] Bummed my first git pull request is probably AI code",
-   "body": "Lemmy · programming.dev · 점수 53",
-   "link": "https://lemmy.world/post/61694393",
-   "source": "Lemmy · programming.dev",
-   "id": "community:https://lemmy.world/post/61694393:2027-01-01T00:19"
-  },
-  {
-   "ts": "2026-12-31T23:49:06+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163725 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-163725 📢 Source: mitre 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSoc",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163725",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163725:2026-12-31T23:49"
   }
  ]
 }
