@@ -1,7 +1,77 @@
 {
- "generated_at": "2027-01-02T03:19:07+00:00",
+ "generated_at": "2027-01-02T03:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-164009 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-164009 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Grav 2.0.0-rc.2 before 2.2.49, Shortcode Core 5.4.0 before 6.2.13, and Form plugin befor",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-164009",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-164009:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-164007 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-164007 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an impr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-164007",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-164007:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163999 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163999 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Phase Console before 2.79.0 contains a server-side request forgery vulnerability in the ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163999",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163999:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163998 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163998 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True CVAT 2.0.0 before 2.87.0 contains a path traversal vulnerability in _export_project() an",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163998",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163998:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163997 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163997 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Scrapy 2.20.0 contains a missing release of resource vulnerability in RobotsTxtMiddlewar",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163997",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163997:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163996 (CVSS 7.1)",
+   "body": "🚨 CVE-2026-163996 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True OneDev 13.0.5 before 18.0.0 contains a missing authorization vulnerability in the POST /",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163996",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163996:2027-01-02T03:49"
+  },
+  {
+   "ts": "2027-01-02T03:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163994 (CVSS 7.6)",
+   "body": "🚨 CVE-2026-163994 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: True action_policy 0.7.7 before 0.7.10 contains an incorrect authorization vulnerability beca",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163994",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163994:2027-01-02T03:49"
+  },
   {
    "ts": "2027-01-02T02:49:06+00:00",
    "level": "general",
@@ -431,76 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163947",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163947:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163946 (CVSS 8.2)",
-   "body": "🚨 CVE-2026-163946 📢 Source: VulnCheck 💣 CVSS Score: 8.2 (HIGH) 📡 Remotely Exploitable: True ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163946",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163946:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163792 (CVSS 7.5)",
-   "body": "🚨 CVE-2026-163792 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163792",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163792:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2027-1983 (CVSS 8.8)",
-   "body": "🚨 CVE-2027-1983 📢 Source: Hackrate 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True Craft CMS let request params set an asset's stored filename when saving it through Elements",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2027-1983",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2027-1983:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163933 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163933 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163933",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163933:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163932 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163932 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/inde",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163932",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163932:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163931 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163931 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/ind",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163931",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163931:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163930 (CVSS 8.1)",
-   "body": "🚨 CVE-2026-163930 📢 Source: VulnCheck 💣 CVSS Score: 8.1 (HIGH) 📡 Remotely Exploitable: True Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() i",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163930",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163930:2027-01-01T17:19"
   }
  ]
 }
