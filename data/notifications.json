@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T02:19:07+00:00",
+ "generated_at": "2027-01-02T02:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T02:49:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-52074 (CVSS 7.7)",
+   "body": "🚨 CVE-2026-52074 📢 Source: mitre 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Cesanta Mongoose before 7.22 has an out-of-bounds write in cyw_sdio_poll() in the CYW Wi-Fi S",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-52074",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-52074:2027-01-02T02:49"
+  },
   {
    "ts": "2027-01-02T01:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163930",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163930:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163925 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-163925 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True Jamebal jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163925",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163925:2027-01-01T17:19"
   }
  ]
 }
