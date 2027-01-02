@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T07:19:07+00:00",
+ "generated_at": "2027-01-02T07:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T07:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-163817 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-163817 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A flaw has been found in TRENDnet TEW-752DRU 1.03B01. This issue affects some unknown pr",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163817",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163817:2027-01-02T07:49"
+  },
   {
    "ts": "2027-01-02T07:19:07+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163957",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163957:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163954 (CVSS 8.7)",
-   "body": "🚨 CVE-2026-163954 📢 Source: VulnCheck 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows un",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163954",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163954:2027-01-01T18:19"
   }
  ]
 }
