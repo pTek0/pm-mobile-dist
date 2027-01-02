@@ -1,7 +1,27 @@
 {
- "generated_at": "2027-01-02T06:49:07+00:00",
+ "generated_at": "2027-01-02T07:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-164012 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-164012 📢 Source: mitre 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True In Northstar Web Browser before 1.0.16, a page could set data-nd-file-path on a file input a",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-164012",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-164012:2027-01-02T07:19"
+  },
+  {
+   "ts": "2027-01-02T07:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163816 (CVSS 8.7)",
+   "body": "🚨 CVE-2026-163816 📢 Source: VulDB 💣 CVSS Score: 8.7 (HIGH) 📡 Remotely Exploitable: True A vulnerability was detected in TRENDnet TEW-752DRU 1.03B01. This vulnerability affects unkn",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163816",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163816:2027-01-02T07:19"
+  },
   {
    "ts": "2027-01-02T06:49:07+00:00",
    "level": "important",
@@ -481,26 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163954",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163954:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163953 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-163953 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163953",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163953:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163952 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-163952 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows att",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163952",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163952:2027-01-01T18:19"
   }
  ]
 }
