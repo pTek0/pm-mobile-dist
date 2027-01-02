@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T06:19:07+00:00",
+ "generated_at": "2027-01-02T06:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T06:49:07+00:00",
+   "level": "important",
+   "category": "security",
+   "title": "심각 CVE CVE-2026-163815 (CVSS 9.9)",
+   "body": "🚨 CVE-2026-163815 📢 Source: VulDB 💣 CVSS Score: 9.9 (CRITICAL) 📡 Remotely Exploitable: True A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects ",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163815",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163815:2027-01-02T06:49"
+  },
   {
    "ts": "2027-01-02T06:19:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163952",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163952:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-163951 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-163951 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True HomeTube before 2.16.0 contains a path traversal vulnerability in app/ main.py that ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163951",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163951:2027-01-01T18:19"
   }
  ]
 }
