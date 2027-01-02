@@ -1,7 +1,67 @@
 {
- "generated_at": "2027-01-01T23:49:07+00:00",
+ "generated_at": "2027-01-02T00:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T00:19:06+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-43923 (CVSS 7.0)",
+   "body": "🚨 CVE-2026-43923 📢 Source: mitre 💣 CVSS Score: 7 (HIGH) 📡 Remotely Exploitable: False The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descripto",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-43923",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-43923:2027-01-02T00:19"
+  },
+  {
+   "ts": "2027-01-02T00:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] [OhMyLog] Hello, world! (14 Jun 2023)",
+   "body": "Lemmy · programming.dev · 점수 165",
+   "link": "https://programming.dev/pictrs/image/785472c3-51c8-4e6c-9e6a-5bcf96d595f4.png",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://programming.dev/pictrs/image/785472c3-51c8-4e6c-9e6a-5bcf96d595f4.png:2027-01-02T00:19"
+  },
+  {
+   "ts": "2027-01-02T00:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] The Bell: A Muon Detecting Christmas Ornament",
+   "body": "Hacker News · 점수 116",
+   "link": "https://github.com/idlehandsdev/the-bell",
+   "source": "Hacker News",
+   "id": "community:https://github.com/idlehandsdev/the-bell:2027-01-02T00:19"
+  },
+  {
+   "ts": "2027-01-02T00:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Show HN: OoOpsie – Out-of-order pipeline simulator and inter",
+   "body": "Hacker News · 점수 98",
+   "link": "https://ooopsie.dev/",
+   "source": "Hacker News",
+   "id": "community:https://ooopsie.dev/:2027-01-02T00:19"
+  },
+  {
+   "ts": "2027-01-02T00:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] Anthropic Admits Claude Shared Private Chat Titles With Outs",
+   "body": "Lemmy · programming.dev · 점수 89",
+   "link": "https://cybersecuritynews.com/claude-shared-private-chat-titles/",
+   "source": "Lemmy · programming.dev",
+   "id": "community:https://cybersecuritynews.com/claude-shared-private-chat-titles/:2027-01-02T00:19"
+  },
+  {
+   "ts": "2027-01-02T00:19:07+00:00",
+   "level": "general",
+   "category": "community",
+   "title": "[인기] The Mac I Want is Linux",
+   "body": "Lobsters · 점수 86",
+   "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+   "source": "Lobsters",
+   "id": "community:https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/:2027-01-02T00:19"
+  },
   {
    "ts": "2027-01-01T23:49:07+00:00",
    "level": "general",
@@ -441,66 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2027-26756",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2027-26756:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T17:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2027-26730 (CVSS 9.8)",
-   "body": "🚨 CVE-2027-26730 📢 Source: VulnCheck 💣 CVSS Score: 9.8 (CRITICAL) 📡 Remotely Exploitable: True Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_im",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2027-26730",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2027-26730:2027-01-01T17:19"
-  },
-  {
-   "ts": "2027-01-01T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163895 (CVSS 7.1)",
-   "body": "🚨 CVE-2026-163895 📢 Source: VulnCheck 💣 CVSS Score: 7.1 (HIGH) 📡 Remotely Exploitable: True DeskcommCRM before 1.180.0 contains an incorrect authorization vulnerability in the Supa",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163895",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163895:2027-01-01T15:19"
-  },
-  {
-   "ts": "2027-01-01T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163892 (CVSS 7.7)",
-   "body": "🚨 CVE-2026-163892 📢 Source: VulnCheck 💣 CVSS Score: 7.7 (HIGH) 📡 Remotely Exploitable: True Aureus ERP before 1.8.1 contains an authorization bypass vulnerability in the AcceptInvi",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163892",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163892:2027-01-01T15:19"
-  },
-  {
-   "ts": "2027-01-01T15:19:07+00:00",
-   "level": "important",
-   "category": "security",
-   "title": "심각 CVE CVE-2026-163891 (CVSS 9.1)",
-   "body": "🚨 CVE-2026-163891 📢 Source: VulnCheck 💣 CVSS Score: 9.1 (CRITICAL) 📡 Remotely Exploitable: True PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vu",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163891",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163891:2027-01-01T15:19"
-  },
-  {
-   "ts": "2027-01-01T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163890 (CVSS 8.6)",
-   "body": "🚨 CVE-2026-163890 📢 Source: VulnCheck 💣 CVSS Score: 8.6 (HIGH) 📡 Remotely Exploitable: True PGYER CodeFever before commit a698d5a contains an incorrect authorization vulnerability ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163890",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163890:2027-01-01T15:19"
-  },
-  {
-   "ts": "2027-01-01T15:19:07+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163888 (CVSS 8.8)",
-   "body": "🚨 CVE-2026-163888 📢 Source: VulnCheck 💣 CVSS Score: 8.8 (HIGH) 📡 Remotely Exploitable: True calibre before 9.22.0 contains an incomplete recipe filter in is_recipe_fmt() that allow",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163888",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163888:2027-01-01T15:19"
   }
  ]
 }
