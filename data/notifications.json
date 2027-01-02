@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T03:49:07+00:00",
+ "generated_at": "2027-01-02T04:19:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T04:19:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163811 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-163811 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability was determined in deic-dk files_sharding up to 11f07802183a28f870d94b0a9d57f",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163811",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163811:2027-01-02T04:19"
+  },
   {
    "ts": "2027-01-02T03:49:06+00:00",
    "level": "general",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163948",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163948:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163947 (CVSS 7.6)",
-   "body": "🚨 CVE-2026-163947 📢 Source: VulnCheck 💣 CVSS Score: 7.6 (HIGH) 📡 Remotely Exploitable: False hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163947",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163947:2027-01-01T18:19"
   }
  ]
 }
