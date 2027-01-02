@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T08:19:08+00:00",
+ "generated_at": "2027-01-02T08:49:07+00:00",
  "count": 50,
  "items": [
+  {
+   "ts": "2027-01-02T08:49:07+00:00",
+   "level": "general",
+   "category": "security",
+   "title": "CVE-2026-163818 (CVSS 7.5)",
+   "body": "🚨 CVE-2026-163818 📢 Source: VulDB 💣 CVSS Score: 7.5 (HIGH) 📡 Remotely Exploitable: True A vulnerability has been found in TRENDnet TEW-751DR 1.03B03. Impacted is an unknown functio",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163818",
+   "source": "CVEfeed",
+   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163818:2027-01-02T08:49"
+  },
   {
    "ts": "2027-01-02T07:49:07+00:00",
    "level": "important",
@@ -491,16 +501,6 @@
    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163960",
    "source": "CVEfeed",
    "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163960:2027-01-01T18:19"
-  },
-  {
-   "ts": "2027-01-01T18:19:09+00:00",
-   "level": "general",
-   "category": "security",
-   "title": "CVE-2026-163957 (CVSS 8.5)",
-   "body": "🚨 CVE-2026-163957 📢 Source: VulnCheck 💣 CVSS Score: 8.5 (HIGH) 📡 Remotely Exploitable: False rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows ",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-163957",
-   "source": "CVEfeed",
-   "id": "security:https://cvefeed.io/vuln/detail/CVE-2026-163957:2027-01-01T18:19"
   }
  ]
 }
